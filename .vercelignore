@@ -1,0 +1,12 @@
+# Solo se sube lo que necesita la función: código, feed y feriados
+data/fuentes/
+data/osm/
+data/legacy/
+data/revision/
+data/anonimizado/
+data/crudo/
+data/Bus_stops-Lima.geojson
+docs/
+scripts/
+.claude/
+tests/
