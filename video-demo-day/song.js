@@ -23,7 +23,12 @@ for (const t of ev.cards) fx.addMono(I.pop(1900), t, 0.25);
 for (const n of [m('C4'), m('E4'), m('G4'), m('C5')]) { const x = I.musicBox(n); lead.addMono(x, ev.logo, 0.18); verb.addMono(x, ev.logo, 0.25); }
 fx.addMono(I.crash(3), ev.logo, 0.2);
 
-const vo = Voice.speak(sc.vo, { out: path.join(__dirname, 'out'), length: DURATION, voice: process.env.VOZ, rate: process.env.VELOCIDAD ? +process.env.VELOCIDAD : undefined });
+// Voz neuronal de edge-tts (python voz.py) si existe; si no, el motor local o silencio con tiempos estimados.
+const fs = require('fs');
+const vozWav = path.join(__dirname, 'out', 'voz.wav');
+const vo = fs.existsSync(vozWav)
+  ? { bus: MIX.loadAudio(vozWav, { length: DURATION }), engine: 'edge-tts' }
+  : Voice.speak(sc.vo, { out: path.join(__dirname, 'out'), length: DURATION });
 const music = [buses.drums, buses.bass, buses.pad, buses.keys, lead];
 MIX.duck(music, vo.bus, { depth: 0.6 });
 const room = reverb(verb, { room: 0.7, damp: 0.4 });

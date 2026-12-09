@@ -7,7 +7,7 @@ la página lo dice con un aviso discreto y una tarjeta de supuestos. Nunca se pr
 PAGINA_SIMULACION = r"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#2563eb">
-<title>MetroNow · Mapa de buses</title>
+<title>MetroNow · Mapa del transporte</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <style>
@@ -19,7 +19,7 @@ header h1{font-size:19px;margin:0}header small{display:block;font-size:12px;opac
 .demo{margin-left:auto;font-size:12px;background:rgba(255,255,255,.92);color:#1e40af;padding:5px 10px;border-radius:999px;font-weight:600;cursor:help}
 #reloj{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
 .barra{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 18px;background:var(--card);border-bottom:1px solid var(--line)}
-.srvs{display:flex;gap:6px;flex-wrap:wrap}
+.srvs{display:flex;gap:6px;flex-wrap:wrap;max-height:96px;overflow:auto;flex:1 1 100%}
 .srv{border:2px solid transparent;border-radius:12px;padding:7px 12px;font-weight:800;font-size:13px;color:#fff;cursor:pointer;opacity:.55;transition:.15s}
 .srv.on{opacity:1;border-color:#14213d22;transform:scale(1.06);box-shadow:0 4px 12px rgba(0,0,0,.15)}
 .ctl{margin-left:auto;display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub)}
@@ -32,7 +32,7 @@ main{display:grid;grid-template-columns:minmax(320px,1fr) 390px;gap:14px;padding
 .mapa-card{background:var(--card);border-radius:18px;box-shadow:var(--sh);position:relative;overflow:hidden}
 #mapa{width:100%;height:100%}
 .ley{z-index:500}
-.bus{display:flex;align-items:center;justify-content:center;border-radius:8px;color:#fff;font-weight:800;font-size:10px;border:2.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35);width:32px;height:22px;transition:background .3s}
+.bus{display:flex;align-items:center;justify-content:center;border-radius:8px;color:#fff;font-weight:800;font-size:10px;border:2.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35);min-width:32px;height:22px;padding:0 4px;white-space:nowrap;transition:background .3s}
 .bus::after{content:"";position:absolute;inset:-6px;border-radius:12px;border:2px solid currentColor;opacity:0}
 .estlbl{background:rgba(255,255,255,.9);border:0;box-shadow:0 1px 4px rgba(0,0,0,.15);font-weight:600;font-size:11px;padding:2px 6px;border-radius:6px}
 .leaflet-tooltip-left.estlbl::before,.leaflet-tooltip-right.estlbl::before{display:none}
@@ -62,12 +62,11 @@ svg text{font-size:11.5px;fill:#334155;paint-order:stroke;stroke:#fff;stroke-wid
 @keyframes pul{0%{r:8;opacity:.6}100%{r:22;opacity:0}}.pulse{animation:pul 1.6s infinite}
 </style></head><body>
 <header><a class="back" href="/" title="Volver al chat">←</a>
-<div><h1>Mapa de buses</h1><small id="sub">Ruta, estaciones y salidas del horario oficial</small></div>
+<div><h1>Mapa del transporte</h1><small id="sub">Ruta, estaciones y salidas del horario oficial</small></div>
 <span class="demo" title="La ATU todavía no publica el GPS de los buses. Las posiciones, el aforo y los minutos se calculan con supuestos (ver 'Cómo se calcula').">ⓘ Demo · posiciones calculadas, sin GPS en vivo</span>
 <span class="live"><i></i>En movimiento</span><div id="reloj">--:--</div></header>
-<div class="barra"><div class="srvs" id="srvs"></div>
-<div class="ctl"><div class="seg" id="vel"><button data-v="1">×1</button><button data-v="10" class="on">×10</button><button data-v="30">×30</button></div>
-<input type="time" id="hini"></div></div>
+<div class="barra"><div class="seg" id="tabs"><button data-s="metropolitano" class="on">Metropolitano</button><button data-s="metro">Metro</button><button data-s="corredor">Corredores</button><button data-s="alimentador">Alimentadores</button></div><button class="play" id="sentido" title="Cambiar sentido">⇅ Sentido</button><div class="srvs" id="srvs"></div>
+<div class="ctl"><input type="time" id="hini"></div></div>
 <main><div class="mapa-card"><div id="mapa"></div>
 <div class="ley"><span><i style="background:var(--ok)"></i>Con espacio</span><span><i style="background:var(--lleno)"></i>Lleno</span><span><i style="background:var(--fs)"></i>Fuera de servicio</span></div></div>
 <aside>
@@ -81,23 +80,30 @@ svg text{font-size:11.5px;fill:#334155;paint-order:stroke;stroke:#fff;stroke-wid
 <script>
 const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
 const COLORES={A:'#2563eb',B:'#16a34a',C:'#ea580c',D:'#9333ea',SX:'#dc2626',SXN:'#db2777','SXN-22A':'#be185d'};
-const color=s=>COLORES[s]||'#0f766e';
-let D=null,simT=0,corriendo=true,ultimo=performance.now(),sel=0,arr=[],dep=[],vel=10,proy,LISTA=[];
+const color=s=>COLORES[s]||(s==='L1'?'#2E7D32':s==='L2'?'#f59e0b':D&&D.sistema==='corredor'?({CR:'#dc2626',CA:'#2563eb',CM:'#7c3aed',CY:'#ca8a04'}[D.route_id.slice(0,2)]||'#0f766e'):D&&D.sistema==='alimentador'?'#0d9488':'#0f766e');
+const colorRuta=x=>COLORES[x.servicio]||(x.route_id==='L1'?'#2E7D32':x.route_id==='L2'?'#f59e0b':x.sistema==='corredor'?({CR:'#dc2626',CA:'#2563eb',CM:'#7c3aed',CY:'#ca8a04'}[x.route_id.slice(0,2)]||'#0f766e'):x.sistema==='alimentador'?'#0d9488':'#0f766e');
+let SIST='metropolitano',SENT=0,RUTA='A';
+let D=null,simT=0,corriendo=true,ultimo=performance.now(),sel=0,arr=[],dep=[],vel=6,proy,LISTA=[];
 const hash=s=>{let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return((h>>>0)%100000)/100000};
 const hhmm=s=>{s=Math.floor(s);return String(Math.floor(s/3600)%24).padStart(2,'0')+':'+String(Math.floor(s%3600/60)).padStart(2,'0')};
 function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||$('mapa')).appendChild(e);return e}
 function horaLima(){const n=new Date(Date.now()-5*3600e3);return n.getUTCHours()*3600+n.getUTCMinutes()*60}
 async function init(){LISTA=await(await fetch('/api/simulacion/servicios')).json();
- $('srvs').innerHTML=LISTA.map(x=>`<button class="srv" style="background:${color(x.servicio)}" data-t="${x.trip_id}" title="${x.servicio} → ${x.destino}">${x.servicio} ${x.trip_id.includes('_1_')?'↑':'↓'}</button>`).join('');
- $('srvs').querySelectorAll('.srv').forEach(b=>b.onclick=()=>cargar(b.dataset.t));
- let h=horaLima();if(h<5.5*3600||h>21*3600)h=7*3600;simT=h;$('hini').value=hhmm(h);cargar('A_0_LV')}
-async function cargar(trip){$('srvs').querySelectorAll('.srv').forEach(b=>b.classList.toggle('on',b.dataset.t===trip));
+ $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{SIST=b.dataset.s;$('tabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pintarChips();const r=LISTA.find(x=>x.sistema===SIST);if(r)elegirRuta(r.route_id)});
+ $('sentido').onclick=()=>{SENT=1-SENT;elegirRuta(RUTA)};
+ let h=horaLima();if(h<5.5*3600||h>21*3600)h=7*3600;simT=h;$('hini').value=hhmm(h);pintarChips();elegirRuta('A')}
+function pintarChips(){const vistos=new Set(),rutas=LISTA.filter(x=>x.sistema===SIST&&!vistos.has(x.route_id)&&vistos.add(x.route_id));
+ $('srvs').innerHTML=rutas.map(x=>`<button class="srv" style="background:${colorRuta(x)}" data-r="${x.route_id}" title="${x.destino}">${x.servicio}</button>`).join('');
+ $('srvs').querySelectorAll('.srv').forEach(b=>b.onclick=()=>elegirRuta(b.dataset.r))}
+function elegirRuta(rid){RUTA=rid;const op=LISTA.filter(x=>x.route_id===rid);const t=op.find(x=>x.sentido===SENT)||op[0];if(t){SENT=t.sentido;cargar(t.trip_id)}
+ $('srvs').querySelectorAll('.srv').forEach(b=>b.classList.toggle('on',b.dataset.r===rid))}
+async function cargar(trip){
  D=await(await fetch('/api/simulacion?trip='+encodeURIComponent(trip))).json();
  const v=D.supuestos.velocidad_kmh/3.6,det=D.supuestos.detencion_s;arr=[0];dep=[0];
  for(let i=1;i<D.estaciones.length;i++){arr[i]=dep[i-1]+(D.estaciones[i].dist-D.estaciones[i-1].dist)/v;dep[i]=arr[i]+det}
  sel=Math.max(0,D.estaciones.findIndex(e=>e.id==='MET:INDEPENDENCIA:NARANJAL'));
  $('estSel').innerHTML=D.estaciones.map((e,i)=>`<option value="${i}">${e.nombre}</option>`).join('');$('estSel').value=sel;
- $('sub').textContent=`${D.servicio} → ${D.destino} · ${D.estaciones.length} estaciones · ${(D.estaciones.at(-1).dist/1000).toFixed(1)} km`;
+ $('sub').textContent=`${D.nombre} → ${D.destino} · ${D.estaciones.length} paradas · ${((D.estaciones.at(-1).dist-D.estaciones[0].dist)/1000).toFixed(1)} km`;
  $('pIco').textContent=D.servicio;$('pIco').style.background=color(D.servicio);dibujarMapa();tablaTramos();supuestos()}
 let MAP=null,capa=null,marcas={};
 function dibujarMapa(){if(typeof L==='undefined'){$('mapa').innerHTML='<div style="padding:30px;color:#5b6b82">No se pudo cargar el mapa (revisa la conexión o un bloqueador de contenido) y recarga la página.</div>';return}
@@ -110,13 +116,13 @@ function dibujarMapa(){if(typeof L==='undefined'){$('mapa').innerHTML='<div styl
  L.polyline(line,{color:color(D.servicio),weight:12,opacity:.18}).addTo(capa);
  const pl=L.polyline(line,{color:color(D.servicio),weight:5,opacity:.9}).addTo(capa);
  D.estaciones.forEach((e,i)=>{const m=L.circleMarker([e.lat,e.lon],{radius:i===sel?9:6,color:i===sel?'#1d4ed8':color(D.servicio),weight:i===sel?4:2.5,fillColor:'#fff',fillOpacity:1}).addTo(capa);
-  m.bindTooltip(e.nombre,{permanent:true,direction:i%2?'left':'right',offset:[i%2?-8:8,0],className:'estlbl'});m.on('click',()=>elegir(i))});
+  const fija=D.estaciones.length<=18||i===sel||i===0||i===D.estaciones.length-1;m.bindTooltip(e.nombre,{permanent:fija,direction:i%2?'left':'right',offset:[i%2?-8:8,0],className:'estlbl'});m.on('click',()=>elegir(i))});
  if(!dibujarMapa.encuadrado||dibujarMapa.trip!==D.trip_id){MAP.invalidateSize();setTimeout(()=>{MAP.invalidateSize();MAP.fitBounds(pl.getBounds(),{padding:[30,30]})},150);dibujarMapa.trip=D.trip_id;dibujarMapa.encuadrado=true}
  proy=true}
 function marcaBus(clave,la,lo,c){let m=marcas[clave];
  const html=`<div class="bus" style="background:${c}">${D.servicio}</div>`;
- if(!m){m=marcas[clave]=L.marker([la,lo],{icon:L.divIcon({html,className:'',iconSize:[32,22],iconAnchor:[16,11]}),zIndexOffset:1000}).addTo(capa);m._c=c}
- else{m.setLatLng([la,lo]);if(m._c!==c){m.setIcon(L.divIcon({html,className:'',iconSize:[32,22],iconAnchor:[16,11]}));m._c=c}}
+ if(!m){m=marcas[clave]=L.marker([la,lo],{icon:L.divIcon({html,className:'',iconSize:null,iconAnchor:[16,11]}),zIndexOffset:1000}).addTo(capa);m._c=c}
+ else{m.setLatLng([la,lo]);if(m._c!==c){m.setIcon(L.divIcon({html,className:'',iconSize:null,iconAnchor:[16,11]}));m._c=c}}
  m._vivo=true}
 function elegir(i){sel=i;$('estSel').value=i;dibujarMapa();tablaTramos()}
 function posEnTrazado(d){const p=D.trazado;let a=0,b=p.length-1;while(b-a>1){const m=(a+b)>>1;if(p[m][2]<=d)a=m;else b=m}
@@ -136,7 +142,7 @@ function tick(){const a=performance.now();if(corriendo)simT+=(a-ultimo)/1000*vel
   if(utiles.length){const p=utiles[0],m=Math.max(0,Math.round((p.ll-simT)/60));
    $('pMin').innerHTML=m===0?'Llegando':`${m} <small>min</small>`;$('pTxt').textContent=`Próximo ${D.servicio} en ${D.estaciones[sel].nombre}`+(p.lleno?' · viene lleno, el siguiente trae espacio':'');
    const hw=(D.salidas.find(w=>p.t0>=w.desde&&p.t0<w.hasta)||{intervalo:600}).intervalo;$('pBar').style.width=Math.max(4,100-((p.ll-simT)/hw)*100)+'%'}
-  else{$('pMin').textContent='–';$('pTxt').textContent='Sin salidas a esta hora';$('pBar').style.width='0'}
+  else{$('pMin').innerHTML='<small>Fuera de horario</small>';$('pTxt').textContent='Horario oficial en este sentido: '+D.salidas.map(w=>hhmm(w.desde)+'–'+hhmm(w.hasta)).join(', ')+'. Prueba ⇅ Sentido.';$('pBar').style.width='0'}
   $('lista').innerHTML=lista.slice(0,5).map(x=>{const m=Math.max(0,Math.round((x.ll-simT)/60));
    const tag=x.st.fs?'<span class="tag t-fs">fuera de servicio</span>':x.lleno?'<span class="tag t-lleno">lleno</span>':'<span class="tag t-ok">con espacio</span>';
    return`<div class="lleg"><span><b style="color:${color(D.servicio)}">${D.servicio}</b> → ${D.destino}${tag}</span><span class="min">${m===0?'ya':m+' min'}</span></div>`}).join('')||'<div style="color:var(--sub);font-size:13px">Sin buses en la próxima hora.</div>'}
@@ -144,10 +150,9 @@ function tick(){const a=performance.now();if(corriendo)simT+=(a-ultimo)/1000*vel
 function tablaTramos(){const E=D.estaciones,v=D.supuestos.velocidad_kmh/3.6;let h='<tr><th>Tramo</th><th class="n">m</th><th class="n">min</th></tr>',tot=0;
  for(let i=1;i<E.length;i++){const dm=E[i].dist-E[i-1].dist,s=dm/v+D.supuestos.detencion_s;tot+=s;h+=`<tr class="${i===sel||i-1===sel?'sel':''}"><td>${E[i-1].nombre} → ${E[i].nombre}</td><td class="n">${Math.round(dm)}</td><td class="n">${(s/60).toFixed(1)}</td></tr>`}
  $('tramos').innerHTML=h+`<tr><th>Recorrido completo</th><th class="n">${Math.round(E.at(-1).dist-E[0].dist)}</th><th class="n">${Math.round(tot/60)}</th></tr>`}
-function supuestos(){const s=D.supuestos;$('supuestos').innerHTML=`<summary>ⓘ Cómo se calcula</summary><p><b>Del horario oficial:</b> trazado de la ruta, estaciones, distancias e intervalo entre salidas. ${D.fuente}</p>
+function supuestos(){const s=D.supuestos;$('supuestos').innerHTML=`<summary>ⓘ Cómo se calcula</summary><p><b>Del horario oficial:</b> trazado de la ruta, estaciones, distancias e intervalo entre salidas. ${D.fuente}</p>${D.intervalo_supuesto?'<p><b>Intervalo entre salidas:</b> el feed no lo trae para esta ruta; se usa uno supuesto dentro de su horario oficial.</p>':''}
  <p><b>Calculado (la ATU aún no publica el GPS):</b> velocidad media de ${s.velocidad_kmh} km/h, ${s.detencion_s} s por estación, aforo (más buses llenos de 6:30 a 8:30) y ${Math.round(s.prob_fuera_servicio*100)} % de buses fuera de servicio. Cuando la ATU abra su GPS, estas posiciones pasan a ser medidas.</p>`}
 $('estSel').onchange=e=>elegir(Number(e.target.value));
-$('vel').querySelectorAll('button').forEach(b=>b.onclick=()=>{vel=Number(b.dataset.v);$('vel').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});
 $('hini').onchange=()=>{const[h,m]=$('hini').value.split(':').map(Number);simT=h*3600+m*60};
 window.addEventListener('resize',()=>MAP&&MAP.invalidateSize());
 init();requestAnimationFrame(tick);
