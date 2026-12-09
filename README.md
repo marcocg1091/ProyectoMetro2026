@@ -12,7 +12,12 @@ MVP en construcción (ola `mvp-naranjal-semanas-1-3`). Producto: `docs/producto/
 python -m unittest discover -s tests -v      # pruebas
 python -m metronow.simulador                 # conversar en la consola
 python -m metronow.simulador --hora 2026-12-15T07:10
+python -m metronow.web                       # chat web en http://localhost:8000
 ```
+
+## Despliegue
+
+Render (plan gratuito) con `render.yaml`: New → Blueprint → este repo. Pitch: `docs/pitch/pitch-demo-day.md`.
 
 ## Estructura
 

@@ -1,0 +1,3 @@
+# El núcleo usa solo la biblioteca estándar de Python 3.13.
+# Opcional, para interpretar y redactar con Claude (METRONOW_LLM=claude):
+# anthropic

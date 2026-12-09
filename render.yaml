@@ -1,0 +1,12 @@
+# Despliegue en Render (plan gratuito): Dashboard → New → Blueprint → elegir este repo.
+services:
+  - type: web
+    name: metronow
+    runtime: python
+    plan: free
+    buildCommand: python -m unittest discover -s tests
+    startCommand: python -m metronow.web
+    healthCheckPath: /salud
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.6
