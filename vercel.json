@@ -1,8 +1,10 @@
 {
-  "functions": {
-    "api/index.py": {
-      "includeFiles": "{metronow/**,data/gtfs/*.txt,data/referencia/**}"
+  "builds": [
+    {
+      "src": "api/index.py",
+      "use": "@vercel/python",
+      "config": { "includeFiles": ["metronow/**", "data/gtfs/*.txt", "data/referencia/**"] }
     }
-  },
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
+  ],
+  "routes": [{ "src": "/(.*)", "dest": "api/index.py" }]
 }
