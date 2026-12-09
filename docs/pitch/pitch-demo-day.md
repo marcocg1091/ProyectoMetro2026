@@ -1,14 +1,14 @@
-# Pitch Demo Day · MetroNow (3 minutos)
+# Pitch Demo Day · TransportPublic (3 minutos)
 
 Estructura de 30X: gancho 20 s · promesa 15 s · demo 70 s · rápido y fácil 15 s · por qué creerte 20 s · negocio 25 s · pedido 15 s. Cada cifra lleva su fuente en la columna derecha; si te preguntan, la tienes.
 
 | # | Tiempo | Qué dices | Fuente |
 |---|---|---|---|
 | 1 · Gancho | 0:00-0:20 | "Son las 7 de la mañana en el Terminal Naranjal. Llevas 20 minutos esperando el expreso. ¿Esperas o te vas en una combi? **Casi 1 de cada 2 pasajeros que encuestamos se fue al transporte informal la última vez que su bus demoró.** Y la propia ATU midió esperas de hasta **31 minutos** en los expresos de Naranjal este año." | Encuesta PUCP, 13 de 28, leída el 8-dic-2026. Mediciones de la ATU publicadas por RPP el 26-jun-2026 (n = 2 en 2026) |
-| 2 · Promesa | 0:20-0:35 | "MetroNow le dice al pasajero, por WhatsApp y sin instalar nada, si su servicio está operando, qué alternativas tiene en esa estación y si le conviene esperar. **Y nunca le inventa una hora de llegada.**" | PRD, sección 1 |
+| 2 · Promesa | 0:20-0:35 | "TransportPublic le dice al pasajero, por WhatsApp y sin instalar nada, si su servicio está operando, qué alternativas tiene en esa estación y si le conviene esperar. **Y nunca le inventa una hora de llegada.**" | PRD, sección 1 |
 | 3 · Demo | 0:35-1:45 | Ver el guion de la demo abajo | App en vivo + video de respaldo |
 | 4 · Rápido y fácil | 1:45-2:00 | "Escribes como hablas: '¿pasa el B?'. Una respuesta, un mensaje, con la fuente y la fecha del dato. Sin descargar nada." | — |
-| 5 · Por qué creerte | 2:00-2:20 | "Hoy ninguna fuente abierta publica llegadas del Metropolitano; por eso no las inventamos. Armamos el horario oficial de **70 rutas** desde el portal de la ATU y OpenStreetMap, y un verificador bloquea cualquier minuto inventado: **0 tiempos estimados en 1 264 respuestas de prueba**. Lideré producto y datos del proyecto MetroNow en la Escuela de Gobierno de la PUCP." | Reporte de integración del GTFS (9-dic-2026); prueba de barrera (`tests/test_barrera.py`) |
+| 5 · Por qué creerte | 2:00-2:20 | "Hoy ninguna fuente abierta publica llegadas del Metropolitano; por eso no las inventamos. Armamos el horario oficial de **70 rutas** desde el portal de la ATU y OpenStreetMap, y un verificador bloquea cualquier minuto inventado: **0 tiempos estimados en 1 264 respuestas de prueba**. Lideré producto y datos de TransportPublic, que nació como proyecto en la Escuela de Gobierno de la PUCP." | Reporte de integración del GTFS (9-dic-2026); prueba de barrera (`tests/test_barrera.py`) |
 | 6 · Negocio | 2:20-2:45 | "Para el pasajero es gratis. Quien paga es la innovación pública: un piloto con la ATU, y después analítica de esperas medidas, porque nuestro activo es **el histórico de esperas reales que medimos en la estación**, el que nadie publica. El costo por consulta es bajo: un modelo pequeño y una sola respuesta por consulta." | PVB, secciones 3 y 7. El costo exacto por consulta todavía no está medido: no des un número |
 | 7 · Pedido | 2:45-3:00 | "Les pido dos cosas para esta semana: **un contacto en la ATU** para pedir los datos de espera, y **10 personas que viajen desde Naranjal** para probarlo en hora punta. Escaneen el QR." | — |
 
