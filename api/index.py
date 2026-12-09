@@ -31,6 +31,6 @@ def app(environ, start_response):
     cuerpo = environ["wsgi.input"].read(min(largo, MAX_CUERPO + 1)) if largo else b""
     codigo, tipo, datos = atender_http(_bot, environ.get("REQUEST_METHOD", "GET"), environ.get("PATH_INFO", "/"), cuerpo)
     start_response(f"{codigo} {_RAZONES.get(codigo, '')}", [
-        ("Content-Type", tipo), ("Content-Length", str(len(datos))), ("X-Content-Type-Options", "nosniff"),
+        ("Content-Type", tipo), ("Content-Length", str(len(datos))), ("X-Content-Type-Options", "nosniff"), ("Cache-Control", "no-store"),
     ])
     return [datos]

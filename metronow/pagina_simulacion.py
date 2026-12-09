@@ -67,7 +67,7 @@ svg text{font-size:11.5px;fill:#334155;paint-order:stroke;stroke:#fff;stroke-wid
 <span class="live"><i></i>En movimiento</span><div id="reloj">--:--</div></header>
 <div class="barra"><div class="srvs" id="srvs"></div>
 <div class="ctl"><div class="seg" id="vel"><button data-v="1">×1</button><button data-v="10" class="on">×10</button><button data-v="30">×30</button></div>
-<input type="time" id="hini"><button class="play" id="play">⏸</button></div></div>
+<input type="time" id="hini"></div></div>
 <main><div class="mapa-card"><div id="mapa"></div>
 <div class="ley"><span><i style="background:var(--ok)"></i>Con espacio</span><span><i style="background:var(--lleno)"></i>Lleno</span><span><i style="background:var(--fs)"></i>Fuera de servicio</span></div></div>
 <aside>
@@ -100,9 +100,11 @@ async function cargar(trip){$('srvs').querySelectorAll('.srv').forEach(b=>b.clas
  $('sub').textContent=`${D.servicio} → ${D.destino} · ${D.estaciones.length} estaciones · ${(D.estaciones.at(-1).dist/1000).toFixed(1)} km`;
  $('pIco').textContent=D.servicio;$('pIco').style.background=color(D.servicio);dibujarMapa();tablaTramos();supuestos()}
 let MAP=null,capa=null,marcas={};
-function dibujarMapa(){if(!MAP){MAP=L.map('mapa',{zoomControl:true,attributionControl:true});
+function dibujarMapa(){if(typeof L==='undefined'){$('mapa').innerHTML='<div style="padding:30px;color:#5b6b82">No se pudo cargar el mapa (revisa la conexión o un bloqueador de contenido) y recarga la página.</div>';return}
+ if(!MAP){MAP=L.map('mapa',{zoomControl:true,attributionControl:true});
+  let fallos=0;const respaldo=()=>L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png',{maxZoom:19,subdomains:'abc',attribution:'&copy; colaboradores de OpenStreetMap, OSM France'});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
-   attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>'}).addTo(MAP)}
+   attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>'}).on('tileerror',function(){if(++fallos===4){this.remove();respaldo().addTo(MAP)}}).addTo(MAP)}
  if(capa)capa.remove();capa=L.layerGroup().addTo(MAP);marcas={};
  const line=D.trazado.map(p=>[p[0],p[1]]);
  L.polyline(line,{color:color(D.servicio),weight:12,opacity:.18}).addTo(capa);
@@ -147,6 +149,6 @@ function supuestos(){const s=D.supuestos;$('supuestos').innerHTML=`<summary>ⓘ 
 $('estSel').onchange=e=>elegir(Number(e.target.value));
 $('vel').querySelectorAll('button').forEach(b=>b.onclick=()=>{vel=Number(b.dataset.v);$('vel').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});
 $('hini').onchange=()=>{const[h,m]=$('hini').value.split(':').map(Number);simT=h*3600+m*60};
-$('play').onclick=()=>{corriendo=!corriendo;$('play').textContent=corriendo?'⏸':'▶'};
+window.addEventListener('resize',()=>MAP&&MAP.invalidateSize());
 init();requestAnimationFrame(tick);
 </script></body></html>"""

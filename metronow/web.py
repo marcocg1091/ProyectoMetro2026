@@ -81,6 +81,7 @@ def crear_manejador(bot):
             self.send_header("Content-Type", tipo)
             self.send_header("Content-Length", str(len(datos)))
             self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("Cache-Control", "no-store")
             self.end_headers()
             self.wfile.write(datos)
 
