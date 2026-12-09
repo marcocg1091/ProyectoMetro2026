@@ -21,6 +21,7 @@ header h1{font-size:19px;margin:0}header small{display:block;font-size:12px;opac
 .barra{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 18px;background:var(--card);border-bottom:1px solid var(--line)}
 .srvs{display:flex;gap:6px;flex-wrap:wrap;max-height:96px;overflow:auto;flex:1 1 100%}
 .srv{border:2px solid transparent;border-radius:12px;padding:7px 12px;font-weight:800;font-size:13px;color:#fff;cursor:pointer;opacity:.55;transition:.15s}
+.srv.off{opacity:.28;filter:grayscale(.6)}
 .srv.on{opacity:1;border-color:#14213d22;transform:scale(1.06);box-shadow:0 4px 12px rgba(0,0,0,.15)}
 .ctl{margin-left:auto;display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub)}
 .seg{display:flex;background:var(--bg);border-radius:10px;padding:3px}.seg button{border:0;background:transparent;padding:6px 10px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--txt)}
@@ -67,7 +68,7 @@ svg text{font-size:11.5px;fill:#334155;paint-order:stroke;stroke:#fff;stroke-wid
 <span class="live"><i></i>En movimiento</span><div id="reloj">--:--</div></header>
 <div class="barra"><div class="seg" id="tabs"><button data-s="metropolitano" class="on">Metropolitano</button><button data-s="metro">Metro</button><button data-s="corredor">Corredores</button><button data-s="alimentador">Alimentadores</button></div><button class="play" id="sentido" title="Cambiar sentido">⇅ Sentido</button><div class="srvs" id="srvs"></div>
 <div class="ctl"><input type="time" id="hini"></div></div>
-<main><div class="mapa-card"><div id="mapa"></div>
+<main><div class="mapa-card"><div id="mapa"></div><div id="aviso" style="display:none;position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:600;background:#fff;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:12px 16px;font-size:14px;max-width:520px;text-align:center"></div>
 <div class="ley"><span><i style="background:var(--ok)"></i>Con espacio</span><span><i style="background:var(--lleno)"></i>Lleno</span><span><i style="background:var(--fs)"></i>Fuera de servicio</span></div></div>
 <aside>
 <div class="card"><h2>Tu estación</h2><select class="est" id="estSel"></select>
@@ -95,6 +96,8 @@ async function init(){LISTA=await(await fetch('/api/simulacion/servicios')).json
 function pintarChips(){const vistos=new Set(),rutas=LISTA.filter(x=>x.sistema===SIST&&!vistos.has(x.route_id)&&vistos.add(x.route_id));
  $('srvs').innerHTML=rutas.map(x=>`<button class="srv" style="background:${colorRuta(x)}" data-r="${x.route_id}" title="${x.destino}">${x.servicio}</button>`).join('');
  $('srvs').querySelectorAll('.srv').forEach(b=>b.onclick=()=>elegirRuta(b.dataset.r))}
+function operaAhora(v,t){t=t%86400;return v.some(([a,b])=>(t>=a&&t<=b)||(t+86400>=a&&t+86400<=b))}
+function marcarChips(){const vis=new Set();$('srvs').querySelectorAll('.srv').forEach(b=>{const op=LISTA.filter(x=>x.route_id===b.dataset.r);b.classList.toggle('off',!op.some(x=>operaAhora(x.ventanas,simT)));b.title=b.classList.contains('off')?'Fuera de horario ahora':''})}
 function elegirRuta(rid){RUTA=rid;const op=LISTA.filter(x=>x.route_id===rid);const t=op.find(x=>x.sentido===SENT)||op[0];if(t){SENT=t.sentido;cargar(t.trip_id)}
  $('srvs').querySelectorAll('.srv').forEach(b=>b.classList.toggle('on',b.dataset.r===rid))}
 async function cargar(trip){
@@ -138,6 +141,11 @@ function tick(){const a=performance.now();if(corriendo)simT+=(a-ultimo)/1000*vel
    if(b){const[la,lo]=posEnTrazado(b.d),lleno=!st.fs&&b.i>=st.llenoDesde,c=st.fs?'#94a3b8':lleno?'#ea580c':'#16a34a';marcaBus(t0,la,lo,c)}
    const ll=t0+arr[sel];if(ll>=simT-20&&ll-simT<60*60&&t0<=simT+3600)lista.push({ll,st,lleno:!st.fs&&sel>=st.llenoDesde,t0})}
   for(const k in marcas)if(!marcas[k]._vivo){marcas[k].remove();delete marcas[k]}
+  const hay=Object.keys(marcas).length>0,av=$('aviso');
+  if(!hay){const prox=D.salidas.map(w=>w.desde).sort((a,b)=>a-b);const sig=prox.find(x=>x>simT%86400)??prox[0];
+   const html=`<b>El ${D.servicio} no circula a esta hora.</b><br>Horario oficial en este sentido: ${D.salidas.map(w=>hhmm(w.desde)+'–'+hhmm(w.hasta)).join(', ')}.<br><button class="play" style="margin-top:8px" id="saltar">Ver a las ${hhmm(sig)}</button>`;
+   av.style.display='block';if(av._h!==html){av._h=html;av.innerHTML=html;$('saltar').onclick=()=>{simT=sig+90;$('hini').value=hhmm(simT)}}}else{av.style.display='none';av._h=''}
+  if(Math.floor(a/1000)!==tick._s){tick._s=Math.floor(a/1000);marcarChips()}
   lista.sort((a,b)=>a.ll-b.ll);const utiles=lista.filter(x=>!x.st.fs);
   if(utiles.length){const p=utiles[0],m=Math.max(0,Math.round((p.ll-simT)/60));
    $('pMin').innerHTML=m===0?'Llegando':`${m} <small>min</small>`;$('pTxt').textContent=`Próximo ${D.servicio} en ${D.estaciones[sel].nombre}`+(p.lleno?' · viene lleno, el siguiente trae espacio':'');

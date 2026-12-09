@@ -72,7 +72,8 @@ def servicios_disponibles() -> list[dict]:
             elegido[clave] = {"_rank": rank, "trip_id": trip_id, "route_id": v["route_id"], "sentido": int(v["direction_id"]),
                               "servicio": rutas[v["route_id"]]["route_short_name"] or v["route_id"], "destino": v["trip_headsign"],
                               "sistema": sistema(v["route_id"]),
-                              "para_naranjal": any(x["stop_id"] == config.ESTACION_NARANJAL for x in secuencias[trip_id])}
+                              "para_naranjal": any(x["stop_id"] == config.ESTACION_NARANJAL for x in secuencias[trip_id]),
+                              "ventanas": [[w["desde"], w["hasta"]] for w in _salidas(v | {"trip_id": trip_id}, frecuencias, ventanas)[0]]}
     orden = {"metropolitano": 0, "metro": 1, "corredor": 2, "alimentador": 3}
     salida = [{k: x for k, x in e.items() if k != "_rank"} for e in elegido.values()]
     return sorted(salida, key=lambda x: (orden[x["sistema"]], x["route_id"], x["sentido"]))
@@ -86,12 +87,13 @@ def _segundos(hhmmss: str) -> int:
 def _salidas(trip: dict, frecuencias: dict, ventanas: dict) -> tuple[list[dict], bool]:
     """(salidas, intervalo_supuesto). Usa frequencies.txt; si no hay, la ventana oficial con un intervalo supuesto."""
     if trip["trip_id"] in frecuencias:
-        return [{"desde": _segundos(f["start_time"]), "hasta": _segundos(f["end_time"]), "intervalo": int(f["headway_secs"])}
-                for f in frecuencias[trip["trip_id"]]], False
+        unicas = sorted({(_segundos(f["start_time"]), _segundos(f["end_time"]), int(f["headway_secs"])) for f in frecuencias[trip["trip_id"]]})
+        return [{"desde": a, "hasta": b, "intervalo": c} for a, b, c in unicas], False
     filas = [w for w in ventanas.get(trip["route_id"], []) if w["trip_id"] in ("", trip["trip_id"])]
     del_dia = [w for w in filas if w["service_id"] == trip["service_id"]] or filas
     paso = INTERVALO_SUPUESTO[sistema(trip["route_id"])]
-    return [{"desde": _segundos(w["start_time"]), "hasta": _segundos(w["end_time"]), "intervalo": paso} for w in del_dia], True
+    unicas = sorted({(_segundos(w["start_time"]), _segundos(w["end_time"])) for w in del_dia})
+    return [{"desde": a, "hasta": b, "intervalo": paso} for a, b in unicas], True
 
 
 def _dist_estaciones(estaciones: list[dict], puntos: list[tuple]) -> None:
