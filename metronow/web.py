@@ -85,8 +85,8 @@ def atender_http(bot, metodo: str, ruta: str, cuerpo: bytes) -> tuple[int, str, 
             datetime.fromisoformat(datos["hora"]).replace(tzinfo=config.ZONA_LIMA)
             if datos.get("hora") else datetime.now(config.ZONA_LIMA)
         )
-    except (ValueError, TypeError, KeyError, AttributeError):
-        return 400, JSON, b'{"error":"solicitud invalida"}'
+    except (ValueError, TypeError, KeyError, AttributeError) as e:
+        return 400, JSON, _json({"error": "solicitud invalida", "detalle": type(e).__name__, "largo": len(cuerpo)})
     if not texto:
         return 400, JSON, b'{"error":"mensaje vacio"}'
     respuesta = bot.atender("web:" + sesion, texto, hora)
