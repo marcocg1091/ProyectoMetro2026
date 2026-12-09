@@ -46,7 +46,9 @@ def _linea_servicio(res: ResultadoMotor) -> str:
     if res.estado == "operando":
         cab = f"El **{s} está operando** ahora, rumbo a {res.destino}."
     else:
-        cab = f"El **{s} no está operando** ahora."
+        cab = f"Lo siento, el **{s} no está operando** ahora" + (" porque hoy es feriado." if res.feriado and not res.ventanas_del_dia else ".")
+    if not res.ventanas_del_dia:
+        return f"{cab} Hoy no tiene salidas programadas."
     if res.sale_de_estacion:
         detalle = f"Su horario de salida desde Naranjal es {_horario(res)}{imagen}."
     else:
@@ -67,10 +69,10 @@ def _sugerencia(res: ResultadoMotor) -> str:
     """BR-04 versión mínima: nunca afirma que una alternativa llega antes sin un rango que lo respalde."""
     s = _nombre(res.servicio or "")
     if res.estado == "no_para_en_estacion":
-        return "Las alternativas de arriba sí paran en Naranjal y operan según el horario oficial." if res.alternativas else ""
+        return "Te conviene tomar una de las alternativas de arriba: sí paran en Naranjal y están operando." if res.alternativas else ""
     if res.estado == "no_operando":
         if res.alternativas:
-            return f"Según el horario oficial, el {s} no va a pasar por ahora; las alternativas de arriba sí operan."
+            return f"Para no perder tiempo esperando el {s}, te conviene tomar una de las alternativas de arriba: sí están operando ahora."
         return ""
     if res.alternativas and not (res.rango and all(a.rango for a in res.alternativas)):
         return "No tengo datos para saber cuál pasa antes: el horario oficial no lo dice."
@@ -86,11 +88,10 @@ def redactar(res: ResultadoMotor, consulta: Consulta) -> str:
         return textos.OTRO_TEMA
     if res.estado == "no_entendido":
         return textos.NO_SE_NO_ENTENDIDO
-    if res.estado == "feriado":
-        return textos.NO_SE_FERIADO
-
     s = _nombre(res.servicio or "")
     partes: list[str] = []
+    if res.feriado:
+        partes.append(textos.FERIADO.format(nombre=res.feriado))
     if consulta.intencion == "minutos":
         partes.append(textos.PIDE_MINUTOS.format(servicio=s))
     if res.estado == "no_para_en_estacion":

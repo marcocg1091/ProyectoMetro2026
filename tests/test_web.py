@@ -57,4 +57,4 @@ class TestSimulacion(unittest.TestCase):
 
     def test_pagina_dice_que_es_simulacion(self):
         from metronow.pagina_simulacion import PAGINA_SIMULACION
-        self.assertIn("SIMULACIÓN ILUSTRATIVA", PAGINA_SIMULACION)
+        self.assertIn("sin GPS en vivo", PAGINA_SIMULACION)

@@ -29,14 +29,14 @@ def _ventana_activa(ventanas: list[Ventana], momento: datetime) -> tuple[Ventana
     for dia in calendario.candidatos_dia_servicio(momento):
         seg = calendario.segundos_desde(dia, momento)
         for v in ventanas:
-            if dia.weekday() in calendario.dias_de_tipo(v.tipo_dia) and calendario.dentro(v.inicio, v.fin, seg):
+            if calendario.dia_semana(dia) in calendario.dias_de_tipo(v.tipo_dia) and calendario.dentro(v.inicio, v.fin, seg):
                 return v, dia
     return None
 
 
 def _ventanas_de_hoy(ventanas: list[Ventana], hoy: date) -> list[Ventana]:
     return sorted(
-        (v for v in ventanas if hoy.weekday() in calendario.dias_de_tipo(v.tipo_dia)), key=lambda v: v.inicio
+        (v for v in ventanas if calendario.dia_semana(hoy) in calendario.dias_de_tipo(v.tipo_dia)), key=lambda v: v.inicio
     )
 
 
@@ -71,8 +71,6 @@ def resolver(
         res.estado, res.vencido = "vencido", True
     elif servicio in (None, DESCONOCIDO) or not feed.existe(servicio):
         res.estado = "no_entendido"
-    elif calendario.es_feriado(momento.date()):
-        res.estado = "feriado"
     elif not feed.para_en(servicio, sentido, estacion) or not feed.ventanas_de(servicio, sentido):
         res.estado = "no_para_en_estacion"
     else:
@@ -82,6 +80,7 @@ def resolver(
         del_dia = _ventanas_de_hoy(ventanas, hoy)
         res.estado = "operando" if activa else "no_operando"
         res.dia_servicio = hoy
+        res.feriado = calendario.nombre_feriado(hoy)
         res.tipo_dia = (activa[0] if activa else (del_dia[0] if del_dia else ventanas[0])).tipo_dia
         res.ventanas_del_dia = [(formato_hora(v.inicio), formato_hora(v.fin)) for v in del_dia]
         res.origen_ventana = (activa[0] if activa else (del_dia[0] if del_dia else ventanas[0])).origen_ventana
@@ -91,8 +90,8 @@ def resolver(
         if buscar_rango:
             res.rango = buscar_rango(servicio, sentido, momento)
 
-    # Alternativas: solo si el dato está vigente y no es feriado (BR-04, BR-05, S-A4).
-    if res.estado not in ("vencido", "feriado"):
+    # Alternativas: solo si el dato está vigente (BR-04, BR-05). En feriado rige el horario de domingo.
+    if res.estado != "vencido":
         for otro in feed.servicios_que_paran(estacion, sentido):
             if otro == servicio:
                 continue

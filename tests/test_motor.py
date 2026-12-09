@@ -63,10 +63,14 @@ class TestMotor(unittest.TestCase):
     def test_ultimo_dia_vigente(self):
         self.assertEqual(r("SX", lima("2026-12-16 07:10")).estado, "operando")
 
-    def test_feriado(self):
-        res = r("SX", lima("2026-12-08 07:10"))
-        self.assertEqual(res.estado, "feriado")
-        self.assertEqual(res.alternativas, [])
+    def test_feriado_rige_horario_de_domingo(self):
+        feriado = r("A", lima("2026-12-08 07:10"))  # martes feriado
+        domingo = r("A", lima("2026-12-13 07:10"))
+        self.assertTrue(feriado.feriado)
+        self.assertEqual(feriado.estado, domingo.estado)
+        self.assertEqual(feriado.ventanas_del_dia, domingo.ventanas_del_dia)
+        self.assertEqual([a.servicio for a in feriado.alternativas], [a.servicio for a in domingo.alternativas])
+        self.assertEqual(r("SX", lima("2026-12-08 07:10")).estado, "no_operando")
 
     def test_lechucero_despues_de_medianoche(self):
         self.assertEqual(r("LECHUCERO", lima("2026-12-12 01:00")).estado, "operando")  # sábado 1:00

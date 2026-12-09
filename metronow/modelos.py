@@ -59,4 +59,5 @@ class ResultadoMotor:
     fuente: str = ""
     fecha_lectura: date | None = None
     vencido: bool = False
+    feriado: str = ""  # nombre del feriado si el día de servicio es feriado (rige horario de domingo)
     cifras_permitidas: set[str] = field(default_factory=set)

@@ -15,11 +15,11 @@ ORIGEN_DISTINTO = "Sale de {origen} {horario} (horario de salida, no de paso por
 NO_PARA = "Según el horario oficial, el {servicio} no para en Naranjal rumbo {sentido}."
 NO_SE_VENCIDO = (
     "No sé. El horario que tengo del portal de la ATU se leyó el {fecha} y ya tiene más de {dias} días, "
-    "así que no puedo confirmarlo. Revisa los letreros de la estación."
+    "y prefiero no darte un dato que puede haber cambiado. Estoy actualizándolo; vuelve a preguntarme en un rato."
 )
-NO_SE_FERIADO = (
-    "No sé. Hoy es feriado y el portal de la ATU no publica horarios de feriado, "
-    "así que no puedo confirmar qué servicios operan. Revisa los letreros de la estación."
+FERIADO = (
+    "Hoy es feriado ({nombre}), así que el Metropolitano funciona con horario de domingo y feriados: "
+    "no operan todas las líneas, solo algunas. Te cuento cuáles te sirven:"
 )
 NO_SE_NO_ENTENDIDO = (
     "No sé qué servicio buscas. Puedo decirte si un servicio del Metropolitano está operando en Naranjal "
@@ -44,4 +44,4 @@ AVISO_PRIVACIDAD = (
     "No se usan para perfilarte ni para entrenar modelos. Si no estás de acuerdo, no sigas escribiendo."
 )
 CIERRE = "Tú decides."
-ERROR_SEGURO = "No puedo responder eso ahora. Revisa los letreros de la estación."
+ERROR_SEGURO = "Disculpa, no pude responder eso ahora. Inténtalo de nuevo en un momento."

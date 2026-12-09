@@ -56,3 +56,18 @@ def _feriados() -> frozenset[date]:
 
 def es_feriado(dia: date) -> bool:
     return dia in _feriados()
+
+
+@lru_cache(maxsize=1)
+def _nombres_feriados() -> dict[date, str]:
+    with open(config.RUTA_FERIADOS, encoding="utf-8", newline="") as f:
+        return {date.fromisoformat(r["fecha"]): r["nombre"] for r in csv.DictReader(f)}
+
+
+def nombre_feriado(dia: date) -> str:
+    return _nombres_feriados().get(dia, "")
+
+
+def dia_semana(dia: date) -> int:
+    """Día de la semana que rige el horario (0 = lunes). En feriado rige el horario de domingo (decisión del 9-dic-2026)."""
+    return 6 if es_feriado(dia) else dia.weekday()
