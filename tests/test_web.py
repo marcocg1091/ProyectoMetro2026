@@ -44,3 +44,17 @@ class TestWeb(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSimulacion(unittest.TestCase):
+    def test_datos_ruta_a(self):
+        from metronow.simulacion import datos_simulacion, servicios_disponibles
+        self.assertIn("A_0_LV", [s["trip_id"] for s in servicios_disponibles()])
+        d = datos_simulacion("A_0_LV")
+        self.assertEqual(d["estaciones"][0]["nombre"], "Naranjal")
+        self.assertGreater(len(d["trazado"]), 100)
+        self.assertIsNone(datos_simulacion("NO_EXISTE"))
+
+    def test_pagina_dice_que_es_simulacion(self):
+        from metronow.pagina_simulacion import PAGINA_SIMULACION
+        self.assertIn("SIMULACIÓN ILUSTRATIVA", PAGINA_SIMULACION)

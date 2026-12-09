@@ -39,7 +39,7 @@ form{display:flex;gap:6px;padding:8px;background:#f0f0f0}form input{flex:1;paddi
 form button{background:var(--verde);color:#fff;border:0;border-radius:20px;padding:0 16px;font-size:15px}
 footer{font-size:11px;color:#555;text-align:center;padding:4px 8px 8px;background:#f0f0f0}
 </style></head><body><div class="app">
-<header><b>MetroNow</b><small>Terminal Naranjal · horario oficial de la ATU · sin horas de llegada inventadas</small></header>
+<header><b>MetroNow</b><small>Terminal Naranjal · horario oficial de la ATU · sin horas de llegada inventadas</small><a href="/simulacion" style="color:#cfe;font-size:12px">Ver simulación ilustrativa de buses con GPS →</a></header>
 <div class="hora"><label><input type="radio" name="modo" value="demo" checked> Hora simulada</label>
 <input type="datetime-local" id="hdemo" value="__HORA_DEMO__"><label><input type="radio" name="modo" value="ahora"> Hora real</label></div>
 <div id="chat"></div>
@@ -66,8 +66,19 @@ def _json(obj) -> bytes:
 def atender_http(bot, metodo: str, ruta: str, cuerpo: bytes) -> tuple[int, str, bytes]:
     """Lógica HTTP común al servidor local y a la función de Vercel: (código, tipo, cuerpo)."""
     JSON = "application/json; charset=utf-8"
-    ruta = ruta.split("?", 1)[0]
+    ruta, _, consulta = ruta.partition("?")
     if metodo == "GET":
+        if ruta == "/simulacion":
+            from .pagina_simulacion import PAGINA_SIMULACION
+            return 200, "text/html; charset=utf-8", PAGINA_SIMULACION.encode("utf-8")
+        if ruta == "/api/simulacion/servicios":
+            from .simulacion import servicios_disponibles
+            return 200, JSON, _json(servicios_disponibles())
+        if ruta == "/api/simulacion":
+            from urllib.parse import parse_qs
+            from .simulacion import datos_simulacion
+            datos = datos_simulacion(parse_qs(consulta).get("trip", ["A_0_LV"])[0][:40])
+            return (200, JSON, _json(datos)) if datos else (404, JSON, b'{"error":"servicio no encontrado"}')
         if ruta in ("/", "/index.html"):
             return 200, "text/html; charset=utf-8", PAGINA.replace("__HORA_DEMO__", HORA_DEMO).encode("utf-8")
         if ruta == "/salud":
