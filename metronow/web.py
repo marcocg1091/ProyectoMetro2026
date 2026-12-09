@@ -59,46 +59,58 @@ for(const s of['¿pasa el B?','¿me conviene esperar el SX?','¿en cuánto llega
 </script></body></html>"""
 
 
-def crear_manejador(bot):
-    pagina = PAGINA.replace("__HORA_DEMO__", HORA_DEMO).encode("utf-8")
+def _json(obj) -> bytes:
+    return json.dumps(obj, ensure_ascii=False).encode("utf-8")
 
+
+def atender_http(bot, metodo: str, ruta: str, cuerpo: bytes) -> tuple[int, str, bytes]:
+    """Lógica HTTP común al servidor local y a la función de Vercel: (código, tipo, cuerpo)."""
+    JSON = "application/json; charset=utf-8"
+    ruta = ruta.split("?", 1)[0]
+    if metodo == "GET":
+        if ruta in ("/", "/index.html"):
+            return 200, "text/html; charset=utf-8", PAGINA.replace("__HORA_DEMO__", HORA_DEMO).encode("utf-8")
+        if ruta == "/salud":
+            return 200, JSON, b'{"ok":true}'
+        return 404, JSON, b'{"error":"no encontrado"}'
+    if metodo != "POST" or ruta != "/api/mensaje":
+        return 404, JSON, b'{"error":"no encontrado"}'
+    if len(cuerpo) > MAX_CUERPO:
+        return 413, JSON, b'{"error":"mensaje muy largo"}'
+    try:
+        datos = json.loads(cuerpo or b"{}")
+        texto = str(datos.get("texto", "")).strip()[:300]
+        sesion = str(datos.get("sesion") or secrets.token_hex(8))[:64]
+        hora = (
+            datetime.fromisoformat(datos["hora"]).replace(tzinfo=config.ZONA_LIMA)
+            if datos.get("hora") else datetime.now(config.ZONA_LIMA)
+        )
+    except (ValueError, TypeError, KeyError, AttributeError):
+        return 400, JSON, b'{"error":"solicitud invalida"}'
+    if not texto:
+        return 400, JSON, b'{"error":"mensaje vacio"}'
+    respuesta = bot.atender("web:" + sesion, texto, hora)
+    return 200, JSON, _json({"respuesta": respuesta, "hora": hora.isoformat()})
+
+
+def crear_manejador(bot):
     class Manejador(BaseHTTPRequestHandler):
-        def _responder(self, codigo, cuerpo: bytes, tipo="application/json; charset=utf-8"):
+        def _atender(self, metodo):
+            largo = int(self.headers.get("Content-Length", 0) or 0)
+            cuerpo = self.rfile.read(min(largo, MAX_CUERPO + 1)) if largo else b""
+            codigo, tipo, datos = atender_http(bot, metodo, self.path, cuerpo)
             self.send_response(codigo)
             self.send_header("Content-Type", tipo)
-            self.send_header("Content-Length", str(len(cuerpo)))
+            self.send_header("Content-Length", str(len(datos)))
             self.send_header("X-Content-Type-Options", "nosniff")
             self.end_headers()
-            self.wfile.write(cuerpo)
+            self.wfile.write(datos)
 
         def do_GET(self):
-            if self.path in ("/", "/index.html"):
-                self._responder(200, pagina, "text/html; charset=utf-8")
-            elif self.path == "/salud":
-                self._responder(200, b'{"ok":true}')
-            else:
-                self._responder(404, b'{"error":"no encontrado"}')
+            self._atender("GET")
 
         def do_POST(self):
-            if self.path != "/api/mensaje":
-                return self._responder(404, b'{"error":"no encontrado"}')
-            largo = int(self.headers.get("Content-Length", 0))
-            if largo > MAX_CUERPO:
-                return self._responder(413, b'{"error":"mensaje muy largo"}')
-            try:
-                datos = json.loads(self.rfile.read(largo) or b"{}")
-                texto = str(datos.get("texto", "")).strip()[:300]
-                sesion = str(datos.get("sesion") or secrets.token_hex(8))[:64]
-                hora = (
-                    datetime.fromisoformat(datos["hora"]).replace(tzinfo=config.ZONA_LIMA)
-                    if datos.get("hora") else datetime.now(config.ZONA_LIMA)
-                )
-            except (ValueError, TypeError, KeyError):
-                return self._responder(400, b'{"error":"solicitud invalida"}')
-            if not texto:
-                return self._responder(400, b'{"error":"mensaje vacio"}')
-            respuesta = bot.atender("web:" + sesion, texto, hora)
-            self._responder(200, json.dumps({"respuesta": respuesta, "hora": hora.isoformat()}, ensure_ascii=False).encode("utf-8"))
+            self._atender("POST")
 
         def log_message(self, *args):  # sin registro de consultas en la consola
             pass
