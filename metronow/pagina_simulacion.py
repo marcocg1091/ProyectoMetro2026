@@ -8,6 +8,8 @@ PAGINA_SIMULACION = r"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#2563eb">
 <title>MetroNow · Mapa de buses</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <style>
 :root{--bg:#f5f8fc;--card:#fff;--txt:#14213d;--sub:#5b6b82;--line:#e3e8ef;--pri:#2563eb;--ok:#16a34a;--lleno:#ea580c;--fs:#94a3b8;--sh:0 6px 24px rgba(20,33,61,.08)}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt)}
@@ -28,7 +30,15 @@ header h1{font-size:19px;margin:0}header small{display:block;font-size:12px;opac
 main{display:grid;grid-template-columns:minmax(320px,1fr) 390px;gap:14px;padding:14px 18px;height:calc(100dvh - 140px)}
 @media(max-width:900px){main{grid-template-columns:1fr;height:auto}#mapa{height:68vh}.ctl{margin-left:0}}
 .mapa-card{background:var(--card);border-radius:18px;box-shadow:var(--sh);position:relative;overflow:hidden}
-#mapa{width:100%;height:100%;display:block;background:radial-gradient(circle at 30% 20%,#eef6ff,#fff 60%)}
+#mapa{width:100%;height:100%}
+.ley{z-index:500}
+.bus{display:flex;align-items:center;justify-content:center;border-radius:8px;color:#fff;font-weight:800;font-size:10px;border:2.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35);width:32px;height:22px;transition:background .3s}
+.bus::after{content:"";position:absolute;inset:-6px;border-radius:12px;border:2px solid currentColor;opacity:0}
+.estlbl{background:rgba(255,255,255,.9);border:0;box-shadow:0 1px 4px rgba(0,0,0,.15);font-weight:600;font-size:11px;padding:2px 6px;border-radius:6px}
+.leaflet-tooltip-left.estlbl::before,.leaflet-tooltip-right.estlbl::before{display:none}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;background:rgba(255,255,255,.92);color:#166534;padding:5px 10px;border-radius:999px}
+.live i{width:8px;height:8px;border-radius:50%;background:#16a34a;animation:lp 1.6s infinite}
+@keyframes lp{0%{box-shadow:0 0 0 0 rgba(22,163,74,.6)}70%{box-shadow:0 0 0 8px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
 .ley{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.92);border-radius:12px;padding:6px 10px;font-size:12px;display:flex;gap:12px;box-shadow:var(--sh)}
 .ley i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:4px;vertical-align:-1px}
 aside{overflow:auto;display:flex;flex-direction:column;gap:12px}
@@ -54,11 +64,11 @@ svg text{font-size:11.5px;fill:#334155;paint-order:stroke;stroke:#fff;stroke-wid
 <header><a class="back" href="/" title="Volver al chat">←</a>
 <div><h1>Mapa de buses</h1><small id="sub">Ruta, estaciones y salidas del horario oficial</small></div>
 <span class="demo" title="La ATU todavía no publica el GPS de los buses. Las posiciones, el aforo y los minutos se calculan con supuestos (ver 'Cómo se calcula').">ⓘ Demo · posiciones calculadas, sin GPS en vivo</span>
-<div id="reloj">--:--</div></header>
+<span class="live"><i></i>En movimiento</span><div id="reloj">--:--</div></header>
 <div class="barra"><div class="srvs" id="srvs"></div>
 <div class="ctl"><div class="seg" id="vel"><button data-v="1">×1</button><button data-v="10" class="on">×10</button><button data-v="30">×30</button></div>
 <input type="time" id="hini"><button class="play" id="play">⏸</button></div></div>
-<main><div class="mapa-card"><svg id="mapa"></svg>
+<main><div class="mapa-card"><div id="mapa"></div>
 <div class="ley"><span><i style="background:var(--ok)"></i>Con espacio</span><span><i style="background:var(--lleno)"></i>Lleno</span><span><i style="background:var(--fs)"></i>Fuera de servicio</span></div></div>
 <aside>
 <div class="card"><h2>Tu estación</h2><select class="est" id="estSel"></select>
@@ -89,18 +99,23 @@ async function cargar(trip){$('srvs').querySelectorAll('.srv').forEach(b=>b.clas
  $('estSel').innerHTML=D.estaciones.map((e,i)=>`<option value="${i}">${e.nombre}</option>`).join('');$('estSel').value=sel;
  $('sub').textContent=`${D.servicio} → ${D.destino} · ${D.estaciones.length} estaciones · ${(D.estaciones.at(-1).dist/1000).toFixed(1)} km`;
  $('pIco').textContent=D.servicio;$('pIco').style.background=color(D.servicio);dibujarMapa();tablaTramos();supuestos()}
-function dibujarMapa(){const svg=$('mapa');svg.innerHTML='';const W=svg.clientWidth||600,H=svg.clientHeight||700;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
- const pts=D.trazado,k=Math.cos(pts[0][0]*Math.PI/180);let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
- for(const[la,lo]of pts){const x=lo*k,y=-la;x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
- const pad=50,s=Math.min((W-2*pad-200)/(x1-x0||1e-9),(H-2*pad)/(y1-y0||1e-9)),ox=(W-(x1-x0)*s)/2,oy=(H-(y1-y0)*s)/2;
- proy=(la,lo)=>[ox+(lo*k-x0)*s,oy+(-la-y0)*s];const line=pts.map(p=>proy(p[0],p[1]).join(',')).join(' ');
- el('polyline',{points:line,fill:'none',stroke:color(D.servicio),'stroke-width':12,'stroke-linecap':'round','stroke-linejoin':'round',opacity:.12});
- el('polyline',{points:line,fill:'none',stroke:color(D.servicio),'stroke-width':4,'stroke-linecap':'round','stroke-linejoin':'round',opacity:.75});
- D.estaciones.forEach((e,i)=>{const[x,y]=proy(e.lat,e.lon),g=el('g',{class:'est-g'+(i===sel?' sel':'')});
-  if(i===sel)el('circle',{cx:x,cy:y,r:8,fill:color(D.servicio),class:'pulse'},g);
-  el('circle',{cx:x,cy:y,r:i===sel?8:5.5,fill:'#fff',stroke:i===sel?'#1d4ed8':color(D.servicio),'stroke-width':i===sel?4:2.5},g);
-  const t=el('text',{x:x+(i%2?-12:12),y:y+4,'text-anchor':i%2?'end':'start'},g);t.textContent=e.nombre;g.onclick=()=>elegir(i)});
- el('g',{id:'buses'})}
+let MAP=null,capa=null,marcas={};
+function dibujarMapa(){if(!MAP){MAP=L.map('mapa',{zoomControl:true,attributionControl:true});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
+   attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>'}).addTo(MAP)}
+ if(capa)capa.remove();capa=L.layerGroup().addTo(MAP);marcas={};
+ const line=D.trazado.map(p=>[p[0],p[1]]);
+ L.polyline(line,{color:color(D.servicio),weight:12,opacity:.18}).addTo(capa);
+ const pl=L.polyline(line,{color:color(D.servicio),weight:5,opacity:.9}).addTo(capa);
+ D.estaciones.forEach((e,i)=>{const m=L.circleMarker([e.lat,e.lon],{radius:i===sel?9:6,color:i===sel?'#1d4ed8':color(D.servicio),weight:i===sel?4:2.5,fillColor:'#fff',fillOpacity:1}).addTo(capa);
+  m.bindTooltip(e.nombre,{permanent:true,direction:i%2?'left':'right',offset:[i%2?-8:8,0],className:'estlbl'});m.on('click',()=>elegir(i))});
+ if(!dibujarMapa.encuadrado||dibujarMapa.trip!==D.trip_id){MAP.invalidateSize();setTimeout(()=>{MAP.invalidateSize();MAP.fitBounds(pl.getBounds(),{padding:[30,30]})},150);dibujarMapa.trip=D.trip_id;dibujarMapa.encuadrado=true}
+ proy=true}
+function marcaBus(clave,la,lo,c){let m=marcas[clave];
+ const html=`<div class="bus" style="background:${c}">${D.servicio}</div>`;
+ if(!m){m=marcas[clave]=L.marker([la,lo],{icon:L.divIcon({html,className:'',iconSize:[32,22],iconAnchor:[16,11]}),zIndexOffset:1000}).addTo(capa);m._c=c}
+ else{m.setLatLng([la,lo]);if(m._c!==c){m.setIcon(L.divIcon({html,className:'',iconSize:[32,22],iconAnchor:[16,11]}));m._c=c}}
+ m._vivo=true}
 function elegir(i){sel=i;$('estSel').value=i;dibujarMapa();tablaTramos()}
 function posEnTrazado(d){const p=D.trazado;let a=0,b=p.length-1;while(b-a>1){const m=(a+b)>>1;if(p[m][2]<=d)a=m;else b=m}
  const f=p[b][2]>p[a][2]?(d-p[a][2])/(p[b][2]-p[a][2]):0;return[p[a][0]+(p[b][0]-p[a][0])*f,p[a][1]+(p[b][1]-p[a][1])*f]}
@@ -110,12 +125,11 @@ function estado(t0){const h=hash(D.trip_id+t0),hora=t0%86400,punta=hora>=6.5*360
 function distBus(t0,t){const r=t-t0,E=D.estaciones,n=E.length;if(r<0||r>arr[n-1])return null;
  for(let i=0;i<n;i++){if(r<=arr[i]){const f=(r-dep[i-1])/(arr[i]-dep[i-1]);return{d:E[i-1].dist+(E[i].dist-E[i-1].dist)*f,i:i-1}}if(r<=dep[i])return{d:E[i].dist,i}}return null}
 function tick(){const a=performance.now();if(corriendo)simT+=(a-ultimo)/1000*vel;ultimo=a;
- if(D&&proy){$('reloj').textContent=hhmm(simT);const g=$('buses');g.innerHTML='';const lista=[];
+ if(D&&proy){$('reloj').textContent=hhmm(simT);for(const k in marcas)marcas[k]._vivo=false;const lista=[];
   for(const t0 of salidas()){const st=estado(t0),b=distBus(t0,simT);
-   if(b){const[la,lo]=posEnTrazado(b.d),[x,y]=proy(la,lo),lleno=!st.fs&&b.i>=st.llenoDesde,c=st.fs?'#94a3b8':lleno?'#ea580c':'#16a34a';
-    el('rect',{x:x-15,y:y-10,width:30,height:20,rx:7,fill:c,stroke:'#fff','stroke-width':2.5,style:'filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))'},g);
-    const tx=el('text',{x,y:y+4,'text-anchor':'middle',style:'fill:#fff;stroke:none;font-weight:800;font-size:10px'},g);tx.textContent=D.servicio}
+   if(b){const[la,lo]=posEnTrazado(b.d),lleno=!st.fs&&b.i>=st.llenoDesde,c=st.fs?'#94a3b8':lleno?'#ea580c':'#16a34a';marcaBus(t0,la,lo,c)}
    const ll=t0+arr[sel];if(ll>=simT-20&&ll-simT<60*60&&t0<=simT+3600)lista.push({ll,st,lleno:!st.fs&&sel>=st.llenoDesde,t0})}
+  for(const k in marcas)if(!marcas[k]._vivo){marcas[k].remove();delete marcas[k]}
   lista.sort((a,b)=>a.ll-b.ll);const utiles=lista.filter(x=>!x.st.fs);
   if(utiles.length){const p=utiles[0],m=Math.max(0,Math.round((p.ll-simT)/60));
    $('pMin').innerHTML=m===0?'Llegando':`${m} <small>min</small>`;$('pTxt').textContent=`Próximo ${D.servicio} en ${D.estaciones[sel].nombre}`+(p.lleno?' · viene lleno, el siguiente trae espacio':'');
@@ -134,5 +148,5 @@ $('estSel').onchange=e=>elegir(Number(e.target.value));
 $('vel').querySelectorAll('button').forEach(b=>b.onclick=()=>{vel=Number(b.dataset.v);$('vel').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});
 $('hini').onchange=()=>{const[h,m]=$('hini').value.split(':').map(Number);simT=h*3600+m*60};
 $('play').onclick=()=>{corriendo=!corriendo;$('play').textContent=corriendo?'⏸':'▶'};
-window.onresize=()=>D&&dibujarMapa();init();requestAnimationFrame(tick);
+init();requestAnimationFrame(tick);
 </script></body></html>"""

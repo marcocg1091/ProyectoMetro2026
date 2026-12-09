@@ -23,12 +23,12 @@ FERIADO = (
 )
 NO_SE_NO_ENTENDIDO = (
     "No sé qué servicio buscas. Puedo decirte si un servicio del Metropolitano está operando en Naranjal "
-    "y qué alternativas hay. Ejemplo: '¿pasa el SX?'"
+    "y qué alternativas hay, o si funcionan el Metro de Lima, un corredor o un alimentador. Ejemplo: '¿pasa el SX?' o '¿funciona el corredor rojo?'"
 )
 FUERA_ALCANCE = "Por ahora solo respondo por el Terminal Naranjal. Para otras estaciones no tengo datos verificados."
 OTRO_TEMA = (
-    "Solo respondo sobre los servicios del Metropolitano en el Terminal Naranjal: si están operando "
-    "y qué alternativas hay. Ejemplo: '¿pasa el SX?'"
+    "Solo respondo sobre transporte público de Lima: el Metropolitano en el Terminal Naranjal, el Metro de Lima, "
+    "los corredores y los alimentadores. Ejemplo: '¿pasa el SX?' o '¿funciona el metro?'"
 )
 RANGO = (
     "Intervalo entre buses medido: entre {minimo} y {maximo} min, según {n} intervalos medidos por MetroNow "

@@ -8,11 +8,11 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Callable
 
-from . import calendario, textos
+from . import calendario, otros, textos
 from .feed import Feed, es_metropolitano
 from .estado import VIGENCIA_ACLARACION, Almacen
 from .interprete import interpretar_consulta
-from .modelos import Consulta, ResultadoMotor
+from .modelos import DESCONOCIDO, Consulta, ResultadoMotor
 from .motor import BuscarRango, resolver
 from .redaccion import redactar
 from .verificador import verificar_cifras
@@ -41,6 +41,13 @@ class Bot:
 
         consulta = self.interpretar(texto, self.servicios)
         consulta.hora_consulta = momento  # la hora la pone el código, nunca el modelo
+
+        if consulta.servicio in (None, DESCONOCIDO) and consulta.intencion != "fuera_alcance":
+            rutas = otros.detectar(texto)  # Línea 1 y 2, corredores y alimentadores
+            if rutas:
+                estado.aclaracion_hasta, estado.intencion_pendiente = None, None
+                respuesta = otros.responder(rutas, momento, self.feed, pide_minutos=consulta.intencion == "minutos")
+                return self._cerrar(estado, momento, texto, consulta, None, aviso + respuesta, "otros_sistemas")
 
         if estado.aclaracion_vigente(momento):
             # Respuesta a la única aclaración (BR-10): se conserva la intención original.

@@ -49,7 +49,7 @@ class TestRedaccion(unittest.TestCase):
 
     def test_ac_04_2_y_04_3(self):
         self.assertTrue(texto("estoy en Matellini, ¿pasa el A?").startswith("Por ahora solo respondo por el Terminal Naranjal"))
-        self.assertTrue(texto("cuéntame un chiste").startswith("Solo respondo sobre los servicios"))
+        self.assertTrue(texto("cuéntame un chiste").startswith("Solo respondo sobre transporte público"))
 
     def test_s_a7_marca_imagen(self):
         self.assertIn("transcrito de una imagen", texto("¿pasa el SXN?"))

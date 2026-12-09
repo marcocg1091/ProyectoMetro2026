@@ -85,7 +85,7 @@ form button:disabled{opacity:.5}
  <section class="hero">
   <h1>Decide si esperas tu bus <span>con datos, no con ansiedad.</span></h1>
   <p>MetroNow te dice si tu servicio del Metropolitano está operando en el Terminal Naranjal, qué alternativas salen ahora y si te conviene esperar. Con fuente y fecha en cada respuesta.</p>
-  <div class="feat"><div><i>✅</i>Horario oficial de la ATU</div><div><i>🚫</i>Nunca inventa una hora de llegada</div><div><i>💬</i>Escribes como hablas, sin instalar nada</div></div>
+  <div class="feat"><div><i>✅</i>Horario oficial de la ATU: Metropolitano, Metro, corredores y alimentadores</div><div><i>🚫</i>Nunca inventa una hora de llegada</div><div><i>💬</i>Escribes como hablas, sin instalar nada</div></div>
   <a class="sim" href="/simulacion">🗺️ Ver mapa de buses (demo) →</a>
  </section>
  <div class="app">
@@ -134,22 +134,25 @@ function scroll(){chat.scrollTop=chat.scrollHeight}
 function fila(html,quien){const f=document.createElement('div');f.className='fila '+quien;
  f.innerHTML=(quien==='bot'?'<div class="av">🚌</div>':'')+`<div class="msg">${html}</div>`;chat.appendChild(f);scroll();return f}
 function bienvenida(){chat.innerHTML='';const b=document.createElement('div');b.className='bien';b.innerHTML=`
- <h2>Hola 👋 ¿Qué quieres saber?</h2><p>Elige una opción o escribe tu pregunta abajo.</p>
+ <h2>Hola 👋 ¿Qué quieres saber?</h2><p>Metropolitano, Metro de Lima, corredores y alimentadores. Elige una opción o escribe tu pregunta.</p>
  <div class="ints">
   <button class="int" data-i="pasa"><i style="background:rgba(22,163,74,.14)">🚏</i><span><b>¿Pasa mi bus?</b><small>Si tu servicio está operando ahora</small></span></button>
   <button class="int" data-i="conviene"><i style="background:rgba(37,99,235,.14)">🤔</i><span><b>¿Me conviene esperar?</b><small>Tu servicio frente a las alternativas</small></span></button>
   <button class="int" data-i="llega"><i style="background:rgba(217,119,6,.14)">⏱️</i><span><b>¿En cuánto llega?</b><small>Te decimos lo que sí sabemos</small></span></button>
  </div><div id="elige"></div>`;chat.appendChild(b);
  b.querySelectorAll('.int').forEach(x=>x.onclick=()=>elegirServicio(x.dataset.i,b))}
+const OTROS=[['🚇 Línea 1','¿funciona la Línea 1?'],['🚇 Línea 2','¿funciona la Línea 2?'],['🔴 Corredor Rojo','¿está operando el corredor rojo?'],['🔵 Corredor Azul','¿está operando el corredor azul?'],['🟣 Corredor Morado','¿está operando el corredor morado?'],['🟡 Corredor Amarillo','¿está operando el corredor amarillo?'],['🚐 Alimentador Naranjal','¿pasa el alimentador naranjal?']];
 const PLANT={pasa:s=>`¿pasa el ${s}?`,conviene:s=>`¿me conviene esperar el ${s}?`,llega:s=>`¿en cuánto llega el ${s}?`};
 function elegirServicio(i,b){b.querySelectorAll('.int').forEach(x=>x.style.borderColor=x.dataset.i===i?'var(--pri)':'');
- $('elige').innerHTML='<p style="margin:14px 0 0">¿Qué servicio?</p><div class="srvs">'+SERVICIOS.map(s=>`<button class="srv" style="background:${color(s)}" data-s="${s}">${s}</button>`).join('')+'</div>';
- $('elige').querySelectorAll('.srv').forEach(x=>x.onclick=()=>enviar(PLANT[i](x.dataset.s)));scroll()}
+ $('elige').innerHTML='<p style="margin:14px 0 0">¿Qué servicio?</p><div class="srvs">'+SERVICIOS.map(s=>`<button class="srv" style="background:${color(s)}" data-s="${s}">${s}</button>`).join('')+'</div><p style="margin:14px 0 0">Otros sistemas</p><div class="srvs">'+OTROS.map((o,k)=>`<button class="srv otro" style="background:#f1f5f9;color:#14213d;font-weight:700" data-k="${k}">${o[0]}</button>`).join('')+'</div>';
+ $('elige').querySelectorAll('.srv:not(.otro)').forEach(x=>x.onclick=()=>enviar(PLANT[i](x.dataset.s)));
+ $('elige').querySelectorAll('.srv.otro').forEach(x=>x.onclick=()=>enviar(i==='llega'?OTROS[x.dataset.k][1].replace(/^¿(funciona|está operando|pasa)/,'¿en cuánto llega'):OTROS[x.dataset.k][1]));scroll()}
 function render(txt){let partes=txt.split('\n'),html='',priv='';
  if(/^Hola, soy MetroNow/.test(partes[0])){priv=partes.shift()}
  const fuente=partes.findIndex(l=>/^Fuente:/.test(l));let pie='';if(fuente>=0){pie=partes.splice(fuente,1)[0]}
  const cuerpo=partes.join('\n').trim();let badge='';
- if(/no está operando|no va a pasar|no para en/i.test(cuerpo))badge='<span class="badge b-no">● No opera ahora</span>';
+ if(/está operando/i.test(cuerpo)&&/no está operando/i.test(cuerpo)&&/✅/.test(cuerpo))badge='<span class="badge b-ok">● Hay rutas operando</span>';
+ else if(/no está operando|no va a pasar|no para en/i.test(cuerpo))badge='<span class="badge b-no">● No opera ahora</span>';
  else if(/^No sé/i.test(cuerpo.trim()))badge='<span class="badge b-warn">● No sé (y te lo digo)</span>';
  else if(/está operando/i.test(cuerpo))badge='<span class="badge b-ok">● Operando</span>';
  html=badge+fmt(cuerpo)+(pie?`<div class="fuente">📄 ${fmt(pie)}</div>`:'');return {html,priv}}

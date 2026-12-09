@@ -58,3 +58,20 @@ class TestSimulacion(unittest.TestCase):
     def test_pagina_dice_que_es_simulacion(self):
         from metronow.pagina_simulacion import PAGINA_SIMULACION
         self.assertIn("sin GPS en vivo", PAGINA_SIMULACION)
+
+
+class TestOtrosSistemas(unittest.TestCase):
+    def test_detecta_rutas(self):
+        from metronow.otros import detectar
+        self.assertEqual(detectar("¿funciona la Línea 1?"), ["L1"])
+        self.assertEqual(detectar("pasa el 201"), ["CR201"])
+        self.assertIn("AL-NARANJAL", detectar("alimentador naranjal"))
+        self.assertEqual(detectar("¿pasa el SX?"), [])
+
+    def test_responde_sin_minutos(self):
+        from metronow.otros import responder
+        from tests.apoyo import feed_real, lima
+        r = responder(["L1"], lima("2026-12-15 07:10"), feed_real(), pide_minutos=True)
+        self.assertIn("Línea 1 del Metro", r)
+        self.assertIn("está operando", r)
+        self.assertNotRegex(r, r"\d+\s*min")
