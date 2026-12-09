@@ -9,7 +9,7 @@ import re
 from datetime import date, datetime
 from typing import Callable
 
-from . import calendario, config
+from . import calendario, config, salidas
 from .feed import Feed, Ventana
 from .modelos import DESCONOCIDO, Alternativa, Consulta, Rango, ResultadoMotor
 
@@ -87,6 +87,8 @@ def resolver(
         res.estacion_origen = feed.estacion_origen.get((servicio, sentido))
         res.sale_de_estacion = res.estacion_origen == config.NOMBRE_ESTACION.get(estacion)
         res.destino = feed.destino.get((servicio, sentido))
+        if activa:
+            res.proximas, res.intervalo_min = salidas.proximas(servicio, sentido, res.tipo_dia, momento)
         if buscar_rango:
             res.rango = buscar_rango(servicio, sentido, momento)
 
@@ -117,6 +119,8 @@ def resolver(
         res.destino or "",
         res.estacion_origen or "",
         *(h for par in res.ventanas_del_dia for h in par),
+        *res.proximas,
+        res.intervalo_min or "",
         formato_fecha(res.fecha_lectura) if res.fecha_lectura else "",
         config.CADUCIDAD_DIAS,
         *(f"{a.servicio} {a.destino} {a.fin_ventana} {a.estacion_origen}" for a in res.alternativas),

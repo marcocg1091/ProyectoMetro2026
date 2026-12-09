@@ -74,8 +74,6 @@ def _sugerencia(res: ResultadoMotor) -> str:
         if res.alternativas:
             return f"Para no perder tiempo esperando el {s}, te conviene tomar una de las alternativas de arriba: sí están operando ahora."
         return ""
-    if res.alternativas and not (res.rango and all(a.rango for a in res.alternativas)):
-        return "No tengo datos para saber cuál pasa antes: el horario oficial no lo dice."
     return ""
 
 
@@ -92,12 +90,14 @@ def redactar(res: ResultadoMotor, consulta: Consulta) -> str:
     partes: list[str] = []
     if res.feriado:
         partes.append(textos.FERIADO.format(nombre=res.feriado))
-    if consulta.intencion == "minutos":
-        partes.append(textos.PIDE_MINUTOS.format(servicio=s))
     if res.estado == "no_para_en_estacion":
         partes.append(textos.NO_PARA.format(servicio=s, sentido=config.SENTIDO_TEXTO[res.sentido]))
     else:
         partes.append(_linea_servicio(res))
+        if res.proximas:
+            lista = ", ".join(res.proximas[:-1]) + " y " + res.proximas[-1] if len(res.proximas) > 1 else res.proximas[0]
+            origen = "Naranjal" if res.sale_de_estacion else (res.estacion_origen or "su origen")
+            partes.append(textos.PROXIMAS.format(origen=origen, lista=lista, intervalo=res.intervalo_min))
         if res.estado == "operando" or consulta.intencion == "minutos":
             if res.rango:
                 r = res.rango
@@ -106,8 +106,6 @@ def redactar(res: ResultadoMotor, consulta: Consulta) -> str:
                         minimo=r.minimo, maximo=r.maximo, n=r.n, desde=formato_fecha(r.desde), hasta=formato_fecha(r.hasta)
                     )
                 )
-            else:
-                partes.append(textos.SIN_DATO_ESPERA.format(servicio=s))
     partes.append(_alternativas(res))
     sug = _sugerencia(res)
     if sug:

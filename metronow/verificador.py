@@ -24,7 +24,7 @@ _PATRONES_ETA = [
     r"dentro\s+de\D{0,10}\d",
     r"\bmedia hora\b|\bcuarto de hora\b|\bunos minutos\b|\bpocos minutos\b",
 ]
-_RANGO_PROPIO = r"entre \d+ y \d+ min\b"  # texto del rango medido (BR-03), que sí está permitido
+_RANGO_PROPIO = r"entre \d+ y \d+ min\b|una cada \d+ minutos"  # rango medido (BR-03) e intervalo del horario oficial
 
 
 def _normalizar(texto: str) -> str:

@@ -28,7 +28,7 @@ class TestBot(unittest.TestCase):
         self.assertEqual(r, textos.ACLARACION_SERVICIO)
         r = self.bot.atender(NUM, "el SX", T)
         self.assertIn("SX está operando", r)
-        self.assertIn("No tengo datos para saber cuál pasa antes", r)  # intención "conviene" conservada
+        self.assertIn("próximas salidas desde Naranjal", r)  # intención "conviene" conservada
 
     def test_br_10_segunda_falla_responde_no_se(self):
         self.bot.atender(NUM, "hola", T)
@@ -51,7 +51,7 @@ class TestBot(unittest.TestCase):
         self.bot.redactor = lambda res, c: "El SX llega en 4 minutos."
         self.bot.atender(NUM, "hola", T)
         r = self.bot.atender(NUM, "¿pasa el SX?", T)
-        self.assertNotIn("4 minutos", r)
+        self.assertNotIn("llega en", r)
         self.assertIn("SX está operando", r)
 
     def test_redactor_que_falla_cae_a_plantilla(self):

@@ -60,4 +60,6 @@ class ResultadoMotor:
     fecha_lectura: date | None = None
     vencido: bool = False
     feriado: str = ""  # nombre del feriado si el día de servicio es feriado (rige horario de domingo)
+    proximas: list[str] = field(default_factory=list)  # próximas salidas del horario oficial (H:MM)
+    intervalo_min: int | None = None  # intervalo publicado en el horario oficial
     cifras_permitidas: set[str] = field(default_factory=set)

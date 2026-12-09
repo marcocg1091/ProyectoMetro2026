@@ -34,12 +34,14 @@ class TestRedaccion(unittest.TestCase):
     def test_ac_02_3_sin_rango_no_ordena(self):
         t = texto("me conviene esperar el SX?").lower()
         self.assertNotIn("llega antes", t)
-        self.assertIn("no tengo datos para saber cuál pasa antes", t)
+        self.assertIn("según el horario oficial", t)
 
-    def test_ac_03_1_sin_dato_de_espera(self):
+    def test_pide_minutos_da_salidas_del_horario_oficial(self):
         t = texto("¿en cuánto llega el SX?")
-        self.assertIn("Sin dato de espera", t)
-        self.assertIn("No tengo la hora de llegada del SX", t)
+        self.assertIn("próximas salidas desde Naranjal", t)
+        self.assertIn("7:10, 7:14 y 7:18", t)
+        self.assertNotIn("No tengo la hora de llegada", t)
+        self.assertNotIn("llega en", t)
 
     def test_ac_05_1_vencido(self):
         t = texto("¿pasa el SX?", lima("2026-12-20 07:10"))

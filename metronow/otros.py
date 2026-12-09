@@ -74,8 +74,6 @@ def responder(rutas: list[str], momento: datetime, feed: Feed, pide_minutos: boo
         from . import textos
         return textos.NO_SE_VENCIDO.format(fecha=formato_fecha(lectura), dias=config.CADUCIDAD_DIAS)
     partes = []
-    if pide_minutos:
-        partes.append("No tengo la hora de llegada: la ATU no publica la ubicación de los vehículos. Te digo lo que sí sé:")
     feriado = calendario.nombre_feriado(momento.date())
     if feriado:
         partes.append(f"Hoy es feriado ({feriado}), así que rige el horario de domingo y feriados.")
@@ -102,6 +100,6 @@ def responder(rutas: list[str], momento: datetime, feed: Feed, pide_minutos: boo
         partes.append("Te conviene tomar una de las rutas que sí están operando.")
     partes.append(
         f"Fuente: horarios del {config.FUENTE_PORTAL}, leídos el {formato_fecha(lectura)}. "
-        "No doy horas de llegada para no inventarlas. Tú decides."
+        "Tú decides."
     )
     return "\n".join(partes)
