@@ -30,7 +30,7 @@ class TestWeb(unittest.TestCase):
 
     def test_pagina_y_salud(self):
         with urllib.request.urlopen(self.url + "/") as r:
-            self.assertIn("MetroNow", r.read().decode())
+            self.assertIn("TransportPublic", r.read().decode())
         with urllib.request.urlopen(self.url + "/salud") as r:
             self.assertEqual(r.status, 200)
 
@@ -38,8 +38,8 @@ class TestWeb(unittest.TestCase):
         datos = {"texto": "¿pasa el B?", "sesion": "abc", "hora": "2026-12-15T07:10"}
         r = self.post(datos)
         self.assertIn("B no está operando", r["respuesta"])
-        self.assertIn("Hola, soy MetroNow", r["respuesta"])
-        self.assertNotIn("Hola, soy MetroNow", self.post(datos)["respuesta"])
+        self.assertIn("Hola, soy TransportPublic", r["respuesta"])
+        self.assertNotIn("Hola, soy TransportPublic", self.post(datos)["respuesta"])
 
 
 if __name__ == "__main__":

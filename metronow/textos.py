@@ -31,13 +31,13 @@ OTRO_TEMA = (
     "los corredores y los alimentadores. Ejemplo: '¿pasa el SX?' o '¿funciona el metro?'"
 )
 RANGO = (
-    "Intervalo entre buses medido: entre {minimo} y {maximo} min, según {n} intervalos medidos por MetroNow "
+    "Intervalo entre buses medido: entre {minimo} y {maximo} min, según {n} intervalos medidos por TransportPublic "
     "en Naranjal ({desde} al {hasta}). Es lo que medimos, no una predicción."
 )
 ACLARACION_SERVICIO = "¿Qué servicio esperas? Por ejemplo: A, B, EX2, SX o SXN."
 IMAGEN = "(horario transcrito de una imagen del portal)"
 AVISO_PRIVACIDAD = (
-    "Hola, soy MetroNow, un servicio de información del Metropolitano en el Terminal Naranjal "
+    "Hola, soy TransportPublic, un servicio de información del Metropolitano en el Terminal Naranjal "
     "(proyecto académico en piloto). Te digo si un servicio está operando según el horario oficial de la ATU "
     "y qué alternativas hay; no doy horas de llegada. No guardamos tu número: solo un código irreversible derivado de él, "
     "tus consultas y las respuestas, hasta el fin del piloto, para medir si el servicio funciona. "

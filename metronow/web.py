@@ -104,7 +104,7 @@ def main() -> int:
     puerto = int(os.environ.get("PORT", "8000"))
     ruta_estado = os.environ.get("METRONOW_ESTADO") or tempfile.mkdtemp(prefix="metronow-web-")
     bot = construir_bot(ruta_estado)
-    print(f"MetroNow web en http://localhost:{puerto}", flush=True)
+    print(f"TransportPublic web en http://localhost:{puerto}", flush=True)
     HTTPServer(("0.0.0.0", puerto), crear_manejador(bot)).serve_forever()
     return 0
 

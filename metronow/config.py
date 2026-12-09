@@ -16,6 +16,6 @@ NOMBRE_ESTACION = {ESTACION_NARANJAL: "Naranjal"}
 SENTIDO_TEXTO = {0: "al sur", 1: "al norte"}
 SENTIDO_POR_DEFECTO = 0
 FUENTE_PORTAL = "portal de la ATU"
-FUENTE_MEDICION = "esperas medidas por MetroNow"
+FUENTE_MEDICION = "esperas medidas por TransportPublic"
 # Servicios del Metropolitano (BR-07). Alimentadores, corredores y metro están fuera de alcance.
 PATRON_METROPOLITANO = r"(A|B|C|D|EX\d+|SX|SXN(-22A)?|LECHUCERO)"

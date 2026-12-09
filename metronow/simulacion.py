@@ -1,6 +1,6 @@
 """Datos para la SIMULACIÓN ILUSTRATIVA de buses (página /simulacion).
 
-Muestra cómo se vería MetroNow si la ATU publicara el GPS de los buses. No es dato en vivo y
+Muestra cómo se vería TransportPublic si la ATU publicara el GPS de los buses. No es dato en vivo y
 no la usa el bot: el chat sigue sin dar tiempos estimados (BR-02).
 
 Datos reales (del feed GTFS):  trazado de la ruta (shapes.txt), estaciones y su distancia sobre
@@ -143,5 +143,5 @@ def datos_simulacion(trip_id: str) -> dict | None:
         "salidas": salidas,
         "intervalo_supuesto": supuesto,
         "supuestos": SUPUESTOS,
-        "fuente": "Trazado, paradas y ventanas de operación: feed GTFS de MetroNow (portal QR de la ATU y OpenStreetMap, leído el 09-12-2026).",
+        "fuente": "Trazado, paradas y ventanas de operación: feed GTFS de TransportPublic (portal QR de la ATU y OpenStreetMap, leído el 09-12-2026).",
     }

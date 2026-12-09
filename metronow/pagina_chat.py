@@ -6,7 +6,7 @@ PAGINA_CHAT = r"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2563eb">
-<title>MetroNow · Terminal Naranjal</title>
+<title>TransportPublic · Terminal Naranjal</title>
 <style>
 :root{--bg:#f5f8fc;--card:#fff;--txt:#14213d;--sub:#5b6b82;--line:#e3e8ef;--pri:#2563eb;--pri2:#7c3aed;--ok:#16a34a;--no:#dc2626;--warn:#d97706;--yo:linear-gradient(135deg,#2563eb,#0ea5e9);--shadow:0 8px 30px rgba(20,33,61,.10)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -84,7 +84,7 @@ form button:disabled{opacity:.5}
 <div class="wrap">
  <section class="hero">
   <h1>Decide si esperas tu bus <span>con datos, no con ansiedad.</span></h1>
-  <p>MetroNow te dice si tu servicio del Metropolitano está operando en el Terminal Naranjal, qué alternativas salen ahora y si te conviene esperar. Con fuente y fecha en cada respuesta.</p>
+  <p>TransportPublic te dice si tu servicio del Metropolitano está operando en el Terminal Naranjal, qué alternativas salen ahora y si te conviene esperar. Con fuente y fecha en cada respuesta.</p>
   <div class="feat"><div><i>✅</i>Horario oficial de la ATU: Metropolitano, Metro, corredores y alimentadores</div><div><i>🚫</i>Nunca inventa una hora de llegada</div><div><i>💬</i>Escribes como hablas, sin instalar nada</div></div>
   <a class="sim" href="/simulacion">🗺️ Ver mapa de buses (demo) →</a>
  </section>
@@ -92,7 +92,7 @@ form button:disabled{opacity:.5}
   <header>
    <div class="top">
     <div class="logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 21l1-4M16 21l-1-4"/><circle cx="8.5" cy="14" r=".6" fill="#fff"/><circle cx="15.5" cy="14" r=".6" fill="#fff"/></svg></div>
-    <div class="tt"><b>MetroNow</b><small><span class="dot"></span>Terminal Naranjal · responde al instante</small></div>
+    <div class="tt"><b>TransportPublic</b><small><span class="dot"></span>Terminal Naranjal · responde al instante</small></div>
     <div class="acts">
      <a class="ib" href="/simulacion" title="Mapa de buses (demo)">🗺️</a>
      <button class="ib" id="nuevo" title="Nueva conversación">↺</button>
@@ -148,7 +148,7 @@ function elegirServicio(i,b){b.querySelectorAll('.int').forEach(x=>x.style.borde
  $('elige').querySelectorAll('.srv:not(.otro)').forEach(x=>x.onclick=()=>enviar(PLANT[i](x.dataset.s)));
  $('elige').querySelectorAll('.srv.otro').forEach(x=>x.onclick=()=>enviar(i==='llega'?OTROS[x.dataset.k][1].replace(/^¿(funciona|está operando|pasa)/,'¿en cuánto llega'):OTROS[x.dataset.k][1]));scroll()}
 function render(txt){let partes=txt.split('\n'),html='',priv='';
- if(/^Hola, soy MetroNow/.test(partes[0])){priv=partes.shift()}
+ if(/^Hola, soy TransportPublic/.test(partes[0])){priv=partes.shift()}
  const fuente=partes.findIndex(l=>/^Fuente:/.test(l));let pie='';if(fuente>=0){pie=partes.splice(fuente,1)[0]}
  const cuerpo=partes.join('\n').trim();let badge='';
  if(/está operando/i.test(cuerpo)&&/no está operando/i.test(cuerpo)&&/✅/.test(cuerpo))badge='<span class="badge b-ok">● Hay rutas operando</span>';

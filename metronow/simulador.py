@@ -35,7 +35,7 @@ def construir_bot(ruta_estado) -> Bot:
 
 
 def main(argv=None) -> int:
-    p = argparse.ArgumentParser(description="Simulador de MetroNow")
+    p = argparse.ArgumentParser(description="Simulador de TransportPublic")
     p.add_argument("--hora", help="Hora fija de Lima, ISO (por defecto, el reloj)")
     p.add_argument("--numero", default="+51999000000", help="Número simulado (solo se guarda su hash)")
     p.add_argument("--mensaje", action="append", help="Mensajes a enviar sin modo interactivo")
@@ -53,7 +53,7 @@ def main(argv=None) -> int:
         for m in a.mensaje:
             print(f"> {m}\n{bot.atender(a.numero, m, hora())}\n")
         return 0
-    print("MetroNow (simulador). Escribe tu consulta; 'salir' para terminar.\n")
+    print("TransportPublic (simulador). Escribe tu consulta; 'salir' para terminar.\n")
     while True:
         try:
             m = input("> ").strip()

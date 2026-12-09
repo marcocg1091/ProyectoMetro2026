@@ -113,7 +113,7 @@ def crear_manejador(bot, verify_token: str, app_secret: str, enviar_fn):
 def main(argv=None) -> int:
     from .simulador import construir_bot
 
-    p = argparse.ArgumentParser(description="Webhook de WhatsApp Cloud API para MetroNow")
+    p = argparse.ArgumentParser(description="Webhook de WhatsApp Cloud API para TransportPublic")
     p.add_argument("--puerto", type=int, default=8080)
     a = p.parse_args(argv)
     faltan = [v for v in ("WA_TOKEN", "WA_PHONE_ID", "WA_VERIFY_TOKEN", "WA_APP_SECRET") if not os.environ.get(v)]

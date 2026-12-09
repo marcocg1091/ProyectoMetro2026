@@ -231,9 +231,9 @@
     etiqueta(ctx, 'LA SOLUCIÓN', 90, 90, C.green, ap(t, t0 + 0.2));
     const kl = ob((t - t0 - 0.3) / 0.7);
     ctx.save(); ctx.translate(90, 250); ctx.scale(kl, kl);
-    txt(ctx, 'Metro', 0, 0, { size: 120, weight: 900 });
-    ctx.font = `900 120px ${FONT}`; const mw = ctx.measureText('Metro').width;
-    txt(ctx, 'Now', mw, 0, { size: 120, weight: 900, color: C.cyan, glow: C.cyan, glowBlur: 30 });
+    txt(ctx, 'Transport', 0, 0, { size: 120, weight: 900 });
+    ctx.font = `900 120px ${FONT}`; const mw = ctx.measureText('Transport').width;
+    txt(ctx, 'Public', mw, 0, { size: 120, weight: 900, color: C.cyan, glow: C.cyan, glowBlur: 30 });
     ctx.restore();
     txt(ctx, 'Le escribes como a un amigo.', 90, 330, { size: 40, weight: 500, color: C.sub, alpha: ap(t, t0 + 1.5) });
     const items = ['¿Opera según el horario oficial?', '¿Qué alternativas salen ahora?', '¿Te conviene esperar?'];
@@ -257,7 +257,7 @@
     ctx.save(); ctx.beginPath(); ctx.roundRect(hx, py + 14, hw, ph - 28, 44); ctx.clip();
     const g = ctx.createLinearGradient(hx, 0, hx + hw, 0); g.addColorStop(0, C.blue); g.addColorStop(1, '#06b6d4');
     ctx.fillStyle = g; ctx.fillRect(hx, py + 14, hw, 150);
-    txt(ctx, 'MetroNow', hx + 40, py + 110, { size: 36, weight: 800 });
+    txt(ctx, 'TransportPublic', hx + 40, py + 110, { size: 36, weight: 800 });
     txt(ctx, '● Terminal Naranjal', hx + 40, py + 145, { size: 20, weight: 600, color: '#dcfce7' });
     const cx = hx + 26, cw = hw - 52;
     let y = py + 200;
@@ -356,9 +356,9 @@
     rr(ctx, -70, -190, 140, 140, 36, g);
     bus(ctx, 0, -120, 1.3, 'rgba(255,255,255,0.0)', '', 0);
     txt(ctx, '🚌', 0, -95, { size: 80, align: 'center' });
-    ctx.font = `900 150px ${FONT}`; const w1 = ctx.measureText('Metro').width, w2 = ctx.measureText('Now').width;
-    txt(ctx, 'Metro', -(w1 + w2) / 2, 80, { size: 150, weight: 900 });
-    txt(ctx, 'Now', -(w1 + w2) / 2 + w1, 80, { size: 150, weight: 900, color: C.cyan, glow: C.cyan, glowBlur: 40 });
+    ctx.font = `900 150px ${FONT}`; const w1 = ctx.measureText('Transport').width, w2 = ctx.measureText('Public').width;
+    txt(ctx, 'Transport', -(w1 + w2) / 2, 80, { size: 150, weight: 900 });
+    txt(ctx, 'Public', -(w1 + w2) / 2 + w1, 80, { size: 150, weight: 900, color: C.cyan, glow: C.cyan, glowBlur: 40 });
     ctx.restore();
     txt(ctx, 'Decide si esperas tu bus con datos, no con ansiedad.', 960, 590, { size: 44, weight: 600, align: 'center', alpha: ap(t, ev.logo + 0.8) });
     const a = ap(t, ev.logo + 1.6);

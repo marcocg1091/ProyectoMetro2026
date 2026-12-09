@@ -1,4 +1,4 @@
-// METRONOW · Demo Day (16:9, ~3 min). Línea de tiempo única: escenas, voz en off y subtítulos.
+// TRANSPORTPUBLIC · Demo Day (16:9, ~3 min). Línea de tiempo única: escenas, voz en off y subtítulos.
 // Cada cifra lleva su fuente en pantalla (docs/pitch/guion-video-3min.md).
 (function () {
   const node = typeof require !== 'undefined';
@@ -34,13 +34,13 @@
     { at: 79.5, text: 'Es una muestra pequeña, sí. Pero dice algo claro: cuando no hay información, la gente se rinde… o se va.' },
     { at: 90.6, text: '¿Y por qué nadie te dice cuándo llega tu bus? Porque hoy no existe un dato abierto de llegadas del Metropolitano.' },
     { at: 99.5, text: 'Las apps que te dan minutos… los están adivinando.' },
-    { at: 107.6, text: 'Por eso hicimos MetroNow. Le escribes como le escribirías a un amigo: ¿pasa el B?' },
+    { at: 107.6, text: 'Por eso hicimos Transport Public. Le escribes como le escribirías a un amigo: ¿pasa el B?' },
     { at: 115.0, text: 'Y te responde con lo que sí se sabe: si tu servicio está operando según el horario oficial, qué otros servicios salen ahora de tu estación, y si te conviene esperar.' },
     { at: 128.5, text: 'Y cuando no sabe algo, te lo dice. Nunca te inventa una hora de llegada.' },
     { at: 137.6, text: 'Y estamos listos para lo que viene: el día que la ATU abra el GPS de sus buses, así verás cada bus sobre la ruta real, estación por estación.' },
     { at: 148.2, text: 'Con espacio, lleno o fuera de servicio: sabrás qué bus te conviene, sin adivinar.' },
     { at: 157.6, text: 'Sin instalar nada. Cada respuesta con su fuente y su fecha. Y en mil doscientas sesenta y cuatro respuestas de prueba, ni un solo minuto inventado.' },
-    { at: 172.6, text: 'MetroNow ya está funcionando. Pruébalo, y ayúdanos a que esperar el Metropolitano deje de ser una apuesta.' },
+    { at: 172.6, text: 'Transport Public ya está funcionando. Pruébalo, y ayúdanos a que esperar el Metropolitano deje de ser una apuesta.' },
   ].map((l) => ({ ...l, who: 'narrador' }));
 
   // Acordes suaves (Do mayor, I–V–vi–IV) bajo toda la pieza.
