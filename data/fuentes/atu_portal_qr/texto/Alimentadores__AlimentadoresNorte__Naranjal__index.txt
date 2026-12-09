@@ -1,0 +1,37 @@
+NARANJAL
+[IMG Naranjal.png]
+[IMG Naranjal2.png]
+[IMG Naranjal1.png]
+1. Terminal Naranjal
+2. Marcara
+3. Las Palmeras
+4. Universitaria
+5. Huandoy
+6. Portales de Naranjal
+7. Jircan
+8. Las Américas
+9. Pacasmayo
+10. Central
+11. Paramonga (Final)
+11. Paramonga (Inicial)
+12. Central
+13. Pacasmayo
+14. Las Américas
+15. Jircan
+16. Portales de Naranjal
+17. Huandoy
+18. Universitaria
+19. Las Palmeras
+20. Marcara
+21. Terminal Naranjal
+Horario Naranjal
+Terminal Naranjal a Paramonga
+Lunes a sábado:
+05:00 a. m. - 12:00 a. m.
+Domingo:
+05:00 a. m. - 11:00 p. m.
+Paramonga a Terminal Naranjal
+Lunes a sábado:
+05:00 a. m. - 12:00 a. m.
+Domingo:
+05:00 a. m. - 11:00 p. m.

@@ -1,0 +1,31 @@
+planningWave: mvp-naranjal-semanas-1-3
+tasksDir: docs/tasks
+milestones:
+  - "M1: Motor determinista"
+  - "M2: Respuesta segura y simulador"
+  - "M3: Canal, medición y modelo"
+tasks:
+  - id: TASK-001
+    file: docs/tasks/001-esqueleto.md
+  - id: TASK-002
+    file: docs/tasks/002-cargador.md
+  - id: TASK-003
+    file: docs/tasks/003-calendario.md
+  - id: TASK-004
+    file: docs/tasks/004-motor.md
+  - id: TASK-005
+    file: docs/tasks/005-redaccion.md
+  - id: TASK-006
+    file: docs/tasks/006-verificador.md
+  - id: TASK-007
+    file: docs/tasks/007-interprete.md
+  - id: TASK-008
+    file: docs/tasks/008-orquestador.md
+  - id: TASK-009
+    file: docs/tasks/009-conteo.md
+  - id: TASK-010
+    file: docs/tasks/010-adaptador-claude.md
+  - id: TASK-011
+    file: docs/tasks/011-adaptador-whatsapp.md
+  - id: TASK-012
+    file: docs/tasks/012-tareas-campo.md

@@ -1,0 +1,166 @@
+{
+  "_descripcion": "Información oficial (ATU) que ya estaba cargada en supabase/migrations/20251016070646_e560b3fa-ef2a-45b7-91ad-619c4a5a6333.sql. 'original' es copia literal de las columnas de esa migración y NO se modifica. 'ventanas' es la interpretación por sentido (0 = N→S / ida, 1 = S→N / vuelta) y día de servicio (LV, SAB, DOM). 'frecuencia_oficial' es el rango oficial en minutos cuando la fuente lo da.",
+  "source_id": "atu_migracion_20251016",
+  "rutas": {
+    "A": {
+      "id_legacy": "A",
+      "original": {
+        "nombre": "Regular A", "sentido": "Los Incas → Plaza de Flores", "color": "#E91E63",
+        "opera_lunes_viernes": true, "opera_sabados": true, "opera_domingos": true,
+        "descripcion": "Servicio regular que conecta la zona norte con Plaza de Flores. 16 paradas. Opera L-S 5:00-23:00, D 5:00-22:00",
+        "horario_info": {"tipo": "regular", "lun_vie": {"inicio": "05:00", "fin": "23:00", "frecuencia": "Cada 3-8 min"}, "sabado": {"inicio": "05:00", "fin": "23:00", "frecuencia": "Cada 3-8 min"}, "domingo": {"inicio": "05:00", "fin": "22:00", "frecuencia": "Cada 5-10 min"}}
+      },
+      "paradas_oficiales": 16,
+      "ventanas": {
+        "LV":  {"0": [["05:00", "23:00"]], "1": [["05:00", "23:00"]]},
+        "SAB": {"0": [["05:00", "23:00"]], "1": [["05:00", "23:00"]]},
+        "DOM": {"0": [["05:00", "22:00"]], "1": [["05:00", "22:00"]]}
+      },
+      "frecuencia_oficial": {"LV": [3, 8], "SAB": [3, 8], "DOM": [5, 10]}
+    },
+    "B": {
+      "id_legacy": "B",
+      "original": {
+        "nombre": "Regular B", "sentido": "Chimpu Ocllo → Central", "color": "#2196F3",
+        "opera_lunes_viernes": true, "opera_sabados": true, "opera_domingos": true,
+        "descripcion": "Ruta ampliada 2025. 20 paraderos desde Chimpu Ocllo. Opera L-S 5:00-23:00, D 5:00-22:00",
+        "horario_info": {"tipo": "regular", "lun_vie": {"inicio": "05:00", "fin": "23:00", "frecuencia": "Cada 3-8 min"}, "sabado": {"inicio": "05:00", "fin": "23:00", "frecuencia": "Cada 3-8 min"}, "domingo": {"inicio": "05:00", "fin": "22:00", "frecuencia": "Cada 5-10 min"}}
+      },
+      "paradas_oficiales": 20,
+      "ventanas": {
+        "LV":  {"0": [["05:00", "23:00"]], "1": [["05:00", "23:00"]]},
+        "SAB": {"0": [["05:00", "23:00"]], "1": [["05:00", "23:00"]]},
+        "DOM": {"0": [["05:00", "22:00"]], "1": [["05:00", "22:00"]]}
+      },
+      "frecuencia_oficial": {"LV": [3, 8], "SAB": [3, 8], "DOM": [5, 10]}
+    },
+    "C": {
+      "id_legacy": "C",
+      "original": {
+        "nombre": "Regular C", "sentido": "Ramón Castilla → Matellini", "color": "#4CAF50",
+        "opera_lunes_viernes": true, "opera_sabados": true, "opera_domingos": true,
+        "descripcion": "Ruta completa Norte-Sur. 26 paraderos conectando 3 tramos. Opera L-S 5:00-23:00, D 5:00-22:00",
+        "horario_info": {"tipo": "regular", "lun_vie": {"inicio": "05:00", "fin": "23:00", "frecuencia": "Cada 3-8 min"}, "sabado": {"inicio": "05:00", "fin": "23:00", "frecuencia": "Cada 3-8 min"}, "domingo": {"inicio": "05:00", "fin": "22:00", "frecuencia": "Cada 5-10 min"}}
+      },
+      "paradas_oficiales": 26,
+      "ventanas": {
+        "LV":  {"0": [["05:00", "23:00"]], "1": [["05:00", "23:00"]]},
+        "SAB": {"0": [["05:00", "23:00"]], "1": [["05:00", "23:00"]]},
+        "DOM": {"0": [["05:00", "22:00"]], "1": [["05:00", "22:00"]]}
+      },
+      "frecuencia_oficial": {"LV": [3, 8], "SAB": [3, 8], "DOM": [5, 10]}
+    },
+    "EX7": {
+      "id_legacy": "EX7",
+      "original": {
+        "nombre": "Expreso 7", "sentido": "Tomás Valle → Angamos", "color": "#673AB7",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Solo mañanas L-V. 5 paradas Norte→Sur",
+        "horario_info": {"categoria": "expreso", "lun_vie": {"norte_sur": "05:30-09:00"}}
+      },
+      "paradas_oficiales": 5,
+      "ventanas": {"LV": {"0": [["05:30", "09:00"]]}}
+    },
+    "EX8": {
+      "id_legacy": "EX8",
+      "original": {
+        "nombre": "Expreso 8", "sentido": "Izaguirre ↔ Plaza de Flores", "color": "#3F51B5",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Bidireccional tarde. 10 paradas",
+        "horario_info": {"categoria": "expreso", "lun_vie": {"ambos": "17:00-21:00"}}
+      },
+      "paradas_oficiales": 10,
+      "ventanas": {"LV": {"0": [["17:00", "21:00"]], "1": [["17:00", "21:00"]]}}
+    },
+    "EX9": {
+      "id_legacy": "EX9-NS",
+      "original": {
+        "nombre": "Expreso 9", "sentido": "Plaza de Flores → UNI", "color": "#00BCD4",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Bidireccional mañanas. 9 paradas",
+        "horario_info": {"categoria": "expreso", "lun_vie": {"ambos": "05:30-09:00"}}
+      },
+      "paradas_oficiales": 9,
+      "ventanas": {"LV": {"0": [["05:30", "09:00"]], "1": [["05:30", "09:00"]]}}
+    },
+    "EX10": {
+      "id_legacy": "EX10",
+      "original": {
+        "nombre": "Expreso 10", "sentido": "Naranjal → Central", "color": "#009688",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Solo mañanas L-V. 5 paradas Norte→Sur",
+        "horario_info": {"categoria": "expreso", "lun_vie": {"norte_sur": "06:00-09:00"}}
+      },
+      "paradas_oficiales": 5,
+      "ventanas": {"LV": {"0": [["06:00", "09:00"]]}}
+    },
+    "EX11": {
+      "id_legacy": "EX11-NS",
+      "original": {
+        "nombre": "Expreso 11", "sentido": "Los Incas ↔ Central", "color": "#4CAF50",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Bidireccional mañanas. 5 paradas",
+        "horario_info": {"categoria": "expreso", "lun_vie": {"norte_sur": "05:00-10:00", "sur_norte": "05:45-10:45"}}
+      },
+      "paradas_oficiales": 5,
+      "ventanas": {"LV": {"0": [["05:00", "10:00"]], "1": [["05:45", "10:45"]]}}
+    },
+    "EX13": {
+      "id_legacy": "EX13-NS",
+      "original": {
+        "nombre": "Expreso 13", "sentido": "Chimpu Ocllo ↔ Central", "color": "#CDDC39",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Bidireccional mañanas. 5 paradas",
+        "horario_info": {"categoria": "expreso", "lun_vie": {"norte_sur": "05:00-10:00", "sur_norte": "05:50-10:00"}}
+      },
+      "paradas_oficiales": 5,
+      "ventanas": {"LV": {"0": [["05:00", "10:00"]], "1": [["05:50", "10:00"]]}}
+    },
+    "SX": {
+      "id_legacy": "SX-NS",
+      "original": {
+        "nombre": "Súper Expreso", "sentido": "Naranjal ↔ 28 de Julio", "color": "#D32F2F",
+        "opera_lunes_viernes": true, "opera_sabados": true, "opera_domingos": false,
+        "descripcion": "El más rápido. Solo 6 paradas",
+        "horario_info": {"categoria": "super_expreso", "lun_vie": {"norte_sur": "05:30-09:00", "sur_norte": "17:00-21:00"}, "sabado": {"norte_sur": "06:00-09:00"}}
+      },
+      "paradas_oficiales": 6,
+      "ventanas": {
+        "LV":  {"0": [["05:30", "09:00"]], "1": [["17:00", "21:00"]]},
+        "SAB": {"0": [["06:00", "09:00"]]}
+      }
+    },
+    "SXN": {
+      "id_legacy": "SXN-NS1",
+      "original": {
+        "nombre": "Super Expreso Norte 1", "sentido": "Naranjal → Central", "color": "#B71C1C",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Directo Norte-Centro. 5 paradas",
+        "horario_info": {"categoria": "super_expreso", "lun_vie": {"ambos": "05:00-10:00, 16:30-20:30"}}
+      },
+      "paradas_oficiales": 5,
+      "ventanas": {"LV": {"0": [["05:00", "10:00"], ["16:30", "20:30"]], "1": [["05:00", "10:00"], ["16:30", "20:30"]]}}
+    },
+    "SXN-22A": {
+      "id_legacy": "SXN-NS2",
+      "original": {
+        "nombre": "Super Expreso Norte 2", "sentido": "22 de Agosto → Central", "color": "#C62828",
+        "opera_lunes_viernes": true, "opera_sabados": false, "opera_domingos": false,
+        "descripcion": "Ruta ampliada. 8 paradas nuevas",
+        "horario_info": {"categoria": "super_expreso", "lun_vie": {"norte_sur": "06:00-08:00"}}
+      },
+      "paradas_oficiales": 8,
+      "ventanas": {"LV": {"0": [["06:00", "08:00"]]}}
+    }
+  },
+  "solo_en_fuente_oficial": {
+    "_nota": "Servicios con horario oficial en la migración pero SIN secuencia en el CSV base. No se importan como viajes; se conservan aquí y en el reporte para no perder la información.",
+    "EX1":       {"nombre": "Expreso 1", "sentido": "Central → Matellini", "descripcion": "Servicio rápido. 10 paradas. Centro-Sur en <15 min", "horario_info": {"categoria": "expreso", "lun_vie": {"norte_sur": "05:30-20:00", "sur_norte": "05:00-21:00"}, "sabado": {"ambos": "06:00-21:00"}, "domingo": {"ambos": "06:00-21:00"}}},
+    "EX2-NS":    {"nombre": "Expreso 2", "sentido": "Naranjal → 28 de Julio", "descripcion": "Hora punta. 5 paradas. Solo mañanas N→S, tardes S→N", "horario_info": {"categoria": "expreso", "lun_vie": {"norte_sur": "05:00-09:00", "sur_norte": "17:00-21:00"}, "sabado": {"norte_sur": "06:00-09:00", "sur_norte": "12:30-15:30"}}},
+    "EX3":       {"nombre": "Expreso 3", "sentido": "Benavides → Naranjal", "descripcion": "Solo Sur→Norte. Ruta de retorno hora punta", "horario_info": {"categoria": "expreso", "lun_vie": {"sur_norte": "17:00-21:00"}, "sabado": {"sur_norte": "12:30-15:30"}}},
+    "EX5":       {"nombre": "Expreso 5", "sentido": "Naranjal ↔ Plaza de Flores", "descripcion": "Bidireccional diurno. 11 paradas", "horario_info": {"categoria": "expreso", "lun_vie": {"ambos": "09:00-17:00"}, "sabado": {"ambos": "05:15-20:20"}}},
+    "EX6":       {"nombre": "Expreso 6", "sentido": "Izaguirre → Benavides", "descripcion": "Solo mañanas L-V. 7 paradas Norte→Sur", "horario_info": {"categoria": "expreso", "lun_vie": {"norte_sur": "05:30-10:00"}}},
+    "EX12":      {"nombre": "Expreso 12", "sentido": "Central → Benavides", "descripcion": "Solo mañanas L-V. 5 paradas Centro→Sur", "horario_info": {"categoria": "expreso", "lun_vie": {"centro_sur": "05:45-10:00"}}},
+    "LECHUCERO": {"nombre": "Lechucero", "sentido": "Naranjal ↔ Matellini", "descripcion": "Servicio nocturno. Vie-Sáb 11:30pm-4am. 18 paradas", "horario_info": {"categoria": "nocturno", "viernes_sabado": {"ambos": "23:30-04:00"}}}
+  }
+}

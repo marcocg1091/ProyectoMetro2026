@@ -1,0 +1,112 @@
+404
+405
+406
+412
+SE-09
+[IMG imagenes/404_nuevo2.png]
+[IMG imagenes/SJL_A_MAGDALENA.png]
+[IMG imagenes/MAGDALENA_A_SJL.png]
+1. La Capilla
+2. Montenegro
+3. Motupe
+4. 8 de Mariscal
+5. Mariátegui
+6. La Cinco
+7. La Cuatro
+8. Bayóvar
+9. La Quince
+10.Santa Rosa
+11. San Martín
+12. La Ocho
+13. Sedapal
+14. San Carlos
+15. Basadre
+16. Los Postes
+17. La Hacienda
+18. Celima
+19. Pirámides del Sol
+20. Encimas
+21. Túpac Amaru
+22. Lima (Las Flores)
+23. Concejo
+24. Mercado de Flores
+25. Acho
+26. Áncash
+27. Ucayali
+28. Cuzco
+29. Nicolás de Piérola
+30. Grau
+31. Cotabambas
+32. Garcilaso
+33. Bolognesi
+34. Don Bosco
+35. Hospital del Niño
+36. La Nueve
+37. La Doce
+38. Bolivar
+39. La Dieciocho
+40. Óvalo
+41. Colegio
+42. Hospital PNP
+43. Javier Prado
+44. Venus
+45. La Virgen
+1. Venus
+2. Javier Prado
+3. Hospital PNP
+4. Colegio
+5. Óvalo
+6. La Dieciocho
+7. Bolivar
+8. La Doce
+9. La Nueve
+10. Hospital del Niño
+11. Plaza Bolognesi
+12. Chota
+13. Garcilaso
+14. José Gálvez
+15. Montevideo
+16. Nicolás de Piérola
+17. Cuzco
+18. Ucayali
+19. Junín
+20. Acho
+21. Mercado de Flores
+22. Concejo
+23. Túpac Amaru
+24. Encinas
+25. Pirámides del Sol
+26. Ascarruz
+27. Celima
+28. La Hacienda
+29. Los Postes
+30. Basadre
+31. San Carlos
+32. Sedapal
+33. La Ocho
+34. San Martín
+35. Santa Rosa
+36. La Quince
+37. Bayóvar
+38. La Cuatro
+39. La Cinco
+40. Mariátegui
+41. 8 de Mariscal
+42. Motupe
+43. Montenegro
+44. La Capilla
+Horario Corredor 404
+La Capilla a La Virgen
+Lunes a viernes:
+4:30 a. m. a 10:06 p. m.
+Sábado:
+4:30 a. m. a 10:02 p. m.
+Domingo:
+05:00 a. m. a 9:30 p. m.
+Venus a La Capilla
+Lunes a viernes:
+05:35 a. m. a 11:17 p. m.
+Sábado:
+05:35 a. m. a 11:09 p. m.
+Domingo:
+06:05 a. m. a 10:33 p. m.

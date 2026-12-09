@@ -1,0 +1,47 @@
+BERTELLO (AN-14)
+[IMG Mapa_Bertello.png]
+[IMG Bertello1.jpg]
+[IMG Bertello2.jpg]
+1. Unger
+2. Hospital Los Olivos
+3. Marcará
+4. Las Palmeras
+5. Universitaria
+6. Huandoy
+7. Portales de Naranjal
+8. Santo Domingo
+9. Jardines de Naranjal
+10. Los Alisos
+11. Los Olivos
+12. Izaguirre
+13. Dominicos
+14. Pacasmayo
+15. Bertello
+16. Los Pinos (Final)
+16. Los Pinos (Inicial)
+17. Bertello
+18. Pacasmayo
+19. Dominicos
+20. Izaguirre
+21. Los Olivos
+22. Los Alisos
+23. Jardines de Naranjal
+24. Santo Domingo
+25. Portales de Naranjal
+26. Huandoy
+27. Universitaria
+28. Las Palmeras
+29. Marcará
+30. Hospital Los Olivos
+31. Unger
+Horario Bertello
+Terminal Naranjal a Los Pinos
+Lunes a sábado:
+05:30 a. m. - 12:00 a. m.
+Domingo:
+05:30 a. m. - 11:00 p. m.
+Los Pinos a Terminal Naranjal
+Lunes a sábado:
+05:00 a. m. - 11:30 p. m.
+Domingo:
+05:00 a. m. - 10:30 p. m.

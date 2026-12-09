@@ -1,0 +1,12 @@
+EXPRESO 3
+EX3-M
+EX3-N
+.
+.
+[IMG ../imagenes/EXPRESO-3A.png]
+HORARIO EXPRESO 3
+Terminal Naranjal a Estación 28 de Julio:
+Lunes a viernes:
+05:30 a. m. - 09:00 a. m.
+Sábado:
+06:00 a. m. - 09:00 a. m.

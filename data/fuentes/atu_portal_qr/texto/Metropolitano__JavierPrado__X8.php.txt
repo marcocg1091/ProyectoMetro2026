@@ -1,0 +1,20 @@
+ESTACIÓN JAVIER PRADO
+C
+EX1-NS
+EX1-SN
+EX2-NS
+EX2-SN
+EX5
+EX6
+EX7
+EX8
+X9-SN
+EX12
+[IMG ../imagenes/nuevo-EX8-QR.jpg]
+HORARIO EXPRESO 8
+Estación Izaguirre a Estación Plaza de Flores:
+Lunes a viernes:
+05:00 p. m. - 08:20 p. m.
+Estación Plaza de Flores a Estación Izaguirre:
+Lunes a viernes:
+05:00 p. m. - 09:00 p. m.

@@ -1,0 +1,21 @@
+ESTACIÓN BENAVIDES
+C
+EX3-N
+EX6
+EX8
+EX9-NS
+EX9-SN
+EX12
+SX-M
+[IMG ../imagenes/REGULAR-C-QR.png]
+HORARIO REGULAR C
+Estación Ramón Castilla a Terminal Matellini:
+Lunes a sábado:
+05:00 a. m. - 11:00 p. m.
+Domingos:
+05:00 a. m. - 10:00 p. m.
+Terminal Matellini a Estación Ramón Castilla:
+Lunes a sábado:
+05:00 a. m. - 11:00 p. m.
+Domingos:
+05:00 a. m. - 10:00 p. m.

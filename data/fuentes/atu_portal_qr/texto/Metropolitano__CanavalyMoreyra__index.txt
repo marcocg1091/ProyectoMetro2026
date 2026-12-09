@@ -1,0 +1,25 @@
+ESTACIÓN CANAVAL Y MOREYRA
+C
+EX1-NS
+EX1-SN
+EX5
+EX6
+EX7
+EX8
+EX9-NS
+X9-SN
+X12
+SX-M
+SX-N
+[IMG ../imagenes/REGULAR-C-QR.png]
+HORARIO REGULAR C
+Estación Ramón Castilla a Terminal Matellini:
+Lunes a sábado:
+05:00 a. m. - 11:00 p. m.
+Domingos:
+05:00 a. m. - 10:00 p. m.
+Terminal Matellini a Estación Ramón Castilla:
+Lunes a sábado:
+05:00 a. m. - 11:00 p. m.
+Domingos:
+05:00 a. m. - 10:00 p. m.

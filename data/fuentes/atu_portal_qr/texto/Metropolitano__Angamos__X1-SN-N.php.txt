@@ -1,0 +1,14 @@
+ESTACIÓN ANGAMOS
+C
+EX1-NS
+EX1-SN
+EX3-N
+EX5
+EX6
+EX7
+EX8
+X9-NS
+X9-SN
+EX12
+Lechucero
+[IMG ../imagenes/EXPRESO-1AN_SN.jpg]

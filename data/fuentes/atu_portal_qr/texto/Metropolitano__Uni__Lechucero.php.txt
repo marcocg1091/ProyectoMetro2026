@@ -1,0 +1,14 @@
+ESTACIÓN UNI
+A
+B
+D
+EX5
+EX8
+EX9-NS
+EX9-SN
+EX13-NS
+Lechucero
+[IMG ../imagenes/mapa-Lechucero2.png]
+HORARIO LECHUCERO L
+Viernes y Sábado:
+11:30 p.m - 4:00 a.m

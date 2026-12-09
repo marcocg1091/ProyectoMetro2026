@@ -1,0 +1,53 @@
+{
+  "_regla": "Dos tipos de corrección de secuencia completa: (a) automática: solo si la secuencia del CSV es subsecuencia ordenada de la lista propuesta Y la lista tiene exactamente el número de paradas de la descripción oficial ATU; (b) aprobada por el usuario ('aprobado_por_usuario'): reemplazo explícito por la relación OSM indicada en 'osm_relacion'; el script verifica que la lista coincida con las paradas de esa relación ya cacheada. Las correcciones por posición cambian un solo paradero y deben indicar el valor esperado ('de').",
+  "correcciones": [
+    {
+      "csv_service_id": "EX10-N-S",
+      "secuencia": ["Naranjal", "Caquetá", "Ramón Castilla", "Tacna", "Jirón de la Unión", "Colmena", "Estación Central"],
+      "fuente": "osm_overpass",
+      "osm_relacion": 19935795,
+      "aprobado_por_usuario": "2026-11-18",
+      "motivo": "El CSV solo traía los extremos (Naranjal → Estación Central). Se adopta la secuencia de la relación OSM 19935795 'Expreso 10 Naranjal - Estación Central' (2025). Reemplaza la versión anterior tomada de simulate-realtime, que OSM contradecía."
+    },
+    {
+      "csv_service_id": "EX11-N-S",
+      "secuencia": ["Los Incas", "Belaunde", "22 de Agosto", "Las Vegas", "Universidad", "Pacífico", "Estación Central"],
+      "fuente": "osm_overpass",
+      "osm_relacion": 19938589,
+      "aprobado_por_usuario": "2026-11-18",
+      "motivo": "El CSV solo traía los extremos. Se adopta la secuencia de la relación OSM 19938589 'Expreso 11 Estación Los Incas - Estación Central' (2025)."
+    },
+    {
+      "csv_service_id": "EX11-S-N",
+      "secuencia": ["Estación Central", "Naranjal", "Universidad", "Las Vegas", "22 de Agosto", "Belaunde", "Los Incas"],
+      "fuente": "osm_overpass",
+      "osm_relacion": 19938633,
+      "aprobado_por_usuario": "2026-11-18",
+      "motivo": "El CSV solo traía los extremos. Se adopta la secuencia de la relación OSM 19938633 'Expreso 11 Estación Central - Estación Los Incas' (2025). Nota: en OSM la ida para en Pacífico y la vuelta en Naranjal."
+    },
+    {
+      "csv_service_id": "SX-N-S",
+      "secuencia": ["Naranjal", "Canaval y Moreyra", "Aramburú", "Angamos", "Benavides", "28 de Julio"],
+      "fuente": "osm_overpass",
+      "osm_relacion": 19947782,
+      "aprobado_por_usuario": "2026-11-18",
+      "motivo": "El CSV decía Naranjal → UNI → Estación Central → Javier Prado → Canaval y Moreyra → 28 de Julio. Se adopta la relación OSM 19947782 'Súper Expreso Naranjal - Estación 28 de Julio' (2025), coherente con el S→N de OSM y del CSV, que empieza en Aramburú."
+    },
+    {
+      "csv_service_id": "AL-Antunez-I",
+      "posicion": 7,
+      "de": "Telefónica",
+      "a": "Telefónica 2",
+      "fuente": "geocode_paraderos_v1",
+      "motivo": "El CSV repetía 'Telefónica' en las posiciones 4 y 7 (dos paraderos distintos). geocode-paraderos los distingue como 'Telefónica' y 'Telefónica 2'."
+    },
+    {
+      "csv_service_id": "AL-Antunez-V",
+      "posicion": 8,
+      "de": "Telefónica",
+      "a": "Telefónica 2",
+      "fuente": "osm_overpass",
+      "motivo": "En la relación OSM 3708327 (AN-17 Antúnez de Mayolo) el paradero de la vuelta entre Río Santa y Mercado Covida es 'Telefonica (Covida)', el mismo que la ida llama 'Telefónica 2'."
+    }
+  ]
+}

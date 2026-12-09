@@ -1,0 +1,16 @@
+ESTACIÓN BENAVIDES
+C
+EX3-N
+EX6
+EX8
+EX9-NS
+EX9-SN
+EX12
+SX-M
+[IMG https://portal.atu.gob.pe/QR/Metropolitano/imagenes/EXPRESO-3B.png]
+HORARIO EXPRESO 3
+Estación Benavides a Terminal Naranjal:
+Lunes a viernes:
+05:00 p. m. - 09:00 p. m.
+Sábado:
+12:30 p. m. - 03:30 p. m.

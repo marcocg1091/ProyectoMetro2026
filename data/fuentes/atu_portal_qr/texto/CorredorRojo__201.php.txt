@@ -1,0 +1,114 @@
+201
+204
+206
+209
+[IMG imagenes/mapa-corredor-rojo-web-201-nuevo.png?v=2]
+[IMG imagenes/Paraderos-Corredor-Rojo-201-Abajo.png]
+[IMG imagenes/Paraderos-Corredor-Rojo-201-Arriba.png]
+1. Calle 66
+2. Venezuela
+3. Óvalo la Perla
+4. Bomberos
+5. Haya de la Torre
+6. Base Naval
+7. Los Insurgentes
+8. Canamelares
+9. Honda
+10. Rafael Escardo
+11. P. de las Leyendas
+12. Universitaria
+13. Bartolomé Herrera
+14. Sucre
+15. Hospital Militar
+16. Gregorio Escobedo
+17. Salaverry
+18. Javier Prado
+19. Las Flores
+20. Los Cedros
+21. Las Palmeras
+22. Arenales
+23. Petit Thouars
+24. Parodi
+25. Orquídeas
+26. Masías
+27. Clínica Ricardo Palma
+28. Guardia Civil
+29. Aviación
+30. San Luis
+31. Rosa Toro
+32. Circunvalación
+33. Jockey
+34. U. de Lima
+35. Camacho
+36. Los Frutales
+37. La Molina
+38. Ingenieros
+39. Flora Tristán
+40. Óvalo Huarochirí
+41. Monumental
+42. París
+43. Vista Alegre
+44. Holanda
+45. Berlín
+46. Ceres
+1. Ceres
+2. Berlín
+3. Holanda
+4. Vista Alegre
+5. París
+6. Monumental
+7. Ovalo Huarochirí
+8. Flora Tristán
+9. Ingenieros
+10. La Molina
+11. Frutales
+12. Camacho
+13. Clínica
+14. La Floresta
+15. Evitamiento
+16. Circunvalación
+17. J. Borja
+18. Rosa Toro
+19. San Luis
+20. Aviación
+21. Guardia Civil
+22. Quiñones
+23. Masías
+24. Orquídeas
+25. Petit Thouars
+26. Arenales
+27. Las Palmeras
+28. Los Nogales
+29. Pershing
+30. Salaverry
+31. Gregorio Escobedo
+32. Hospital Militar
+33. Sucre
+34. Bartolomé Herrera
+35. Universitaria
+36. Plaza San Miguel
+37. P. de las Leyendas
+38. Rafael Escardo
+39. Faucett
+40. José Marti
+41. Los Insurgentes
+42. Haya de la Torre
+43. Lopez Albujar
+44. Bomberos
+45. Óvalo la Perla
+46. Venezuela
+Horario Corredor 201
+Ceres a Calle 66
+Lunes a viernes:
+4:45 a. m. a 10:41 p. m.
+Sábado:
+4:50 a. m. a 10:30 p. m.
+Domingo:
+05:00 a. m. a 10:11 p. m.
+Calle 66 a Ceres
+Lunes a viernes:
+05:00 a. m. a 11:00 p. m.
+Sábado:
+05:00 a. m. a 10:58 p. m.
+Domingo:
+05:00 a. m. a 10:29 p. m.

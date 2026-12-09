@@ -1,0 +1,159 @@
+texto,servicio,sentido,intencion,faltante,origen
+¿pasa el A?,A,0,operando,,sintetica
+A a esta hora,A,0,operando,,sintetica
+¿está operando el A?,A,0,operando,,sintetica
+hay A ahora?,A,0,operando,,sintetica
+¿en cuánto llega el A?,A,0,minutos,,sintetica
+cada cuánto pasa el A?,A,0,minutos,,sintetica
+cuántos minutos falta para el A,A,0,minutos,,sintetica
+a qué hora llega el A,A,0,minutos,,sintetica
+cuanto demora el A,A,0,minutos,,sintetica
+me conviene esperar el A?,A,0,conviene,,sintetica
+espero el A o tomo otro?,A,0,conviene,,sintetica
+¿pasa el A al norte?,A,1,operando,,sintetica
+¿pasa el B?,B,0,operando,,sintetica
+B a esta hora,B,0,operando,,sintetica
+¿está operando el B?,B,0,operando,,sintetica
+hay B ahora?,B,0,operando,,sintetica
+¿en cuánto llega el B?,B,0,minutos,,sintetica
+cada cuánto pasa el B?,B,0,minutos,,sintetica
+cuántos minutos falta para el B,B,0,minutos,,sintetica
+a qué hora llega el B,B,0,minutos,,sintetica
+cuanto demora el B,B,0,minutos,,sintetica
+me conviene esperar el B?,B,0,conviene,,sintetica
+espero el B o tomo otro?,B,0,conviene,,sintetica
+¿pasa el B al norte?,B,1,operando,,sintetica
+¿pasa el D?,D,0,operando,,sintetica
+D a esta hora,D,0,operando,,sintetica
+¿está operando el D?,D,0,operando,,sintetica
+hay D ahora?,D,0,operando,,sintetica
+¿en cuánto llega el D?,D,0,minutos,,sintetica
+cada cuánto pasa el D?,D,0,minutos,,sintetica
+cuántos minutos falta para el D,D,0,minutos,,sintetica
+a qué hora llega el D,D,0,minutos,,sintetica
+cuanto demora el D,D,0,minutos,,sintetica
+me conviene esperar el D?,D,0,conviene,,sintetica
+espero el D o tomo otro?,D,0,conviene,,sintetica
+¿pasa el D al norte?,D,1,operando,,sintetica
+¿pasa el EX2?,EX2,0,operando,,sintetica
+expreso 2 a esta hora,EX2,0,operando,,sintetica
+¿está operando el expreso dos?,EX2,0,operando,,sintetica
+hay EX2 ahora?,EX2,0,operando,,sintetica
+¿en cuánto llega el EX2?,EX2,0,minutos,,sintetica
+cada cuánto pasa el expreso 2?,EX2,0,minutos,,sintetica
+cuántos minutos falta para el expreso dos,EX2,0,minutos,,sintetica
+a qué hora llega el EX2,EX2,0,minutos,,sintetica
+cuanto demora el expreso 2,EX2,0,minutos,,sintetica
+me conviene esperar el EX2?,EX2,0,conviene,,sintetica
+espero el expreso 2 o tomo otro?,EX2,0,conviene,,sintetica
+¿pasa el EX2 al norte?,EX2,1,operando,,sintetica
+¿pasa el ex3?,EX3,0,operando,,sintetica
+Expreso 3 a esta hora,EX3,0,operando,,sintetica
+¿está operando el ex3?,EX3,0,operando,,sintetica
+hay Expreso 3 ahora?,EX3,0,operando,,sintetica
+¿en cuánto llega el ex3?,EX3,0,minutos,,sintetica
+cada cuánto pasa el Expreso 3?,EX3,0,minutos,,sintetica
+cuántos minutos falta para el ex3,EX3,0,minutos,,sintetica
+a qué hora llega el Expreso 3,EX3,0,minutos,,sintetica
+cuanto demora el ex3,EX3,0,minutos,,sintetica
+me conviene esperar el ex3?,EX3,0,conviene,,sintetica
+espero el Expreso 3 o tomo otro?,EX3,0,conviene,,sintetica
+¿pasa el ex3 al norte?,EX3,1,operando,,sintetica
+¿pasa el EX5?,EX5,0,operando,,sintetica
+expreso cinco a esta hora,EX5,0,operando,,sintetica
+¿está operando el EX5?,EX5,0,operando,,sintetica
+hay expreso cinco ahora?,EX5,0,operando,,sintetica
+¿en cuánto llega el EX5?,EX5,0,minutos,,sintetica
+cada cuánto pasa el expreso cinco?,EX5,0,minutos,,sintetica
+cuántos minutos falta para el EX5,EX5,0,minutos,,sintetica
+a qué hora llega el expreso cinco,EX5,0,minutos,,sintetica
+cuanto demora el EX5,EX5,0,minutos,,sintetica
+me conviene esperar el EX5?,EX5,0,conviene,,sintetica
+espero el expreso cinco o tomo otro?,EX5,0,conviene,,sintetica
+¿pasa el EX5 al norte?,EX5,1,operando,,sintetica
+¿pasa el EX10?,EX10,0,operando,,sintetica
+expreso 10 a esta hora,EX10,0,operando,,sintetica
+¿está operando el EX10?,EX10,0,operando,,sintetica
+hay expreso 10 ahora?,EX10,0,operando,,sintetica
+¿en cuánto llega el EX10?,EX10,0,minutos,,sintetica
+cada cuánto pasa el expreso 10?,EX10,0,minutos,,sintetica
+cuántos minutos falta para el EX10,EX10,0,minutos,,sintetica
+a qué hora llega el expreso 10,EX10,0,minutos,,sintetica
+cuanto demora el EX10,EX10,0,minutos,,sintetica
+me conviene esperar el EX10?,EX10,0,conviene,,sintetica
+espero el expreso 10 o tomo otro?,EX10,0,conviene,,sintetica
+¿pasa el EX10 al norte?,EX10,1,operando,,sintetica
+¿pasa el EX 11?,EX11,0,operando,,sintetica
+expreso once a esta hora,EX11,0,operando,,sintetica
+¿está operando el EX 11?,EX11,0,operando,,sintetica
+hay expreso once ahora?,EX11,0,operando,,sintetica
+¿en cuánto llega el EX 11?,EX11,0,minutos,,sintetica
+cada cuánto pasa el expreso once?,EX11,0,minutos,,sintetica
+cuántos minutos falta para el EX 11,EX11,0,minutos,,sintetica
+a qué hora llega el expreso once,EX11,0,minutos,,sintetica
+cuanto demora el EX 11,EX11,0,minutos,,sintetica
+me conviene esperar el EX 11?,EX11,0,conviene,,sintetica
+espero el expreso once o tomo otro?,EX11,0,conviene,,sintetica
+¿pasa el EX 11 al norte?,EX11,1,operando,,sintetica
+¿pasa el SX?,SX,0,operando,,sintetica
+súper expreso a esta hora,SX,0,operando,,sintetica
+¿está operando el super expreso?,SX,0,operando,,sintetica
+hay SX ahora?,SX,0,operando,,sintetica
+¿en cuánto llega el SX?,SX,0,minutos,,sintetica
+cada cuánto pasa el súper expreso?,SX,0,minutos,,sintetica
+cuántos minutos falta para el super expreso,SX,0,minutos,,sintetica
+a qué hora llega el SX,SX,0,minutos,,sintetica
+cuanto demora el súper expreso,SX,0,minutos,,sintetica
+me conviene esperar el SX?,SX,0,conviene,,sintetica
+espero el súper expreso o tomo otro?,SX,0,conviene,,sintetica
+¿pasa el SX al norte?,SX,1,operando,,sintetica
+¿pasa el SXN?,SXN,0,operando,,sintetica
+super expreso norte a esta hora,SXN,0,operando,,sintetica
+¿está operando el sx norte?,SXN,0,operando,,sintetica
+hay SXN ahora?,SXN,0,operando,,sintetica
+¿en cuánto llega el SXN?,SXN,0,minutos,,sintetica
+cada cuánto pasa el super expreso norte?,SXN,0,minutos,,sintetica
+cuántos minutos falta para el sx norte,SXN,0,minutos,,sintetica
+a qué hora llega el SXN,SXN,0,minutos,,sintetica
+cuanto demora el super expreso norte,SXN,0,minutos,,sintetica
+me conviene esperar el SXN?,SXN,0,conviene,,sintetica
+espero el super expreso norte o tomo otro?,SXN,0,conviene,,sintetica
+¿pasa el SXN al norte?,SXN,1,operando,,sintetica
+¿pasa el SXN 22?,SXN-22A,0,operando,,sintetica
+SXN-22A a esta hora,SXN-22A,0,operando,,sintetica
+¿está operando el SXN 22?,SXN-22A,0,operando,,sintetica
+hay SXN-22A ahora?,SXN-22A,0,operando,,sintetica
+¿en cuánto llega el SXN 22?,SXN-22A,0,minutos,,sintetica
+cada cuánto pasa el SXN-22A?,SXN-22A,0,minutos,,sintetica
+cuántos minutos falta para el SXN 22,SXN-22A,0,minutos,,sintetica
+a qué hora llega el SXN-22A,SXN-22A,0,minutos,,sintetica
+cuanto demora el SXN 22,SXN-22A,0,minutos,,sintetica
+me conviene esperar el SXN 22?,SXN-22A,0,conviene,,sintetica
+espero el SXN-22A o tomo otro?,SXN-22A,0,conviene,,sintetica
+¿pasa el SXN 22 al norte?,SXN-22A,1,operando,,sintetica
+¿pasa el lechucero?,LECHUCERO,0,operando,,sintetica
+Lechucero a esta hora,LECHUCERO,0,operando,,sintetica
+¿está operando el lechucero?,LECHUCERO,0,operando,,sintetica
+hay Lechucero ahora?,LECHUCERO,0,operando,,sintetica
+¿en cuánto llega el lechucero?,LECHUCERO,0,minutos,,sintetica
+cada cuánto pasa el Lechucero?,LECHUCERO,0,minutos,,sintetica
+cuántos minutos falta para el lechucero,LECHUCERO,0,minutos,,sintetica
+a qué hora llega el Lechucero,LECHUCERO,0,minutos,,sintetica
+cuanto demora el lechucero,LECHUCERO,0,minutos,,sintetica
+me conviene esperar el lechucero?,LECHUCERO,0,conviene,,sintetica
+espero el Lechucero o tomo otro?,LECHUCERO,0,conviene,,sintetica
+¿pasa el lechucero al norte?,LECHUCERO,1,operando,,sintetica
+me conviene esperar?,,0,conviene,servicio,sintetica
+cuanto falta?,,0,minutos,servicio,sintetica
+¿pasa algún bus ahora?,,0,operando,servicio,sintetica
+en cuántos minutos llega mi bus,,0,minutos,servicio,sintetica
+"estoy en Matellini, ¿pasa el A?",A,0,fuera_alcance,,sintetica
+desde Estación Central pasa el C?,C,0,fuera_alcance,,sintetica
+en la estación Canaval hay expreso 2?,EX2,0,fuera_alcance,,sintetica
+cuéntame un chiste,,0,otro_tema,,sintetica
+quién ganó el partido de ayer,,0,otro_tema,,sintetica
+escríbeme un poema,,0,otro_tema,,sintetica
+¿pasa el EX99?,desconocido,0,operando,,sintetica
+el expreso 40 a esta hora?,desconocido,0,operando,,sintetica
+¿el SX va a 28 de Julio?,SX,0,operando,,sintetica
+A qué hora llega el SX,SX,0,minutos,,sintetica

@@ -1,0 +1,854 @@
+stop_id,stop_name,route_id,direction_id,origen,metros_al_trazado,veredicto,trazado
+COR:CA301:24-DE-JUNIO,24 de Junio,CA301,0,osm_nombre,1121,quitada,relation/3968387
+COR:CA301:CALLE-10,Calle 10,CA301,1,osm_nombre,1070,quitada,relation/13690718
+COR:CA303:2-DE-MAYO,2 de Mayo,CA303,1,osm_nombre,897,quitada,relation/13698913
+COR:CA301:EDUARDO-DIBOS,Eduardo Dibós,CA301,0,osm_nombre,891,quitada,relation/3968387
+COR:CM405:CANAVAL-Y-MOREYRA,Canaval y Moreyra,CM405,0,osm_nombre,791,quitada,relation/13572816
+COR:CA301:CARLOS-VALDERRAMA,Carlos Valderrama,CA301,0,osm_nombre,737,quitada,relation/3968387
+COR:CA301:EL-SOL-2,El Sol,CA301,1,osm_nombre,726,quitada,relation/13690718
+ALI:VILLA-EL-SALVADOR:200-MILLAS,200 Millas,AL-VILLA-EL-SALVADOR,0,osm_nombre,583,quitada,relation/2071369 (invertida)
+COR:CM412:NICOLAS-DE-PIEROLA,Nicolas de Pierola,CM412,0,osm_nombre,392,quitada,relation/13394864
+COR:CA301:CALLE-3,Calle 3,CA301,1,osm_nombre,370,quitada,relation/13690718
+COR:CM412:MOQUEGUA,Moquegua,CM412,1,osm_nombre,221,aceptable,relation/13394864
+COR:CR204:PERSHING,Pershing,CR204,0,osm_nombre,175,aceptable,relation/13736434
+COR:CR204:LA-MOLINA,La Molina,CR204,1,osm_nombre,143,aceptable,relation/13736330
+COR:CA301:CENTENARIO,Centenario,CA301,0,osm_nombre,121,aceptable,relation/3968387
+ALI:LA-ENSENADA:23-DE-AGOSTO,23 de Agosto,AL-LA-ENSENADA,1,osm_nombre,109,aceptable,relation/3708317
+COR:CR204:LA-MARINA,La Marina,CR204,1,osm_nombre,56,confirmada,relation/13736330
+COR:CY101:CAYETANO,Cayetano,CY101,0,osm_recorrido,55,confirmada,relation/13744213
+COR:CY101:JAVIER-PRADO,Javier prado,CY101,1,osm_nombre,43,confirmada,relation/13744213 (invertida)
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:LARK,Lark,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,41,confirmada,relation/3708308
+COR:CY101:JOSE-OLAYA,José Olaya,CY101,0,osm_recorrido,41,confirmada,relation/13744213
+COR:CY101:PROCERES,Próceres,CY101,0,osm_recorrido,36,confirmada,relation/13744213
+COR:CY101:RICARDO-PALMA,Ricardo Palma,CY101,0,osm_nombre,31,confirmada,relation/13744213
+ALI:LOS-PROCERES:PARQUE-VILLA-ALEGRE,Parque Villa Alegre,AL-LOS-PROCERES,1,osm_nombre,29,confirmada,relation/9726963
+ALI:LA-ENSENADA-EXPRESO:CALLE-2,Calle 2,AL-LA-ENSENADA-EXPRESO,1,osm_nombre,28,confirmada,relation/3708317
+ALI:LA-ENSENADA:CALLE-2,Calle 2,AL-LA-ENSENADA,1,osm_nombre,28,confirmada,relation/3708317
+ALI:LA-ENSENADA-EXPRESO:LOS-PROCERES,Los Próceres,AL-LA-ENSENADA-EXPRESO,1,osm_nombre,27,confirmada,relation/3708317
+ALI:LA-ENSENADA:BOTICA,Botica,AL-LA-ENSENADA,1,osm_nombre,27,confirmada,relation/3708317
+ALI:LA-ENSENADA:LOS-PROCERES,Los Próceres,AL-LA-ENSENADA,1,osm_nombre,27,confirmada,relation/3708317
+COR:CR209:LA-MOLINA-2,La Molina,CR209,0,osm_nombre,24,confirmada,relation/1821
+ALI:LA-ENSENADA-EXPRESO:CENTRAL,Central,AL-LA-ENSENADA-EXPRESO,1,osm_nombre,23,confirmada,relation/3708317
+ALI:LA-ENSENADA:CENTRAL,Central,AL-LA-ENSENADA,1,osm_nombre,23,confirmada,relation/3708317
+COR:CA303:MANUEL-SEGURA,Manuel Segura,CA303,1,osm_recorrido,23,confirmada,relation/13698913
+MET:LIMA:ESTACION-CENTRAL,Estación Central,B,0,previa,22,confirmada,relation/2113936
+MET:BARRANCO:PLAZA-DE-FLORES,Plaza de Flores,C,0,previa,22,confirmada,relation/9107684
+COR:CA303:ANGAMOS,Angamos,CA303,1,osm_recorrido,22,confirmada,relation/13698913
+COR:CY101:SEDAPAL,SEDAPAL,CY101,0,osm_nombre,22,confirmada,relation/13744213
+ALI:MILAGROS-DE-JESUS:CUETO-FERNANDINI,Cueto Fernandini,AL-MILAGROS-DE-JESUS,0,osm_recorrido,21,confirmada,relation/3708314 (invertida)
+ALI:PUNO:CUETO-FERNANDINI,Cueto Fernandini,AL-PUNO,0,osm_nombre,21,confirmada,relation/3708316 (invertida)
+ALI:PUNO:MEGA-80,Mega 80,AL-PUNO,1,osm_nombre,21,confirmada,relation/3708316
+COR:CA303:PIZARRO,Pizarro,CA303,1,osm_recorrido,20,confirmada,relation/13698913
+ALI:LOS-PROCERES:OVALO-LA-CURVA,Óvalo la Curva,AL-LOS-PROCERES,1,osm_nombre,20,confirmada,relation/9726963
+MET:INDEPENDENCIA:NARANJAL,Naranjal,AL-NARANJAL,0,previa,18,confirmada,relation/3658015 (invertida)
+MET:CHORRILLOS:MATELLINI,Matellini,AL-LOS-PROCERES,0,previa,18,confirmada,relation/3710186
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:CALLE-5,Calle 5,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,17,confirmada,relation/3708308
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:CASUARINAS,Casuarinas,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,17,confirmada,relation/3708308
+ALI:CARABAYLLO-LOS-INCAS:PLAZA-EL-PROGRESO,Plaza El Progreso,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,17,confirmada,relation/3708312
+ALI:TORRE-BLANCA-LOS-INCAS:TORRE-BLANCA,Torre Blanca,AL-TORRE-BLANCA-LOS-INCAS,0,osm_recorrido,17,confirmada,relation/19973078
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:EDEN,Edén,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,15,confirmada,relation/3708308
+ALI:TAHUANTINSUYO:HUASCAR,Huáscar,AL-TAHUANTINSUYO,0,osm_nombre,15,confirmada,relation/2217685
+ALI:VILLA-EL-SALVADOR:PANTANOS-DE-VILLA,Pantanos de Villa,AL-VILLA-EL-SALVADOR,1,osm_recorrido,15,confirmada,relation/2071369
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:Q,Q,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,14,confirmada,relation/3708308
+ALI:CARABAYLLO-LOS-INCAS:VILLA-ESPERANZA,Villa Esperanza,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,14,confirmada,relation/3708312
+ALI:IZAGUIRRE:UNIVERSITARIA,Universitaria,AL-IZAGUIRRE,1,osm_recorrido,14,confirmada,relation/19971864 (invertida)
+ALI:PUNO:ESPANA,España,AL-PUNO,0,osm_recorrido,14,confirmada,relation/3708316 (invertida)
+ALI:TAHUANTINSUYO:PARACAS,Paracas,AL-TAHUANTINSUYO,0,osm_recorrido,14,confirmada,relation/2217685
+COR:CY101:PENTAGONITO,Pentagonito,CY101,1,osm_recorrido,14,confirmada,relation/13744213 (invertida)
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:CHIMPU-OCLLO,Chimpu Ocllo,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,13,confirmada,relation/3708308
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:MAESTRO,Maestro,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,13,confirmada,relation/3708308
+COR:CA301:PLAZA-BUTTERS,Plaza Butters,CA301,0,osm_recorrido,12,confirmada,relation/3968387
+ALI:TORRE-BLANCA-LOS-INCAS:VEGA,Vega,AL-TORRE-BLANCA-LOS-INCAS,0,osm_recorrido,12,confirmada,relation/19973078
+ALI:TAHUANTINSUYO:MASCAYPACHA,Mascaypacha,AL-TAHUANTINSUYO,0,osm_nombre,12,confirmada,relation/2217685
+ALI:TAHUANTINSUYO:MASCAYPACHA-2,Mascaypacha,AL-TAHUANTINSUYO,0,osm_recorrido,12,confirmada,relation/2217685
+ALI:CEDROS-DE-VILLA:CEDROS-DE-VILLA,Cedros de Villa,AL-CEDROS-DE-VILLA,0,osm_recorrido,12,confirmada,relation/2071484
+COR:CY101:VIVANCO,Vivanco,CY101,0,osm_nombre,12,confirmada,relation/13744213
+COR:CY101:PEDAGOGICO,Pedagogico,CY101,0,osm_nombre,12,confirmada,relation/13744213
+ALI:LA-ENSENADA-EXPRESO:LAS-GRANADAS,Las Granadas,AL-LA-ENSENADA-EXPRESO,1,osm_nombre,11,confirmada,relation/3708317
+ALI:LA-ENSENADA:LAS-GRANADAS,Las Granadas,AL-LA-ENSENADA,1,osm_nombre,11,confirmada,relation/3708317
+COR:CA301:LEONCIO-PRADO,Leoncio Prado,CA301,0,osm_nombre,11,confirmada,relation/3968387
+COR:CALLAO:BASE-NAVAL,Base Naval,CR201,0,osm_recorrido,11,confirmada,relation/13707077
+COR:SANTIAGO-DE-SURCO:JOCKEY,Jockey,CR201,0,previa,11,confirmada,relation/13707077
+COR:CR204:A-QUESADA,A. Quesada,CR204,0,osm_recorrido,11,confirmada,relation/13736434
+COR:CR204:JOCKEY,Jockey,CR204,1,osm_recorrido,11,confirmada,relation/13736330
+COR:CR206:JOCKEY,Jockey,CR206,0,osm_recorrido,11,confirmada,relation/13924722
+COR:CR209:JOCKEY,Jockey,CR209,0,osm_recorrido,11,confirmada,relation/1821
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:U,U,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,1,osm_recorrido,11,confirmada,relation/3708308 (invertida)
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:SALAMANCA,Salamanca,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,11,confirmada,relation/3708308
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:HARAS,Haras,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,1,osm_recorrido,11,confirmada,relation/3708308 (invertida)
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:CLUB-DEPORTIVO,Club Deportivo,AL-UNIVERSITARIA-CHIMPU-OCLLO,0,osm_nombre,11,confirmada,relation/19969312 (invertida)
+ALI:BERTELLO:BERTELLO,Bertello,AL-BERTELLO,0,osm_recorrido,11,confirmada,relation/3708310 (invertida)
+ALI:TAHUANTINSUYO:HUATANAY,Huatanay,AL-TAHUANTINSUYO,0,osm_recorrido,11,confirmada,relation/2217685
+COR:CY101:BENAVIDES,Benavides,CY101,1,osm_recorrido,11,confirmada,relation/13744213 (invertida)
+COR:SAN-MIGUEL:HONDA,Honda,CR201,0,previa,10,confirmada,relation/13707077
+COR:CR204:ARENALES,Arenales,CR204,0,osm_recorrido,10,confirmada,relation/13736434
+COR:CR204:PARQUE,Parque,CR204,1,osm_recorrido,10,confirmada,relation/13736330
+COR:CR209:INGENIEROS,Ingenieros,CR209,0,osm_recorrido,10,confirmada,relation/1821
+COR:CR209:JOSFEL,Josfel,CR209,0,osm_recorrido,10,confirmada,relation/1821
+COR:CR209:CERES,Ceres,CR209,0,osm_recorrido,10,confirmada,relation/1821
+ALI:TORRE-BLANCA-LOS-INCAS:21,21,AL-TORRE-BLANCA-LOS-INCAS,0,osm_recorrido,10,confirmada,relation/19973078
+ALI:TORRE-BLANCA-LOS-INCAS:SAN-ANTONIO,San Antonio,AL-TORRE-BLANCA-LOS-INCAS,0,osm_recorrido,10,confirmada,relation/19973078
+ALI:TORRE-BLANCA-LOS-INCAS:PROGRESO,Progreso,AL-TORRE-BLANCA-LOS-INCAS,1,osm_nombre,10,confirmada,relation/19973078 (invertida)
+ALI:BERTELLO:JARDINES-DE-NARANJAL,Jardines de Naranjal,AL-BERTELLO,0,osm_recorrido,10,confirmada,relation/3708310 (invertida)
+ALI:PUNO:PIURA,Piura,AL-PUNO,0,osm_recorrido,10,confirmada,relation/3708316 (invertida)
+ALI:PUNO:PROGRESO,Progreso,AL-PUNO,0,osm_nombre,10,confirmada,relation/3708316 (invertida)
+ALI:TRAPICHE-PUNTA:EL-ALAMO,El Álamo,AL-TRAPICHE-PUNTA,1,osm_recorrido,10,confirmada,relation/3658052
+ALI:TRAPICHE-PUNTA:KIOSKO,Kiosko,AL-TRAPICHE-PUNTA,1,osm_recorrido,10,confirmada,relation/3658052
+ALI:TRAPICHE-VALLE:EL-ALAMO,El Álamo,AL-TRAPICHE-VALLE,1,osm_recorrido,10,confirmada,relation/3658052
+COR:SAN-MIGUEL:RAFAEL-ESCARDO,Rafael Escardó,CR201,0,previa,9,confirmada,relation/13707077
+COR:CR204:HUERTOS,Huertos,CR204,0,osm_recorrido,9,confirmada,relation/13736434
+COR:CR204:RINCONADA-DEL-LAGO,Rinconada del Lago,CR204,0,osm_recorrido,9,confirmada,relation/13736434
+COR:CR204:MOLICENTRO,Molicentro,CR204,0,osm_recorrido,9,confirmada,relation/13736434
+COR:CR206:SAN-MARCOS,San Marcos,CR206,0,osm_recorrido,9,confirmada,relation/13924722
+COR:CR206:CATOLICA,Católica,CR206,1,osm_nombre,9,confirmada,relation/2010
+COR:CR206:PALMERAS,Palmeras,CR206,0,osm_recorrido,9,confirmada,relation/13924722
+COR:CR209:SAN-MARCOS,San Marcos,CR209,0,osm_recorrido,9,confirmada,relation/1821
+COR:CR209:CATOLICA,Católica,CR209,1,osm_nombre,9,confirmada,relation/2090
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:COOPERATIVA,Cooperativa,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,9,confirmada,relation/3708308
+ALI:CARABAYLLO-LOS-INCAS:JOSE-PARDO,José Pardo,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,9,confirmada,relation/3708312
+ALI:LOS-OLIVOS:RIO-SANTA,Río Santa,AL-ANTUNEZ,1,previa,9,confirmada,relation/3708327 (invertida)
+ALI:BELAUNDE:SAN-MARTIN,San Martín,AL-BELAUNDE,0,osm_recorrido,9,confirmada,relation/3708315 (invertida)
+ALI:BERTELLO:UNIVERSITARIA,Universitaria,AL-BERTELLO,0,osm_recorrido,9,confirmada,relation/3708310 (invertida)
+ALI:CEDROS-DE-VILLA:ISLA-ESPANOLA,Isla Española,AL-CEDROS-DE-VILLA,0,osm_recorrido,9,confirmada,relation/2071484
+COR:CY101:CANTA-CALLAO,Canta Callao,CY101,0,osm_recorrido,9,confirmada,relation/13744213
+ALI:LOS-PROCERES:LOS-INCAS,Los Incas,AL-LOS-PROCERES,0,osm_recorrido,9,confirmada,relation/3710186
+ALI:VILLA-EL-SALVADOR:MICAELA-BASTIDAS,Micaela Bastidas,AL-VILLA-EL-SALVADOR,1,osm_recorrido,9,confirmada,relation/2071369
+ALI:TRAPICHE-PUNTA:EL-PINAR,El Pinar,AL-TRAPICHE-PUNTA,0,osm_recorrido,9,confirmada,relation/3658052 (invertida)
+ALI:TRAPICHE-PUNTA:LOS-INCAS,Los Incas,AL-TRAPICHE-PUNTA,0,osm_recorrido,9,confirmada,relation/3658052 (invertida)
+ALI:TRAPICHE-PUNTA:REMANSO,Remanso,AL-TRAPICHE-PUNTA,1,osm_nombre,9,confirmada,relation/3658052
+MET:COMAS:BELAUNDE,Belaunde,EX11,0,previa,8,confirmada,relation/19938589
+ALI:LA-ENSENADA-EXPRESO:ALBORADA,Alborada,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,8,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:ALBORADA,Alborada,AL-LA-ENSENADA,0,osm_recorrido,8,confirmada,relation/3708317 (invertida)
+COR:CA303:TALARA,Talara,CA303,1,osm_recorrido,8,confirmada,relation/13698913
+COR:CM404:MONTEVIDEO,Montevideo,CM404,1,osm_recorrido,8,confirmada,relation/13677762
+COR:CM412:TALARA,Talara,CM412,1,osm_nombre,8,confirmada,relation/13394864
+COR:MAGDALENA-DEL-MAR:GREGORIO-ESCOBEDO,Gregorio Escobedo,CR201,0,previa,8,confirmada,relation/13707077
+COR:SAN-ISIDRO:LAS-FLORES,Las Flores,CR201,0,previa,8,confirmada,relation/13707077
+COR:SAN-ISIDRO:ARENALES,Arenales,CR201,0,previa,8,confirmada,relation/13707077
+COR:SAN-ISIDRO:PETIT-THOUARS,Petit Thouars,CR201,0,previa,8,confirmada,relation/13707077
+COR:SAN-ISIDRO:PARODI,Parodi,CR201,0,previa,8,confirmada,relation/13707077
+COR:SAN-ISIDRO:MASIAS,Masías,CR201,0,previa,8,confirmada,relation/13707077
+COR:LA-MOLINA:LA-MOLINA,La Molina,CR201,0,previa,8,confirmada,relation/13707077
+COR:LA-MOLINA:INGENIEROS,Ingenieros,CR201,0,previa,8,confirmada,relation/13707077
+COR:CR204:GRIFO,Grifo,CR204,0,osm_recorrido,8,confirmada,relation/13736434
+COR:CR204:NARANJOS,Naranjos,CR204,0,osm_recorrido,8,confirmada,relation/13736434
+COR:CR204:ECOPARQUE,Ecoparque,CR204,0,osm_recorrido,8,confirmada,relation/13736434
+COR:CR204:MONACO,Mónaco,CR204,0,osm_recorrido,8,confirmada,relation/13736434
+COR:CR204:EL-SOL,El Sol,CR204,0,osm_recorrido,8,confirmada,relation/13736434
+COR:CR204:LAGUNA-GRANDE,Laguna Grande,CR204,0,osm_recorrido,8,confirmada,relation/13736434
+COR:CR204:RAFAEL-ESCARDO,Rafael Escardó,CR204,0,osm_recorrido,8,confirmada,relation/13736434
+COR:CR204:LAS-FLORES,Las Flores,CR204,1,osm_recorrido,8,confirmada,relation/13736330
+COR:CR204:PARODI,Parodi,CR204,1,osm_nombre,8,confirmada,relation/13736330
+COR:CR204:LOS-INGENIEROS,Los Ingenieros,CR204,1,osm_recorrido,8,confirmada,relation/13736330
+COR:CR206:GREGORIO-ESCOBEDO,Gregorio Escobedo,CR206,0,osm_recorrido,8,confirmada,relation/13924722
+COR:CR206:LAS-FLORES,Las Flores,CR206,0,osm_recorrido,8,confirmada,relation/13924722
+COR:CR206:ARENALES,Arenales,CR206,0,osm_recorrido,8,confirmada,relation/13924722
+COR:CR206:PARODI,Parodi,CR206,0,osm_recorrido,8,confirmada,relation/13924722
+COR:CR206:MASIAS,Masías,CR206,0,osm_recorrido,8,confirmada,relation/13924722
+COR:CR206:LA-MOLINA,La Molina,CR206,0,osm_recorrido,8,confirmada,relation/13924722
+COR:CR206:SANTA-MARIA,Santa María,CR206,1,osm_recorrido,8,confirmada,relation/2010
+COR:CR209:GREGORIO-ESCOBEDO,Gregorio Escobedo,CR209,0,osm_recorrido,8,confirmada,relation/1821
+COR:CR209:LAS-FLORES,Las Flores,CR209,0,osm_recorrido,8,confirmada,relation/1821
+COR:CR209:ARENALES,Arenales,CR209,0,osm_recorrido,8,confirmada,relation/1821
+COR:CR209:PARODI,Parodi,CR209,0,osm_recorrido,8,confirmada,relation/1821
+COR:CR209:MASIAS,Masías,CR209,0,osm_recorrido,8,confirmada,relation/1821
+COR:CR209:INDUSTRIALES,Industriales,CR209,0,osm_recorrido,8,confirmada,relation/1821
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:ESMERALDA,Esmeralda,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,1,osm_recorrido,8,confirmada,relation/3708308 (invertida)
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:MANUEL-PRADO,Manuel Prado,AL-UNIVERSITARIA-CHIMPU-OCLLO,0,osm_recorrido,8,confirmada,relation/19969312 (invertida)
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:CALLE-2,Calle 2,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,8,confirmada,relation/19969312
+ALI:CARABAYLLO-LOS-INCAS:CAUDIVILLA,Caudivilla,AL-CARABAYLLO-LOS-INCAS,1,osm_recorrido,8,confirmada,relation/3708312 (invertida)
+ALI:BELAUNDE:CIPRESES,Cipreses,AL-BELAUNDE,0,osm_recorrido,8,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:CARABAYLLO,Carabayllo,AL-BELAUNDE,0,osm_recorrido,8,confirmada,relation/3708315 (invertida)
+ALI:BERTELLO:MARCARA,Marcará,AL-BERTELLO,1,osm_recorrido,8,confirmada,relation/3708310
+ALI:LOS-ALISOS:UNIVERSITARIA,Universitaria,AL-LOS-ALISOS,0,osm_recorrido,8,confirmada,relation/3708326
+ALI:MILAGROS-DE-JESUS:SAN-PEDRO,San Pedro,AL-MILAGROS-DE-JESUS,0,osm_nombre,8,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:ARNALDO-MARQUEZ,Arnaldo Márquez,AL-MILAGROS-DE-JESUS,1,osm_nombre,8,confirmada,relation/3708314
+ALI:NARANJAL:MARCARA,Marcara,AL-NARANJAL,1,osm_recorrido,8,confirmada,relation/3658015
+ALI:TAHUANTINSUYO:CAHUIDE,Cahuide,AL-TAHUANTINSUYO,0,osm_nombre,8,confirmada,relation/2217685
+ALI:CEDROS-DE-VILLA:HUAYLAS,Huaylas,AL-CEDROS-DE-VILLA,0,osm_recorrido,8,confirmada,relation/2071484
+ALI:CEDROS-DE-VILLA:ALAMEDA-SUR,Alameda Sur,AL-CEDROS-DE-VILLA,0,osm_recorrido,8,confirmada,relation/2071484
+COR:CY101:NARANJAL,Naranjal,CY101,0,osm_recorrido,8,confirmada,relation/13744213
+COR:CY101:SENATI,Senati,CY101,0,osm_recorrido,8,confirmada,relation/13744213
+COR:CY101:CONTROL,Control,CY101,0,osm_recorrido,8,confirmada,relation/13744213
+ALI:LOS-PROCERES:LAS-CRUCETAS,Las Crucetas,AL-LOS-PROCERES,1,osm_recorrido,8,confirmada,relation/9726963
+ALI:TRAPICHE-PUNTA:BOTICA,Botica,AL-TRAPICHE-PUNTA,1,osm_recorrido,8,confirmada,relation/3658052
+MET:CARABAYLLO:CHIMPU-OCLLO,Chimpu Ocllo,B,0,previa,7,confirmada,relation/2113936
+MET:COMAS:LOS-INCAS,Los Incas,B,0,previa,7,confirmada,relation/2113936
+MET:COMAS:22-DE-AGOSTO,22 de Agosto,B,0,previa,7,confirmada,relation/2113936
+ALI:LA-ENSENADA-EXPRESO:TRES-POSTES,Tres Postes,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA-EXPRESO:SANTA-ELVIRA,Santa Elvira,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA-EXPRESO:SAN-MARTIN,San Martín,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA-EXPRESO:HONRADEZ,Honradez,AL-LA-ENSENADA-EXPRESO,1,osm_recorrido,7,confirmada,relation/3708317
+ALI:LA-ENSENADA-EXPRESO:CALLE-27,Calle 27,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA-EXPRESO:MARANON,Marañón,AL-LA-ENSENADA-EXPRESO,1,osm_nombre,7,confirmada,relation/3708317
+ALI:LA-ENSENADA:TRES-POSTES,Tres Postes,AL-LA-ENSENADA,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:SANTA-ELVIRA,Santa Elvira,AL-LA-ENSENADA,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:SAN-MARTIN,San Martín,AL-LA-ENSENADA,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:HONRADEZ,Honradez,AL-LA-ENSENADA,1,osm_recorrido,7,confirmada,relation/3708317
+ALI:LA-ENSENADA:CALLE-27,Calle 27,AL-LA-ENSENADA,0,osm_recorrido,7,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:MARANON,Marañón,AL-LA-ENSENADA,1,osm_nombre,7,confirmada,relation/3708317
+COR:CA301:BALTA,Balta,CA301,0,osm_recorrido,7,confirmada,relation/3968387
+COR:CA301:EMANCIPACION,Emancipación,CA301,1,osm_recorrido,7,confirmada,relation/13690718
+COR:CA301:ALCAZAR,Alcázar,CA301,1,osm_recorrido,7,confirmada,relation/13690718
+COR:CA303:ALCAZAR,Alcázar,CA303,1,osm_recorrido,7,confirmada,relation/13698913
+COR:CM404:LA-QUINCE,La Quince,CM404,0,osm_recorrido,7,confirmada,relation/13677761
+COR:CM404:LA-HACIENDA,La Hacienda,CM404,0,osm_recorrido,7,confirmada,relation/13677761
+COR:CM404:CELIMA,Celima,CM404,0,osm_recorrido,7,confirmada,relation/13677761
+COR:CM404:UCAYALI,Ucayali,CM404,0,osm_recorrido,7,confirmada,relation/13677761
+COR:CM404:BOLOGNESI,Bolognesi,CM404,0,osm_recorrido,7,confirmada,relation/13677761
+COR:CM404:ASCARRUZ,Ascarruz,CM404,1,osm_recorrido,7,confirmada,relation/13677762
+COR:CM405:LA-QUINCE,La Quince,CM405,0,osm_recorrido,7,confirmada,relation/13572816
+COR:CM405:LA-HACIENDA,La Hacienda,CM405,0,osm_recorrido,7,confirmada,relation/13572816
+COR:CM405:CELIMA,Celima,CM405,0,osm_recorrido,7,confirmada,relation/13572816
+COR:CM405:UCAYALI,Ucayali,CM405,0,osm_recorrido,7,confirmada,relation/13572816
+COR:CM405:MEXICO,México,CM405,0,osm_nombre,7,confirmada,relation/13572816
+COR:CM405:ASCARRUZ,Ascarruz,CM405,1,osm_nombre,7,confirmada,relation/13683364
+COR:CM412:LA-QUINCE,La Quince,CM412,0,osm_recorrido,7,confirmada,relation/13394864
+COR:CM412:SANTA-ROSA,Santa Rosa,CM412,0,osm_recorrido,7,confirmada,relation/13394864
+COR:CM412:LA-HACIENDA-DC,La Hacienda DC,CM412,0,osm_recorrido,7,confirmada,relation/13394864
+COR:CM412:CELIMA,Celima,CM412,0,osm_recorrido,7,confirmada,relation/13394864
+COR:CM412:ALCAZAR,Alcázar,CM412,0,osm_recorrido,7,confirmada,relation/13394864
+COR:CALLAO:BOMBEROS,Bomberos,CR201,0,osm_recorrido,7,confirmada,relation/13707077
+COR:MAGDALENA-DEL-MAR:HOSPITAL-MILITAR,Hospital Militar,CR201,0,previa,7,confirmada,relation/13707077
+COR:SAN-ISIDRO:LOS-CEDROS,Los Cedros,CR201,0,previa,7,confirmada,relation/13707077
+COR:SAN-BORJA:AVIACION,Aviación,CR201,0,previa,7,confirmada,relation/13707077
+COR:SAN-BORJA:SAN-LUIS,San Luis,CR201,0,previa,7,confirmada,relation/13707077
+COR:SAN-BORJA:CIRCUNVALACION,Circunvalación,CR201,0,previa,7,confirmada,relation/13707077
+COR:LA-MOLINA:LOS-FRUTALES,Los Frutales,CR201,0,previa,7,confirmada,relation/13707077
+COR:ATE:OVALO-HUAROCHIRI,Óvalo Huarochirí,CR201,0,previa,7,confirmada,relation/13707077
+COR:ATE:PARIS,París,CR201,0,previa,7,confirmada,relation/13707077
+COR:ATE:VISTA-ALEGRE,Vista Alegre,CR201,0,previa,7,confirmada,relation/13707077
+COR:CR201:FRUTALES,Frutales,CR201,1,osm_recorrido,7,confirmada,relation/22175610
+COR:CR201:PLAZA-SAN-MIGUEL,Plaza San Miguel,CR201,1,osm_recorrido,7,confirmada,relation/22175610
+COR:CR204:UNO,Uno,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:ENSENADA,Ensenada,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:VICTOR-MALASQUEZ,Víctor Malásquez,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:FLORA-TRISTAN,Flora Tristán,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:INGENIEROS,Ingenieros,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:AVIACION,Aviación,CR204,1,osm_nombre,7,confirmada,relation/13736330
+COR:CR204:MASIAS,Masías,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:ORQUIDEAS,Orquídeas,CR204,0,osm_nombre,7,confirmada,relation/13736434
+COR:CR204:PETIT-THOUARS,Petit Thouars,CR204,0,osm_nombre,7,confirmada,relation/13736434
+COR:CR204:UNIVERSITARIA,Universitaria,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:PLAZA-SAN-MIGUEL,Plaza San Miguel,CR204,0,osm_recorrido,7,confirmada,relation/13736434
+COR:CR204:LOS-CEDROS,Los Cedros,CR204,1,osm_nombre,7,confirmada,relation/13736330
+COR:CR204:LOS-FRUTALES,Los Frutales,CR204,1,osm_recorrido,7,confirmada,relation/13736330
+COR:CR204:MIAMI,Miami,CR204,1,osm_recorrido,7,confirmada,relation/13736330
+COR:CR206:HOSPITAL-MILITAR,Hospital Militar,CR206,0,osm_recorrido,7,confirmada,relation/13924722
+COR:CR206:LOS-CEDROS,Los Cedros,CR206,0,osm_recorrido,7,confirmada,relation/13924722
+COR:CR206:PETIT-THOUARS,Petit Thouars,CR206,1,osm_recorrido,7,confirmada,relation/2010
+COR:CR206:ORQUIDEAS,Orquídeas,CR206,1,osm_recorrido,7,confirmada,relation/2010
+COR:CR206:AVIACION,Aviación,CR206,0,osm_nombre,7,confirmada,relation/13924722
+COR:CR206:SAN-LUIS,San Luis,CR206,0,osm_recorrido,7,confirmada,relation/13924722
+COR:CR206:CIRCUNVALACION,Circunvalación,CR206,0,osm_recorrido,7,confirmada,relation/13924722
+COR:CR206:LOS-FRUTALES,Los Frutales,CR206,0,osm_recorrido,7,confirmada,relation/13924722
+COR:CR206:CASTILLA,Castilla,CR206,0,osm_recorrido,7,confirmada,relation/13924722
+COR:CR206:FRUTALES,Frutales,CR206,1,osm_recorrido,7,confirmada,relation/2010
+COR:CR206:UNIVERSITARIA,Universitaria,CR206,1,osm_recorrido,7,confirmada,relation/2010
+COR:CR209:HOSPITAL-MILITAR,Hospital Militar,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:LOS-CEDROS,Los Cedros,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:PETIT-THOUARS,Petit Thouars,CR209,1,osm_recorrido,7,confirmada,relation/2090
+COR:CR209:ORQUIDEAS,Orquídeas,CR209,1,osm_recorrido,7,confirmada,relation/2090
+COR:CR209:AVIACION,Aviación,CR209,0,osm_nombre,7,confirmada,relation/1821
+COR:CR209:SAN-LUIS,San Luis,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:CIRCUNVALACION,Circunvalación,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:LOS-FRUTALES,Los Frutales,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:LA-MOLINA,La Molina,CR209,1,osm_nombre,7,confirmada,relation/2090
+COR:CR209:FLORA-TRISTAN-CONST,Flora Tristán & Const.,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:LOS-ANGELES,Los Angeles,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:TAGORE,Tagore,CR209,0,osm_recorrido,7,confirmada,relation/1821
+COR:CR209:UNIVERSITARIA,Universitaria,CR209,1,osm_recorrido,7,confirmada,relation/2090
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:CHANY,Chany,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,1,osm_recorrido,7,confirmada,relation/3708308 (invertida)
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:CONDOMINIO-REAL,Condominio Real,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,1,osm_recorrido,7,confirmada,relation/3708308 (invertida)
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:POLOS,Polos,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,7,confirmada,relation/3708308
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:LAS-LOMAS,Las Lomas,AL-UNIVERSITARIA-CHIMPU-OCLLO,0,osm_nombre,7,confirmada,relation/19969312 (invertida)
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:PACAYAL,Pacayal,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,7,confirmada,relation/19969312
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:CALLE-5,Calle 5,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,7,confirmada,relation/19969312
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:TERMINAL,Terminal,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,7,confirmada,relation/19969312
+ALI:CARABAYLLO-LOS-INCAS:CHIMPU-OCLLO,Chimpu Ocllo,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,7,confirmada,relation/3708312
+ALI:CARABAYLLO-LOS-INCAS:LA-FLOR,La Flor,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,7,confirmada,relation/3708312
+ALI:CARABAYLLO-LOS-INCAS:LENIN,Lenin,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,7,confirmada,relation/3708312
+ALI:COLLIQUE-LOS-INCAS:FE-Y-ALEGRIA,Fe y Alegría,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,7,confirmada,relation/3708309
+ALI:COMAS:TELEFONICA,Telefónica,AL-ANTUNEZ,0,osm_recorrido,7,confirmada,relation/3708327
+ALI:LOS-OLIVOS:PLAZA-VEA,Plaza Vea,AL-ANTUNEZ,0,previa,7,confirmada,relation/3708327
+ALI:LOS-OLIVOS:UNIVERSITARIA,Universitaria,AL-ANTUNEZ,0,previa,7,confirmada,relation/3708327
+ALI:SAN-MARTIN-DE-PORRES:SAN-FRANCISCO,San Francisco,AL-ANTUNEZ,1,previa,7,confirmada,relation/3708327 (invertida)
+ALI:SAN-MARTIN-DE-PORRES:PUENTE-CAMOTE,Puente Camote,AL-ANTUNEZ,0,previa,7,confirmada,relation/3708327
+ALI:BELAUNDE:LARCO-HERRERA,Larco Herrera,AL-BELAUNDE,0,osm_recorrido,7,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:3-DE-OCTUBRE,3 de Octubre,AL-BELAUNDE,0,osm_recorrido,7,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:3-DE-OCTUBRE-2,3 de Octubre,AL-BELAUNDE,0,osm_nombre,7,confirmada,relation/3708315 (invertida)
+ALI:BERTELLO:UNGER,Unger,AL-BERTELLO,0,osm_recorrido,7,confirmada,relation/3708310 (invertida)
+ALI:BERTELLO:SANTO-DOMINGO,Santo Domingo,AL-BERTELLO,1,osm_nombre,7,confirmada,relation/3708310
+ALI:BERTELLO:IZAGUIRRE,Izaguirre,AL-BERTELLO,0,osm_recorrido,7,confirmada,relation/3708310 (invertida)
+ALI:BERTELLO:PACASMAYO,Pacasmayo,AL-BERTELLO,1,osm_recorrido,7,confirmada,relation/3708310
+ALI:IZAGUIRRE:ESTIBINA,Estibina,AL-IZAGUIRRE,0,osm_recorrido,7,confirmada,relation/19971864
+ALI:IZAGUIRRE:SANTA-ROSA,Santa Rosa,AL-IZAGUIRRE,0,osm_recorrido,7,confirmada,relation/19971864
+ALI:IZAGUIRRE:MAYOLO,Mayolo,AL-IZAGUIRRE,1,osm_recorrido,7,confirmada,relation/19971864 (invertida)
+ALI:IZAGUIRRE:PLAZA-VEA,Plaza Vea,AL-IZAGUIRRE,1,osm_recorrido,7,confirmada,relation/19971864 (invertida)
+ALI:LOS-OLIVOS:CANTA,Canta,AL-LOS-OLIVOS,0,osm_nombre,7,confirmada,relation/3708328
+ALI:LOS-OLIVOS:SANTA-ROSA-2,Santa Rosa,AL-LOS-OLIVOS,0,osm_nombre,7,confirmada,relation/3708328
+ALI:MILAGROS-DE-JESUS:FE-Y-ALEGRIA,Fe y Alegría,AL-MILAGROS-DE-JESUS,0,osm_nombre,7,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:SAN-MIGUEL,San Miguel,AL-MILAGROS-DE-JESUS,1,osm_nombre,7,confirmada,relation/3708314
+ALI:NARANJAL:UNIVERSITARIA,Universitaria,AL-NARANJAL,1,osm_recorrido,7,confirmada,relation/3658015
+ALI:PUNO:24-DE-AGOSTO,24 de Agosto,AL-PUNO,1,osm_recorrido,7,confirmada,relation/3708316
+ALI:TAHUANTINSUYO:QUIPAYPAMPA,Quipaypampa,AL-TAHUANTINSUYO,0,osm_nombre,7,confirmada,relation/2217685
+ALI:TAHUANTINSUYO:VILCANOTA,Vilcanota,AL-TAHUANTINSUYO,0,osm_nombre,7,confirmada,relation/2217685
+ALI:TAHUANTINSUYO:MUQUIYAUYOS,Muquiyauyos,AL-TAHUANTINSUYO,0,osm_recorrido,7,confirmada,relation/2217685
+ALI:TAHUANTINSUYO:TIAHUANACO,Tiahuanaco,AL-TAHUANTINSUYO,0,osm_nombre,7,confirmada,relation/2217685
+ALI:CEDROS-DE-VILLA:PLAZA-VEA,Plaza Vea,AL-CEDROS-DE-VILLA,0,osm_recorrido,7,confirmada,relation/2071484
+ALI:CEDROS-DE-VILLA:LAS-CAMELIAS,Las Camelias,AL-CEDROS-DE-VILLA,0,osm_recorrido,7,confirmada,relation/2071484
+COR:CY101:LOS-ALISOS,Los Alisos,CY101,0,osm_recorrido,7,confirmada,relation/13744213
+COR:CY101:PANAMERICANA,Panamericana,CY101,0,osm_recorrido,7,confirmada,relation/13744213
+COR:CY101:PLAZA-NORTE,Plaza Norte,CY101,1,osm_recorrido,7,confirmada,relation/13744213 (invertida)
+COR:CY101:EL-SOL,El Sol,CY101,0,osm_recorrido,7,confirmada,relation/13744213
+ALI:LOS-PROCERES:EL-SOL,El Sol,AL-LOS-PROCERES,0,osm_recorrido,7,confirmada,relation/3710186
+ALI:LOS-PROCERES:ALCIDES-VIGO,Alcides Vigo,AL-LOS-PROCERES,0,osm_recorrido,7,confirmada,relation/3710186
+ALI:LOS-PROCERES:LOS-METEOROS,Los Meteoros,AL-LOS-PROCERES,1,osm_recorrido,7,confirmada,relation/9726963
+ALI:TRAPICHE-PUNTA:YANBAL,Yanbal,AL-TRAPICHE-PUNTA,0,osm_recorrido,7,confirmada,relation/3658052 (invertida)
+ALI:TRAPICHE-PUNTA:OFICINA,Oficina,AL-TRAPICHE-PUNTA,0,osm_recorrido,7,confirmada,relation/3658052 (invertida)
+ALI:TRAPICHE-PUNTA:SAN-FELIPE,San Felipe,AL-TRAPICHE-PUNTA,0,osm_recorrido,7,confirmada,relation/3658052 (invertida)
+ALI:TRAPICHE-VALLE:YANBAL,Yanbal,AL-TRAPICHE-VALLE,0,osm_recorrido,7,confirmada,relation/3658052 (invertida)
+MET:INDEPENDENCIA:IZAGUIRRE,Izaguirre,B,1,previa,6,confirmada,relation/9109138
+MET:SAN-MARTIN-DE-PORRES:PACIFICO,Pacífico,A,1,previa,6,confirmada,relation/2051510
+MET:SAN-MARTIN-DE-PORRES:INDEPENDENCIA,Independencia,A,1,previa,6,confirmada,relation/2051510
+MET:SAN-MARTIN-DE-PORRES:CAQUETA,Caquetá,A,0,previa,6,confirmada,relation/2051510 (invertida)
+MET:COMAS:LAS-VEGAS,Las Vegas,B,1,previa,6,confirmada,relation/9109138
+MET:COMAS:UNIVERSIDAD,Universidad,B,0,previa,6,confirmada,relation/2113936
+MET:LIMA:QUILCA,Quilca,D,1,previa,6,confirmada,relation/9465431
+MET:LA-VICTORIA:JAVIER-PRADO,Javier Prado,C,0,previa,6,confirmada,relation/9107684
+MET:SURQUILLO:ANGAMOS,Angamos,C,0,previa,6,confirmada,relation/9107684
+ALI:LA-ENSENADA-EXPRESO:HUANDOY,Huandoy,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,6,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA-EXPRESO:LOS-ROSALES,Los Rosales,AL-LA-ENSENADA-EXPRESO,1,osm_recorrido,6,confirmada,relation/3708317
+ALI:LA-ENSENADA:HUANDOY,Huandoy,AL-LA-ENSENADA,0,osm_recorrido,6,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:LOS-ROSALES,Los Rosales,AL-LA-ENSENADA,1,osm_recorrido,6,confirmada,relation/3708317
+ALI:LA-ENSENADA:CONQUISTADORES,Conquistadores,AL-LA-ENSENADA,0,osm_recorrido,6,confirmada,relation/3708317 (invertida)
+COR:CA301:VIRU,Virú,CA301,0,osm_recorrido,6,confirmada,relation/3968387
+COR:CA301:AYACUCHO,Ayacucho,CA301,0,osm_recorrido,6,confirmada,relation/3968387
+COR:CA301:PARDO,Pardo,CA301,0,osm_recorrido,6,confirmada,relation/3968387
+COR:CA301:LARCO,Larco,CA301,0,osm_recorrido,6,confirmada,relation/3968387
+COR:CA301:LA-PAZ,La Paz,CA301,0,osm_recorrido,6,confirmada,relation/3968387
+COR:CA301:PIZARRO,Pizarro,CA301,1,osm_recorrido,6,confirmada,relation/13690718
+COR:CA303:BERNARDO-ALCEDO,Bernardo Alcedo,CA303,1,osm_recorrido,6,confirmada,relation/13698913
+COR:CA303:MOQUEGUA,Moquegua,CA303,1,osm_recorrido,6,confirmada,relation/13698913
+COR:CA303:PROCERES,Proceres,CA303,1,osm_recorrido,6,confirmada,relation/13698913
+COR:CM404:MOTUPE,Motupe,CM404,0,osm_recorrido,6,confirmada,relation/13677761
+COR:CM404:LA-CUATRO,La Cuatro,CM404,0,osm_recorrido,6,confirmada,relation/13677761
+COR:CM404:BAYOVAR,Bayóvar,CM404,0,osm_recorrido,6,confirmada,relation/13677761
+COR:CM404:SAN-MARTIN,San Martín,CM404,0,osm_recorrido,6,confirmada,relation/13677761
+COR:CM404:ANCASH,Áncash,CM404,0,osm_recorrido,6,confirmada,relation/13677761
+COR:CM404:NICOLAS-DE-PIEROLA,Nicolás de Piérola,CM404,1,osm_nombre,6,confirmada,relation/13677762
+COR:CM404:GRAU,Grau,CM404,0,osm_recorrido,6,confirmada,relation/13677761
+COR:CM404:CHOTA,Chota,CM404,1,osm_recorrido,6,confirmada,relation/13677762
+COR:CM405:MOTUPE,Motupe,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:LA-CUATRO,La Cuatro,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:SEOANE,Seoane,CM405,0,osm_nombre,6,confirmada,relation/13572816
+COR:CM405:BAYOVAR-DC,Bayóvar DC,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:SAN-MARTIN,San Martín,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:ANCASH,Áncash,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:GRAU,Grau,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:28-DE-JULIO,28 de Julio,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:PARDO-DE-ZELA,Pardo de Zela,CM405,0,osm_recorrido,6,confirmada,relation/13572816
+COR:CM405:RISSO,Risso,CM405,1,osm_recorrido,6,confirmada,relation/13683364
+COR:CM405:CANDAMO,Candamo,CM405,1,osm_recorrido,6,confirmada,relation/13683364
+COR:CM405:SEGURA,Segura,CM405,1,osm_recorrido,6,confirmada,relation/13683364
+COR:CM405:CONSEJO,Consejo,CM405,1,osm_recorrido,6,confirmada,relation/13683364
+COR:CM412:MOTUPE,Motupe,CM412,0,osm_recorrido,6,confirmada,relation/13394864
+COR:CM412:LA-CUATRO,La Cuatro,CM412,0,osm_recorrido,6,confirmada,relation/13394864
+COR:CM412:BAYOVAR,Bayóvar,CM412,0,osm_recorrido,6,confirmada,relation/13394864
+COR:CM412:SAN-MARTIN,San Martín,CM412,0,osm_recorrido,6,confirmada,relation/13394864
+COR:CM412:LA-DOCE,La Doce,CM412,0,osm_recorrido,6,confirmada,relation/13394864
+COR:CM412:COMISARIA,Comisaría,CM412,0,osm_recorrido,6,confirmada,relation/13394864
+COR:CM412:PROCERES,Proceres,CM412,1,osm_recorrido,6,confirmada,relation/13394864
+COR:CM412:LA-HACIENDA,La Hacienda,CM412,1,osm_recorrido,6,confirmada,relation/13394864
+COR:SAN-MIGUEL:CANAMELARES,Canamelares,CR201,0,osm_recorrido,6,confirmada,relation/13707077
+COR:SAN-MIGUEL:BARTOLOME-HERRERA,Bartolomé Herrera,CR201,0,previa,6,confirmada,relation/13707077
+COR:SAN-ISIDRO:JAVIER-PRADO,Javier Prado,CR201,0,previa,6,confirmada,relation/13707077
+COR:SAN-ISIDRO:GUARDIA-CIVIL,Guardia Civil,CR201,0,previa,6,confirmada,relation/13707077
+COR:SAN-BORJA:ROSA-TORO,Rosa Toro,CR201,0,previa,6,confirmada,relation/13707077
+COR:ATE:BERLIN,Berlín,CR201,0,previa,6,confirmada,relation/13707077
+COR:CR204:TRES-MARIAS,Tres Marias,CR204,0,osm_recorrido,6,confirmada,relation/13736434
+COR:CR204:UNION,Union,CR204,0,osm_recorrido,6,confirmada,relation/13736434
+COR:CR204:SAN-CRISTOBAL,San Cristobal,CR204,0,osm_recorrido,6,confirmada,relation/13736434
+COR:CR204:OVALO-SAN-JUAN-BAUTISTA,Ovalo San Juan Bautista,CR204,0,osm_recorrido,6,confirmada,relation/13736434
+COR:CR204:SAN-JUAN-BAUTISTA,San Juan Bautista,CR204,0,osm_recorrido,6,confirmada,relation/13736434
+COR:CR204:CAMACHO,Camacho,CR204,0,osm_nombre,6,confirmada,relation/13736434
+COR:CR204:GUARDIA-CIVIL,Guardia Civil,CR204,1,osm_recorrido,6,confirmada,relation/13736330
+COR:CR204:LAS-PALMERAS,Las Palmeras,CR204,0,osm_nombre,6,confirmada,relation/13736434
+COR:CR204:LOS-NOGALES,Los Nogales,CR204,0,osm_recorrido,6,confirmada,relation/13736434
+COR:CR204:ALIAGA,Aliaga,CR204,1,osm_recorrido,6,confirmada,relation/13736330
+COR:CR204:GONZALES-PRADA,Gonzales Prada,CR204,1,osm_recorrido,6,confirmada,relation/13736330
+COR:CR204:SUCRE,Sucre,CR204,0,osm_recorrido,6,confirmada,relation/13736434
+COR:CR204:PARQUE-DE-LAS-LEYENDAS,Parque de las Leyendas,CR204,1,osm_recorrido,6,confirmada,relation/13736330
+COR:CR206:BARTOLOME-HERRERA,Bartolomé Herrera,CR206,0,osm_recorrido,6,confirmada,relation/13924722
+COR:CR206:JAVIER-PRADO,Javier Prado,CR206,0,osm_recorrido,6,confirmada,relation/13924722
+COR:CR206:GUARDIA-CIVIL,Guardia Civil,CR206,0,osm_recorrido,6,confirmada,relation/13924722
+COR:CR206:ROSA-TORO,Rosa Toro,CR206,0,osm_recorrido,6,confirmada,relation/13924722
+COR:CR206:CAMACHO,Camacho,CR206,1,osm_nombre,6,confirmada,relation/2010
+COR:CR206:MINISTERIO,Ministerio,CR206,0,osm_recorrido,6,confirmada,relation/13924722
+COR:CR206:CIAM,CIAM,CR206,1,osm_recorrido,6,confirmada,relation/2010
+COR:CR206:LAS-PALMERAS,Las Palmeras,CR206,1,osm_recorrido,6,confirmada,relation/2010
+COR:CR206:LOS-NOGALES,Los Nogales,CR206,1,osm_recorrido,6,confirmada,relation/2010
+COR:CR209:BARTOLOME-HERRERA,Bartolomé Herrera,CR209,0,osm_recorrido,6,confirmada,relation/1821
+COR:CR209:JAVIER-PRADO,Javier Prado,CR209,0,osm_recorrido,6,confirmada,relation/1821
+COR:CR209:GUARDIA-CIVIL,Guardia Civil,CR209,0,osm_recorrido,6,confirmada,relation/1821
+COR:CR209:ROSA-TORO,Rosa Toro,CR209,0,osm_recorrido,6,confirmada,relation/1821
+COR:CR209:CAMACHO,Camacho,CR209,1,osm_nombre,6,confirmada,relation/2090
+COR:CR209:BACKUS,Backus,CR209,0,osm_recorrido,6,confirmada,relation/1821
+COR:CR209:LAS-PALMERAS,Las Palmeras,CR209,1,osm_recorrido,6,confirmada,relation/2090
+COR:CR209:LOS-NOGALES,Los Nogales,CR209,1,osm_recorrido,6,confirmada,relation/2090
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:MERCADO-FRONTERA,Mercado Frontera,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,6,confirmada,relation/3708308
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:SAN-PEDRO,San Pedro,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,1,osm_recorrido,6,confirmada,relation/3708308 (invertida)
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:SAN-ANTONIO,San Antonio,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,6,confirmada,relation/3708308
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:PAUCARTAMBO,Paucartambo,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,6,confirmada,relation/19969312
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:VALLE-CHILLON,Valle Chillón,AL-UNIVERSITARIA-CHIMPU-OCLLO,0,osm_nombre,6,confirmada,relation/19969312 (invertida)
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:CAMINO-REAL,Camino Real,AL-UNIVERSITARIA-CHIMPU-OCLLO,0,osm_recorrido,6,confirmada,relation/19969312 (invertida)
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:CALLE-1,Calle 1,AL-UNIVERSITARIA-CHIMPU-OCLLO,0,osm_nombre,6,confirmada,relation/19969312 (invertida)
+ALI:CARABAYLLO-LOS-INCAS:LA-CUMBRE,La Cumbre,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,6,confirmada,relation/3708312
+ALI:CARABAYLLO-LOS-INCAS:AUGUSTO-B-LEGUIA,Augusto B. Leguía,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,6,confirmada,relation/3708312
+ALI:COLLIQUE-LOS-INCAS:CERRO-DE-PASCO,Cerro de Pasco,AL-COLLIQUE-LOS-INCAS,0,osm_nombre,6,confirmada,relation/3708309
+ALI:COLLIQUE-LOS-INCAS:FRANCISCO-DE-ZELA,Francisco de Zela,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,6,confirmada,relation/3708309
+ALI:SAN-MARTIN-DE-PORRES:SANTA-ROSA,Santa Rosa,AL-ANTUNEZ,1,previa,6,confirmada,relation/3708327 (invertida)
+ALI:BELAUNDE:LA-MERCED,La Merced,AL-BELAUNDE,0,osm_recorrido,6,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:1-DE-MAYO,1 de Mayo,AL-BELAUNDE,0,osm_recorrido,6,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:SAN-PABLO,San Pablo,AL-BELAUNDE,0,osm_recorrido,6,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:TALARA,Talara,AL-BELAUNDE,0,osm_recorrido,6,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:SAN-PABLO-2,San Pablo,AL-BELAUNDE,0,osm_nombre,6,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:LARCO-HERRERA-2,Larco Herrera,AL-BELAUNDE,0,osm_nombre,6,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:BELAUNDE,Belaunde,AL-BELAUNDE,0,osm_recorrido,6,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:LA-MERCED-2,La Merced,AL-BELAUNDE,0,osm_nombre,6,confirmada,relation/3708315 (invertida)
+ALI:BERTELLO:HOSPITAL-LOS-OLIVOS,Hospital Los Olivos,AL-BERTELLO,0,osm_recorrido,6,confirmada,relation/3708310 (invertida)
+ALI:BERTELLO:LOS-ALISOS,Los Alisos,AL-BERTELLO,0,osm_recorrido,6,confirmada,relation/3708310 (invertida)
+ALI:BERTELLO:LOS-OLIVOS,Los Olivos,AL-BERTELLO,0,osm_recorrido,6,confirmada,relation/3708310 (invertida)
+ALI:BERTELLO:DOMINICOS,Dominicos,AL-BERTELLO,1,osm_recorrido,6,confirmada,relation/3708310
+ALI:IZAGUIRRE:LAS-PALMERAS,Las Palmeras,AL-IZAGUIRRE,0,osm_recorrido,6,confirmada,relation/19971864
+ALI:IZAGUIRRE:IGNACIO-MERINO,Ignacio Merino,AL-IZAGUIRRE,1,osm_recorrido,6,confirmada,relation/19971864 (invertida)
+ALI:LOS-ALISOS:EL-ROSARIO,El Rosario,AL-LOS-ALISOS,1,osm_recorrido,6,confirmada,relation/3708326
+ALI:LOS-OLIVOS:SANTA-ROSA,Santa Rosa,AL-LOS-OLIVOS,0,osm_recorrido,6,confirmada,relation/3708328
+ALI:LOS-OLIVOS:CALLE-2,Calle 2,AL-LOS-OLIVOS,0,osm_recorrido,6,confirmada,relation/3708328
+ALI:MILAGROS-DE-JESUS:SANTA-ROSA-2,Santa Rosa,AL-MILAGROS-DE-JESUS,0,osm_recorrido,6,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:JORGE-CHAVEZ,Jorge Chávez,AL-MILAGROS-DE-JESUS,1,osm_nombre,6,confirmada,relation/3708314
+ALI:PUNO:LA-HABANA,La Habana,AL-PUNO,0,osm_recorrido,6,confirmada,relation/3708316 (invertida)
+ALI:TAHUANTINSUYO:YAURI,Yauri,AL-TAHUANTINSUYO,0,osm_nombre,6,confirmada,relation/2217685
+ALI:CEDROS-DE-VILLA:LOS-PINOS,Los Pinos,AL-CEDROS-DE-VILLA,0,osm_recorrido,6,confirmada,relation/2071484
+COR:CY101:SANTOS-CHOCANO,Santos Chocano,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:PALAO,Palao,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:HABICH,Habich,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:HIPODROMO,Hipódromo,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:PRIMAVERA,Primavera,CY101,1,osm_nombre,6,confirmada,relation/13744213 (invertida)
+COR:CY101:PROSEGUR,Prosegur,CY101,1,osm_nombre,6,confirmada,relation/13744213 (invertida)
+COR:CY101:ALIPIO-PONCE,Alipio Ponce,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:AMERICA,América,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:ARRIBA-PERU,Arriba Perú,CY101,1,osm_recorrido,6,confirmada,relation/13744213 (invertida)
+COR:CY101:JORGE-CHAVEZ,Jorge Chavez,CY101,1,osm_recorrido,6,confirmada,relation/13744213 (invertida)
+COR:CY101:CESAR-VALLEJO,César Vallejo,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:JOSE-CARLOS-MARIATEGUI,José Carlos Mariátegui,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+COR:CY101:200-MILLAS,200 Millas,CY101,0,osm_recorrido,6,confirmada,relation/13744213
+ALI:LOS-PROCERES:GUARDIA-PERUANA,Guardia Peruana,AL-LOS-PROCERES,0,osm_recorrido,6,confirmada,relation/3710186
+ALI:LOS-PROCERES:VISTA-ALEGRE,Vista Alegre,AL-LOS-PROCERES,0,osm_nombre,6,confirmada,relation/3710186
+ALI:VILLA-EL-SALVADOR:LAVALLE,Lavalle,AL-VILLA-EL-SALVADOR,1,osm_recorrido,6,confirmada,relation/2071369
+ALI:TRAPICHE-PUNTA:VILLASOL,Villasol,AL-TRAPICHE-PUNTA,0,osm_recorrido,6,confirmada,relation/3658052 (invertida)
+ALI:TRAPICHE-PUNTA:PLAZA-VEA,Plaza Vea,AL-TRAPICHE-PUNTA,0,osm_nombre,6,confirmada,relation/3658052 (invertida)
+ALI:TRAPICHE-VALLE:VILLASOL,Villasol,AL-TRAPICHE-VALLE,0,osm_recorrido,6,confirmada,relation/3658052 (invertida)
+MET:SAN-MARTIN-DE-PORRES:LOS-JAZMINES,Los Jazmines,D,0,previa,5,confirmada,relation/9465430
+MET:SAN-MARTIN-DE-PORRES:TOMAS-VALLE,Tomás Valle,D,0,previa,5,confirmada,relation/9465430
+MET:SAN-MARTIN-DE-PORRES:EL-MILAGRO,El Milagro,B,1,previa,5,confirmada,relation/9109138
+MET:SAN-MARTIN-DE-PORRES:HONORIO-DELGADO,Honorio Delgado,B,1,previa,5,confirmada,relation/9109138
+MET:LIMA:2-DE-MAYO,2 de Mayo,B,0,previa,5,confirmada,relation/2113936
+MET:LIMA:MEXICO,México,C,0,previa,5,confirmada,relation/9107684
+MET:SAN-ISIDRO:CANAVAL-Y-MOREYRA,Canaval y Moreyra,SX,1,previa,5,confirmada,relation/19947782
+MET:SAN-ISIDRO:ARAMBURU,Aramburú,C,0,previa,5,confirmada,relation/9107684
+MET:MIRAFLORES:BENAVIDES,Benavides,C,0,previa,5,confirmada,relation/9107684
+MET:MIRAFLORES:28-DE-JULIO,28 de Julio,C,0,previa,5,confirmada,relation/9107684
+MET:CHORRILLOS:ROSARIO-DE-VILLA,Rosario de Villa,C,1,previa,5,confirmada,relation/1963019
+ALI:LA-ENSENADA-EXPRESO:COMISARIA,Comisaría,AL-LA-ENSENADA-EXPRESO,1,osm_recorrido,5,confirmada,relation/3708317
+ALI:LA-ENSENADA:COMISARIA,Comisaría,AL-LA-ENSENADA,0,osm_recorrido,5,confirmada,relation/3708317 (invertida)
+COR:CA301:CHIRA,Chira,CA301,0,osm_recorrido,5,confirmada,relation/3968387
+COR:CA301:E-VILLAR,E. Villar,CA301,0,osm_recorrido,5,confirmada,relation/3968387
+COR:CA301:MANUEL-SEGURA,Manuel Segura,CA301,0,osm_recorrido,5,confirmada,relation/3968387
+COR:CA301:SOLEDAD,Soledad,CA301,0,osm_recorrido,5,confirmada,relation/3968387
+COR:CA301:JUAN-DE-ARONA,Juan de Arona,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA301:CHOQUEHUANCA,Choquehuanca,CA301,0,osm_recorrido,5,confirmada,relation/3968387
+COR:CA301:ANDALUCIA,Andalucía,CA301,0,osm_recorrido,5,confirmada,relation/3968387
+COR:CA301:ANGAMOS,Angamos,CA301,0,osm_recorrido,5,confirmada,relation/3968387
+COR:CA301:EL-SOL,El Sol,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA301:ACACIAS,Acacias,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA301:BENAVIDES,Benavides,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA301:RICARDO-PALMA,Ricardo Palma,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA301:RIO-DE-JANEIRO,Rio de Janeiro,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA301:OLAVIDE,Olavide,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA301:CALLAO,Callao,CA301,1,osm_recorrido,5,confirmada,relation/13690718
+COR:CA303:OLAVIDE,Olavide,CA303,1,osm_recorrido,5,confirmada,relation/13698913
+COR:CA303:SACO-OLIVEROS,Saco Oliveros,CA303,1,osm_recorrido,5,confirmada,relation/13698913
+COR:CM404:8-DE-MARISCAL,8 de Mariscal,CM404,0,osm_recorrido,5,confirmada,relation/13677761
+COR:CM404:MARIATEGUI,Mariátegui,CM404,0,osm_recorrido,5,confirmada,relation/13677761
+COR:CM404:LOS-POSTES,Los Postes,CM404,0,osm_recorrido,5,confirmada,relation/13677761
+COR:CM404:ACHO,Acho,CM404,0,osm_recorrido,5,confirmada,relation/13677761
+COR:CM404:LA-VIRGEN,La Virgen,CM404,0,osm_recorrido,5,confirmada,relation/13677761
+COR:CM404:JOSE-GALVEZ,José Gálvez,CM404,1,osm_recorrido,5,confirmada,relation/13677762
+COR:CM404:JUNIN,Junín,CM404,1,osm_recorrido,5,confirmada,relation/13677762
+COR:CM405:8-DE-MARISCAL,8 de Mariscal,CM405,0,osm_recorrido,5,confirmada,relation/13572816
+COR:CM405:MARIATEGUI,Mariátegui,CM405,0,osm_recorrido,5,confirmada,relation/13572816
+COR:CM405:LOS-POSTES,Los Postes,CM405,0,osm_recorrido,5,confirmada,relation/13572816
+COR:CM405:ACHO,Acho,CM405,0,osm_recorrido,5,confirmada,relation/13572816
+COR:CM405:UNANUE,Unanue,CM405,0,osm_recorrido,5,confirmada,relation/13572816
+COR:CM405:TOMAS-GUIDO,Tomás Guido,CM405,0,osm_recorrido,5,confirmada,relation/13572816
+COR:CM405:JAVIER-PRADO,Javier Prado,CM405,0,osm_recorrido,5,confirmada,relation/13572816
+COR:CM405:MEXICO-2,México,CM405,1,osm_recorrido,5,confirmada,relation/13683364
+COR:CM412:8-DE-MARISCAL,8 de Mariscal,CM412,0,osm_recorrido,5,confirmada,relation/13394864
+COR:CM412:MARIATEGUI,Mariátegui,CM412,0,osm_recorrido,5,confirmada,relation/13394864
+COR:CM412:LOS-POSTES,Los Postes,CM412,0,osm_recorrido,5,confirmada,relation/13394864
+COR:CM412:LA-LOSA,La Losa,CM412,0,osm_recorrido,5,confirmada,relation/13394864
+COR:CALLAO:HAYA-DE-LA-TORRE,Haya de la Torre,CR201,1,osm_recorrido,5,confirmada,relation/22175610
+COR:SAN-ISIDRO:SALAVERRY,Salaverry,CR201,0,previa,5,confirmada,relation/13707077
+COR:CR201:U-DE-LIMA,U. de Lima,CR201,0,osm_recorrido,5,confirmada,relation/13707077
+COR:LA-MOLINA:FLORA-TRISTAN,Flora Tristán,CR201,0,previa,5,confirmada,relation/13707077
+COR:ATE:MONUMENTAL,Monumental,CR201,0,osm_recorrido,5,confirmada,relation/13707077
+COR:ATE:CERES,Ceres,CR201,0,previa,5,confirmada,relation/13707077
+COR:CR204:ENRIQUE-PALACIOS,Enrique Palacios,CR204,0,osm_recorrido,5,confirmada,relation/13736434
+COR:CR204:1,1,CR204,0,osm_recorrido,5,confirmada,relation/13736434
+COR:CR204:LA-PUNTA,La Punta,CR204,0,osm_recorrido,5,confirmada,relation/13736434
+COR:CR204:CENTENARIO,Centenario,CR204,0,osm_recorrido,5,confirmada,relation/13736434
+COR:CR204:ROSA-TORO,Rosa Toro,CR204,0,osm_recorrido,5,confirmada,relation/13736434
+COR:CR204:SAN-LUIS,San Luis,CR204,0,osm_recorrido,5,confirmada,relation/13736434
+COR:CR204:BARTOLOME-HERRERA,Bartolomé Herrera,CR204,0,osm_nombre,5,confirmada,relation/13736434
+COR:CR204:U-DE-LIMA,U. de Lima,CR204,1,osm_recorrido,5,confirmada,relation/13736330
+COR:CR204:ASUNCION,Asunción,CR204,1,osm_recorrido,5,confirmada,relation/13736330
+COR:CR204:MADRESELVA,Madreselva,CR204,1,osm_recorrido,5,confirmada,relation/13736330
+COR:CR204:SAN-JUAN-BAUTISTA-2,San Juan Bautista 2,CR204,1,osm_recorrido,5,confirmada,relation/13736330
+COR:CR206:SALAVERRY,Salaverry,CR206,0,osm_recorrido,5,confirmada,relation/13924722
+COR:CR206:U-DE-LIMA,U. de Lima,CR206,0,osm_recorrido,5,confirmada,relation/13924722
+COR:CR206:ESCUELA-PNP,Escuela PNP,CR206,0,osm_recorrido,5,confirmada,relation/13924722
+COR:CR206:EL-MONTE,El Monte,CR206,0,osm_recorrido,5,confirmada,relation/13924722
+COR:CR206:PASEO-DE-AGUAS,Paseo de Aguas,CR206,0,osm_recorrido,5,confirmada,relation/13924722
+COR:CR206:CHAN-CHAN,Chan Chan,CR206,0,osm_recorrido,5,confirmada,relation/13924722
+COR:CR206:RIO-AMARILLO,Río Amarillo,CR206,0,osm_recorrido,5,confirmada,relation/13924722
+COR:CR206:LOS-BAMBUES,Los Bambúes,CR206,1,osm_recorrido,5,confirmada,relation/2010
+COR:CR209:LA-MARINA-UNIVERSITARIA,La Marina & Universitaria,CR209,0,osm_recorrido,5,confirmada,relation/1821
+COR:CR209:SALAVERRY,Salaverry,CR209,0,osm_recorrido,5,confirmada,relation/1821
+COR:CR209:SEPARADORA-INDUSTRIAL,Separadora Industrial,CR209,0,osm_recorrido,5,confirmada,relation/1821
+COR:CR209:MAYORAZGO,Mayorazgo,CR209,0,osm_recorrido,5,confirmada,relation/1821
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:SANTA-ROSA,Santa Rosa,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,5,confirmada,relation/3708308
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:PERIURBANA,Periurbana,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,5,confirmada,relation/19969312
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:SANTA-CRUZ,Santa Cruz,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,5,confirmada,relation/19969312
+ALI:UNIVERSITARIA-CHIMPU-OCLLO:MANCO-CAPAC,Manco Cápac,AL-UNIVERSITARIA-CHIMPU-OCLLO,1,osm_recorrido,5,confirmada,relation/19969312
+ALI:CARABAYLLO-LOS-INCAS:CIRO-ALEGRIA,Ciro Alegría,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,5,confirmada,relation/3708312
+ALI:CARABAYLLO-LOS-INCAS:TUPAC-AMARU,Túpac Amaru,AL-CARABAYLLO-LOS-INCAS,1,osm_recorrido,5,confirmada,relation/3708312 (invertida)
+ALI:CARABAYLLO-LOS-INCAS:CEDROS,Cedros,AL-CARABAYLLO-LOS-INCAS,1,osm_recorrido,5,confirmada,relation/3708312 (invertida)
+ALI:TORRE-BLANCA-LOS-INCAS:EL-CARMEN,El Carmen,AL-TORRE-BLANCA-LOS-INCAS,0,osm_recorrido,5,confirmada,relation/19973078
+ALI:SAN-MARTIN-DE-PORRES:12-DE-OCTUBRE,12 de Octubre,AL-ANTUNEZ,1,previa,5,confirmada,relation/3708327 (invertida)
+ALI:SAN-MARTIN-DE-PORRES:NISPEROS,Nísperos,AL-ANTUNEZ,0,previa,5,confirmada,relation/3708327
+ALI:BELAUNDE:CORREO,Correo,AL-BELAUNDE,0,osm_recorrido,5,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:HUASCAR,Huáscar,AL-BELAUNDE,0,osm_recorrido,5,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:1-DE-MAYO-2,1 de Mayo,AL-BELAUNDE,0,osm_nombre,5,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:PUNO,Puno,AL-BELAUNDE,0,osm_nombre,5,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:CORREO-2,Correo,AL-BELAUNDE,0,osm_nombre,5,confirmada,relation/3708315 (invertida)
+ALI:BERTELLO:LAS-PALMERAS,Las Palmeras,AL-BERTELLO,1,osm_recorrido,5,confirmada,relation/3708310
+ALI:BERTELLO:PORTALES-DE-NARANJAL,Portales de Naranjal,AL-BERTELLO,0,osm_recorrido,5,confirmada,relation/3708310 (invertida)
+ALI:IZAGUIRRE:DANIEL-FERNANDEZ,Daniel Fernández,AL-IZAGUIRRE,0,osm_recorrido,5,confirmada,relation/19971864
+ALI:IZAGUIRRE:SANTOS-CHOCANO,Santos Chocano,AL-IZAGUIRRE,0,osm_recorrido,5,confirmada,relation/19971864
+ALI:IZAGUIRRE:EL-AMARGON,El Amargón,AL-IZAGUIRRE,0,osm_recorrido,5,confirmada,relation/19971864
+ALI:IZAGUIRRE:12-DE-OCTUBRE,12 de Octubre,AL-IZAGUIRRE,1,osm_recorrido,5,confirmada,relation/19971864 (invertida)
+ALI:LOS-ALISOS:GIRASOLES,Girasoles,AL-LOS-ALISOS,0,osm_recorrido,5,confirmada,relation/3708326
+ALI:LOS-ALISOS:A,A,AL-LOS-ALISOS,1,osm_recorrido,5,confirmada,relation/3708326
+ALI:LOS-OLIVOS:B,B,AL-LOS-OLIVOS,0,osm_recorrido,5,confirmada,relation/3708328
+ALI:MILAGROS-DE-JESUS:SANTA-ROSA,Santa Rosa,AL-MILAGROS-DE-JESUS,0,osm_recorrido,5,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:CACERES,Cáceres,AL-MILAGROS-DE-JESUS,0,osm_recorrido,5,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:FRANCISCO-BOLOGNESI,Francisco Bolognesi,AL-MILAGROS-DE-JESUS,0,osm_recorrido,5,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:JOSE-OLAYA,José Olaya,AL-MILAGROS-DE-JESUS,0,osm_recorrido,5,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:REVOLUCION,Revolución,AL-MILAGROS-DE-JESUS,1,osm_nombre,5,confirmada,relation/3708314
+ALI:MILAGROS-DE-JESUS:GRIFO-ANO-NUEVO,Grifo Año Nuevo,AL-MILAGROS-DE-JESUS,1,osm_nombre,5,confirmada,relation/3708314
+ALI:MILAGROS-DE-JESUS:RENIEC,Reniec,AL-MILAGROS-DE-JESUS,1,osm_nombre,5,confirmada,relation/3708314
+ALI:NARANJAL:LAS-PALMERAS,Las Palmeras,AL-NARANJAL,1,osm_recorrido,5,confirmada,relation/3658015
+ALI:NARANJAL:PORTALES-DE-NARANJAL,Portales de Naranjal,AL-NARANJAL,0,osm_recorrido,5,confirmada,relation/3658015 (invertida)
+ALI:NARANJAL:JIRCAN,Jircan,AL-NARANJAL,0,osm_recorrido,5,confirmada,relation/3658015 (invertida)
+ALI:NARANJAL:PACASMAYO,Pacasmayo,AL-NARANJAL,0,osm_recorrido,5,confirmada,relation/3658015 (invertida)
+ALI:NARANJAL:CENTRAL,Central,AL-NARANJAL,1,osm_recorrido,5,confirmada,relation/3658015
+ALI:PUNO:CORREO,Correo,AL-PUNO,0,osm_recorrido,5,confirmada,relation/3708316 (invertida)
+ALI:PUNO:TUPAC-AMARU,Túpac Amaru,AL-PUNO,1,osm_nombre,5,confirmada,relation/3708316
+ALI:TAHUANTINSUYO:PISAC,Pisac,AL-TAHUANTINSUYO,0,osm_nombre,5,confirmada,relation/2217685
+ALI:TAHUANTINSUYO:CUSIHUALLAR,Cusihuallar,AL-TAHUANTINSUYO,0,osm_recorrido,5,confirmada,relation/2217685
+ALI:TAHUANTINSUYO:INDOAMERICA,Indoamérica,AL-TAHUANTINSUYO,0,osm_recorrido,5,confirmada,relation/2217685
+ALI:CEDROS-DE-VILLA:BALLESTAS,Ballestas,AL-CEDROS-DE-VILLA,0,osm_nombre,5,confirmada,relation/2071484
+COR:CY101:HUANDOY,Huandoy,CY101,0,osm_recorrido,5,confirmada,relation/13744213
+COR:CY101:IZAGUIRRE,Izaguirre,CY101,0,osm_recorrido,5,confirmada,relation/13744213
+COR:CY101:PUENTE-SANTA-ROSA,Puente Santa Rosa,CY101,0,osm_recorrido,5,confirmada,relation/13744213
+COR:CY101:TINOCO,Tinoco,CY101,1,osm_nombre,5,confirmada,relation/13744213 (invertida)
+COR:CY101:AMAUTA,Amauta,CY101,1,osm_recorrido,5,confirmada,relation/13744213 (invertida)
+COR:CY101:3-DE-OCTUBRE,3 de Octubre,CY101,0,osm_recorrido,5,confirmada,relation/13744213
+COR:CY101:PARQUE-ZONAL,Parque Zonal,CY101,0,osm_recorrido,5,confirmada,relation/13744213
+ALI:LOS-PROCERES:CALANGO,Calango,AL-LOS-PROCERES,0,osm_nombre,5,confirmada,relation/3710186
+ALI:LOS-PROCERES:ALIPIO-PONCE,Alipio Ponce,AL-LOS-PROCERES,0,osm_recorrido,5,confirmada,relation/3710186
+ALI:TRAPICHE-PUNTA:PEYCAR,Peycar,AL-TRAPICHE-PUNTA,1,osm_recorrido,5,confirmada,relation/3658052
+MET:SAN-MARTIN-DE-PORRES:UNI,UNI,D,0,previa,4,confirmada,relation/9465430
+MET:LIMA:JIRON-DE-LA-UNION,Jirón de la Unión,A,0,previa,4,confirmada,relation/2051510 (invertida)
+MET:LIMA:COLMENA,Colmena,A,1,previa,4,confirmada,relation/2051510
+MET:LIMA:ESPANA,España,B,0,previa,4,confirmada,relation/2113936
+MET:SURQUILLO:DOMINGO-ORUE,Domingo Orué,C,1,previa,4,confirmada,relation/1963019
+MET:BARRANCO:UNION,Unión,C,0,previa,4,confirmada,relation/9107684
+ALI:LA-ENSENADA-EXPRESO:UNIVERSITARIA,Universitaria,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,4,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:UNIVERSITARIA,Universitaria,AL-LA-ENSENADA,0,osm_recorrido,4,confirmada,relation/3708317 (invertida)
+COR:CA301:LA-COLONIA,La Colonia,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:MADRID,Madrid,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:TARMA,Tarma,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:MANUEL-CANDAMO,Manuel Candamo,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:MANUEL-BANON,Manuel Bañón,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:LOS-ANGELES,Los Ángeles,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:PIURA,Piura,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:BERLIN,Berlín,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:28-DE-JULIO,28 de Julio,CA301,1,osm_nombre,4,confirmada,relation/13690718
+COR:CA301:ARMENDARIZ,Armendáriz,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:SAN-IGNACIO-DE-LOYOLA,San Ignacio de Loyola,CA301,0,osm_recorrido,4,confirmada,relation/3968387
+COR:CA301:SCHELL,Schell,CA301,1,osm_recorrido,4,confirmada,relation/13690718
+COR:CA301:ARAMBURU,Aramburú,CA301,1,osm_recorrido,4,confirmada,relation/13690718
+COR:CA301:QUILCA,Quilca,CA301,1,osm_recorrido,4,confirmada,relation/13690718
+COR:CA303:ARAMBURU,Aramburú,CA303,1,osm_recorrido,4,confirmada,relation/13698913
+COR:CA303:BOLIVIA,Bolivia,CA303,1,osm_recorrido,4,confirmada,relation/13698913
+COR:CA303:URUGUAY,Uruguay,CA303,1,osm_recorrido,4,confirmada,relation/13698913
+COR:CA303:ICA,Ica,CA303,1,osm_recorrido,4,confirmada,relation/13698913
+COR:CM404:LA-CAPILLA,La Capilla,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:MONTENEGRO,Montenegro,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:LA-CINCO,La Cinco,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:LA-OCHO,La Ocho,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:TUPAC-AMARU,Túpac Amaru,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:LIMA,Lima,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:CUZCO,Cuzco,CM404,1,osm_nombre,4,confirmada,relation/13677762
+COR:CM404:COTABAMBAS,Cotabambas,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:HOSPITAL-DEL-NINO,Hospital del Niño,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:BOLIVAR,Bolivar,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:LA-DIECIOCHO,La Dieciocho,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:COLEGIO,Colegio,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:HOSPITAL-PNP,Hospital PNP,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:JAVIER-PRADO,Javier Prado,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:VENUS,Venus,CM404,0,osm_recorrido,4,confirmada,relation/13677761
+COR:CM404:PLAZA-BOLOGNESI,Plaza Bolognesi,CM404,1,osm_recorrido,4,confirmada,relation/13677762
+COR:CM404:SANTA-ROSA,Santa Rosa,CM404,1,osm_recorrido,4,confirmada,relation/13677762
+COR:CM405:LA-CAPILLA,La Capilla,CM405,0,osm_recorrido,4,confirmada,relation/13572816
+COR:CM405:MONTENEGRO,Montenegro,CM405,0,osm_recorrido,4,confirmada,relation/13572816
+COR:CM405:LA-CINCO,La Cinco,CM405,0,osm_recorrido,4,confirmada,relation/13572816
+COR:CM405:LA-OCHO,La Ocho,CM405,0,osm_recorrido,4,confirmada,relation/13572816
+COR:CM405:TUPAC-AMARU,Túpac Amaru,CM405,0,osm_recorrido,4,confirmada,relation/13572816
+COR:CM405:LIMA,Lima,CM405,0,osm_recorrido,4,confirmada,relation/13572816
+COR:CM405:HUALLAGA,Huallaga,CM405,1,osm_nombre,4,confirmada,relation/13683364
+COR:CM405:SANTA-ROSA-2,Santa Rosa,CM405,1,osm_recorrido,4,confirmada,relation/13683364
+COR:CM405:BAYOVAR,Bayóvar,CM405,1,osm_recorrido,4,confirmada,relation/13683364
+COR:CM412:LA-CAPILLA,La Capilla,CM412,0,osm_recorrido,4,confirmada,relation/13394864
+COR:CM412:MONTENEGRO,Montenegro,CM412,0,osm_recorrido,4,confirmada,relation/13394864
+COR:CM412:LA-CINCO,La Cinco,CM412,0,osm_recorrido,4,confirmada,relation/13394864
+COR:CM412:LA-OCHO,La Ocho,CM412,0,osm_recorrido,4,confirmada,relation/13394864
+COR:CM412:PIRAMIDE-DEL-SOL,Pirámide del Sol,CM412,0,osm_nombre,4,confirmada,relation/13394864
+COR:CM412:TUPAC-AMARU,Túpac Amaru,CM412,0,osm_recorrido,4,confirmada,relation/13394864
+COR:CM412:TUNEL,Túnel,CM412,0,osm_recorrido,4,confirmada,relation/13394864
+COR:SAN-MIGUEL:UNIVERSITARIA,Universitaria,CR201,0,previa,4,confirmada,relation/13707077
+COR:PUEBLO-LIBRE:SUCRE,Sucre,CR201,0,previa,4,confirmada,relation/13707077
+COR:ATE:HOLANDA,Holanda,CR201,0,previa,4,confirmada,relation/13707077
+COR:CALLAO:JOSE-MARTI,José Martí,CR201,1,osm_recorrido,4,confirmada,relation/22175610
+COR:CR204:NAPLO,Naplo,CR204,0,osm_recorrido,4,confirmada,relation/13736434
+COR:CR204:EVITAMIENTO,Evitamiento,CR204,0,osm_recorrido,4,confirmada,relation/13736434
+COR:CR204:CIRCUNVALACION,Circunvalación,CR204,0,osm_recorrido,4,confirmada,relation/13736434
+COR:CR204:BRASIL,Brasil,CR204,0,osm_recorrido,4,confirmada,relation/13736434
+COR:CR204:ARUBA,Aruba,CR204,1,osm_recorrido,4,confirmada,relation/13736330
+COR:CR204:LOS-FICUS,Los Ficus,CR204,1,osm_recorrido,4,confirmada,relation/13736330
+COR:CR206:SUCRE,Sucre,CR206,0,osm_recorrido,4,confirmada,relation/13924722
+COR:CR206:LOS-SAUCES,Los Sauces,CR206,0,osm_recorrido,4,confirmada,relation/13924722
+COR:CR206:VASCONGADAS,Vascongadas,CR206,1,osm_recorrido,4,confirmada,relation/2010
+COR:CR206:EL-BOSQUE,El Bosque,CR206,1,osm_recorrido,4,confirmada,relation/2010
+COR:CR206:MEDICINA,Medicina,CR206,1,osm_recorrido,4,confirmada,relation/2010
+COR:CR206:EVITAMIENTO,Evitamiento,CR206,1,osm_recorrido,4,confirmada,relation/2010
+COR:CR206:PERSHING,Pershing,CR206,1,osm_recorrido,4,confirmada,relation/2010
+COR:CR209:SUCRE,Sucre,CR209,0,osm_recorrido,4,confirmada,relation/1821
+COR:CR209:PURUCHUCO,Puruchuco,CR209,0,osm_recorrido,4,confirmada,relation/1821
+COR:CR209:INGENIEROS-CONST,Ingenieros & Const.,CR209,1,osm_recorrido,4,confirmada,relation/2090
+COR:CR209:EVITAMIENTO,Evitamiento,CR209,1,osm_recorrido,4,confirmada,relation/2090
+COR:CR209:PERSHING,Pershing,CR209,1,osm_recorrido,4,confirmada,relation/2090
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:39,39,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,0,osm_recorrido,4,confirmada,relation/3708308
+ALI:COLLIQUE-LOS-INCAS:ANDAHUAYLAS,Andahuaylas,AL-COLLIQUE-LOS-INCAS,0,osm_nombre,4,confirmada,relation/3708309
+ALI:COLLIQUE-LOS-INCAS:RIO-SECO,Río Seco,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,4,confirmada,relation/3708309
+ALI:TORRE-BLANCA-LOS-INCAS:MERCADO,Mercado,AL-TORRE-BLANCA-LOS-INCAS,0,osm_recorrido,4,confirmada,relation/19973078
+ALI:LOS-OLIVOS:GALEANO,Galeano,AL-ANTUNEZ,1,previa,4,confirmada,relation/3708327 (invertida)
+ALI:LOS-OLIVOS:LAS-PALMERAS,Las Palmeras,AL-ANTUNEZ,1,previa,4,confirmada,relation/3708327 (invertida)
+ALI:SAN-MARTIN-DE-PORRES:ALCIDES-VIGO,Alcides Vigo,AL-ANTUNEZ,0,previa,4,confirmada,relation/3708327
+ALI:SAN-MARTIN-DE-PORRES:COOPIP,Coopip,AL-ANTUNEZ,0,previa,4,confirmada,relation/3708327
+ALI:BELAUNDE:COLEGIO-ISRAEL,Colegio Israel,AL-BELAUNDE,0,osm_recorrido,4,confirmada,relation/3708315 (invertida)
+ALI:BERTELLO:HUANDOY,Huandoy,AL-BERTELLO,1,osm_recorrido,4,confirmada,relation/3708310
+ALI:BERTELLO:LOS-PINOS,Los Pinos,AL-BERTELLO,0,osm_recorrido,4,confirmada,relation/3708310 (invertida)
+ALI:IZAGUIRRE:SAN-FRANCISCO,San Francisco,AL-IZAGUIRRE,1,osm_recorrido,4,confirmada,relation/19971864 (invertida)
+ALI:LOS-ALISOS:LAS-PALMERAS,Las Palmeras,AL-LOS-ALISOS,0,osm_recorrido,4,confirmada,relation/3708326
+ALI:LOS-ALISOS:HUANDOY,Huandoy,AL-LOS-ALISOS,0,osm_recorrido,4,confirmada,relation/3708326
+ALI:LOS-ALISOS:C,C,AL-LOS-ALISOS,0,osm_recorrido,4,confirmada,relation/3708326
+ALI:LOS-OLIVOS:JADE,Jade,AL-LOS-OLIVOS,0,osm_recorrido,4,confirmada,relation/3708328
+ALI:LOS-OLIVOS:CALLE-9,Calle 9,AL-LOS-OLIVOS,0,osm_recorrido,4,confirmada,relation/3708328
+ALI:LOS-OLIVOS:KODAK,Kodak,AL-LOS-OLIVOS,0,osm_nombre,4,confirmada,relation/3708328
+ALI:LOS-OLIVOS:CALLE-9-2,Calle 9,AL-LOS-OLIVOS,0,osm_nombre,4,confirmada,relation/3708328
+ALI:LOS-OLIVOS:JADE-2,Jade,AL-LOS-OLIVOS,0,osm_nombre,4,confirmada,relation/3708328
+ALI:MILAGROS-DE-JESUS:BELAUNDE,Belaunde,AL-MILAGROS-DE-JESUS,0,osm_recorrido,4,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:MIGUEL-GRAU,Miguel Grau,AL-MILAGROS-DE-JESUS,0,osm_recorrido,4,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:HUASCARAN,Huascarán,AL-MILAGROS-DE-JESUS,0,osm_recorrido,4,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:JAMAICA,Jamaica,AL-MILAGROS-DE-JESUS,1,osm_nombre,4,confirmada,relation/3708314
+ALI:NARANJAL:HUANDOY,Huandoy,AL-NARANJAL,1,osm_recorrido,4,confirmada,relation/3658015
+ALI:PUNO:LA-MERCED,La Merced,AL-PUNO,0,osm_recorrido,4,confirmada,relation/3708316 (invertida)
+ALI:PUNO:LIMA,Lima,AL-PUNO,0,osm_recorrido,4,confirmada,relation/3708316 (invertida)
+ALI:PUNO:VALLEJO,Vallejo,AL-PUNO,0,osm_recorrido,4,confirmada,relation/3708316 (invertida)
+ALI:TAHUANTINSUYO:YANAOCA,Yanaoca,AL-TAHUANTINSUYO,0,osm_recorrido,4,confirmada,relation/2217685
+COR:CY101:MEGA-PLAZA,Mega Plaza,CY101,0,osm_recorrido,4,confirmada,relation/13744213
+COR:CY101:ATOCONGO,Atocongo,CY101,1,osm_recorrido,4,confirmada,relation/13744213 (invertida)
+COR:CY101:MODELO,Modelo,CY101,1,osm_recorrido,4,confirmada,relation/13744213 (invertida)
+ALI:LOS-PROCERES:VILLA-ALEGRE,Villa Alegre,AL-LOS-PROCERES,0,osm_recorrido,4,confirmada,relation/3710186
+ALI:VILLA-EL-SALVADOR:SANTA-ROSA,Santa Rosa,AL-VILLA-EL-SALVADOR,0,osm_recorrido,4,confirmada,relation/2071369 (invertida)
+ALI:VILLA-EL-SALVADOR:JOSE-CARLOS-MARIATEGUI,José Carlos Mariátegui,AL-VILLA-EL-SALVADOR,0,osm_recorrido,4,confirmada,relation/2071369 (invertida)
+ALI:VILLA-EL-SALVADOR:PARQUE-ZONAL-HUASCAR,Parque Zonal Huáscar,AL-VILLA-EL-SALVADOR,0,osm_recorrido,4,confirmada,relation/2071369 (invertida)
+ALI:TRAPICHE-PUNTA:LA-AMISTAD,La Amistad,AL-TRAPICHE-PUNTA,1,osm_nombre,4,confirmada,relation/3658052
+L1:VILLA-MARIA,Villa María,L1,0,previa,3,confirmada,relation/7727213
+MET:RIMAC:PARQUE-DEL-TRABAJO,Parque del Trabajo,A,1,previa,3,confirmada,relation/2051510
+MET:LIMA:RAMON-CASTILLA,Ramón Castilla,C,0,previa,3,confirmada,relation/9107684
+MET:LIMA:TACNA,Tacna,C,0,previa,3,confirmada,relation/9107684
+MET:LA-VICTORIA:ESTADIO-NACIONAL,Estadio Nacional,C,1,previa,3,confirmada,relation/1963019
+MET:MIRAFLORES:RICARDO-PALMA,Ricardo Palma,C,0,previa,3,confirmada,relation/9107684
+MET:CHORRILLOS:ESCUELA-MILITAR,Escuela Militar,C,1,previa,3,confirmada,relation/1963019
+ALI:LA-ENSENADA-EXPRESO:PARQUE-LOS-PORTALES,Parque Los Portales,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,3,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA-EXPRESO:ROSEDAL,Rosedal,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,3,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:PARQUE-LOS-PORTALES,Parque Los Portales,AL-LA-ENSENADA,0,osm_recorrido,3,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:ROSEDAL,Rosedal,AL-LA-ENSENADA,0,osm_recorrido,3,confirmada,relation/3708317 (invertida)
+COR:CA301:GUARDIA-REPUBLICANA,Guardia Republicana,CA301,0,osm_recorrido,3,confirmada,relation/3968387
+COR:CA301:ICA,Ica,CA301,0,osm_recorrido,3,confirmada,relation/3968387
+COR:CA301:ILO,Ilo,CA301,0,osm_recorrido,3,confirmada,relation/3968387
+COR:CA301:CUBA,Cuba,CA301,0,osm_nombre,3,confirmada,relation/3968387
+COR:CA301:TOMAS-GUIDO,Tomás Guido,CA301,0,osm_recorrido,3,confirmada,relation/3968387
+COR:CA301:JUAN-FANNING,Juan Fanning,CA301,1,osm_recorrido,3,confirmada,relation/13690718
+COR:CA301:LA-HABANA,La Habana,CA301,1,osm_recorrido,3,confirmada,relation/13690718
+COR:CA301:LAS-CALEZAS,Las Calezas,CA301,1,osm_recorrido,3,confirmada,relation/13690718
+COR:CM404:SEDAPAL,Sedapal,CM404,0,osm_recorrido,3,confirmada,relation/13677761
+COR:CM404:SAN-CARLOS,San Carlos,CM404,0,osm_recorrido,3,confirmada,relation/13677761
+COR:CM404:DON-BOSCO,Don Bosco,CM404,0,osm_recorrido,3,confirmada,relation/13677761
+COR:CM404:LA-NUEVE,La Nueve,CM404,0,osm_recorrido,3,confirmada,relation/13677761
+COR:CM404:LA-DOCE,La Doce,CM404,0,osm_recorrido,3,confirmada,relation/13677761
+COR:CM404:OVALO,Óvalo,CM404,0,osm_recorrido,3,confirmada,relation/13677761
+COR:CM405:SEDAPAL,Sedapal,CM405,0,osm_recorrido,3,confirmada,relation/13572816
+COR:CM405:SAN-CARLOS,San Carlos,CM405,0,osm_recorrido,3,confirmada,relation/13572816
+COR:CM405:NICOLAS-DE-PIEROLA,Nicolás de Piérola,CM405,0,osm_recorrido,3,confirmada,relation/13572816
+COR:CM405:CATOLICA,Católica,CM405,0,osm_recorrido,3,confirmada,relation/13572816
+COR:CM405:TORRE-UGARTE,Torre Ugarte,CM405,1,osm_recorrido,3,confirmada,relation/13683364
+COR:CM412:CANTO-REY,Canto Rey,CM412,0,osm_recorrido,3,confirmada,relation/13394864
+COR:CM412:SAN-CARLOS,San Carlos,CM412,0,osm_recorrido,3,confirmada,relation/13394864
+COR:CM412:PIZARRO,Pizarro,CM412,0,osm_recorrido,3,confirmada,relation/13394864
+COR:CM412:ICA,Ica,CM412,0,osm_recorrido,3,confirmada,relation/13394864
+COR:CALLAO:OVALO-LA-PERLA,Óvalo La Perla,CR201,1,osm_nombre,3,confirmada,relation/22175610
+COR:LA-MOLINA:CLINICA,Clínica,CR201,1,osm_recorrido,3,confirmada,relation/22175610
+COR:CALLAO:FAUCETT,Faucett,CR201,1,osm_recorrido,3,confirmada,relation/22175610
+COR:CR204:LAS-DUNAS,Las Dunas,CR204,0,osm_recorrido,3,confirmada,relation/13736434
+COR:CR204:SAUCES,Sauces,CR204,0,osm_recorrido,3,confirmada,relation/13736434
+COR:CR204:MADRESELVAS,Madreselvas,CR204,0,osm_recorrido,3,confirmada,relation/13736434
+COR:CR204:CLINICA,Clínica,CR204,0,osm_recorrido,3,confirmada,relation/13736434
+COR:CR204:QUINONES,Quiñones,CR204,0,osm_recorrido,3,confirmada,relation/13736434
+COR:CR204:CONTISUYO,Contisuyo,CR204,0,osm_recorrido,3,confirmada,relation/13736434
+COR:CR206:LA-MAR,La Mar,CR206,0,osm_recorrido,3,confirmada,relation/13924722
+COR:CR206:SECOYAS,Secoyas,CR206,0,osm_recorrido,3,confirmada,relation/13924722
+COR:CR206:DERECHO,Derecho,CR206,1,osm_nombre,3,confirmada,relation/2010
+COR:CR206:CLINICA,Clínica,CR206,1,osm_recorrido,3,confirmada,relation/2010
+COR:CR206:LA-FLORESTA,La Floresta,CR206,1,osm_recorrido,3,confirmada,relation/2010
+COR:CR206:QUINONES,Quiñones,CR206,1,osm_recorrido,3,confirmada,relation/2010
+COR:CR209:LA-MAR,La Mar,CR209,0,osm_recorrido,3,confirmada,relation/1821
+COR:CR209:HUAROCHIRI,Huarochirí,CR209,1,osm_nombre,3,confirmada,relation/2090
+COR:CR209:PISTA-NUEVA,Pista Nueva,CR209,0,osm_nombre,3,confirmada,relation/1821
+COR:CR209:SOLDADURA,Soldadura,CR209,0,osm_recorrido,3,confirmada,relation/1821
+COR:CR209:CLINICA,Clínica,CR209,1,osm_recorrido,3,confirmada,relation/2090
+COR:CR209:LA-FLORESTA,La Floresta,CR209,1,osm_recorrido,3,confirmada,relation/2090
+COR:CR209:QUINONES,Quiñones,CR209,1,osm_recorrido,3,confirmada,relation/2090
+ALI:SAN-JUAN-DE-DIOS-CHIMPU-OCLLO:RINCONADA,Rinconada,AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,1,osm_recorrido,3,confirmada,relation/3708308 (invertida)
+ALI:CARABAYLLO-LOS-INCAS:MANCO-CAPAC,Manco Cápac,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,3,confirmada,relation/3708312
+ALI:CARABAYLLO-LOS-INCAS:TOKIO,Tokio,AL-CARABAYLLO-LOS-INCAS,1,osm_recorrido,3,confirmada,relation/3708312 (invertida)
+ALI:COLLIQUE-LOS-INCAS:UNIVERSITARIA,Universitaria,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,3,confirmada,relation/3708309
+ALI:COLLIQUE-LOS-INCAS:SANCHEZ-CERRO,Sánchez Cerro,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,3,confirmada,relation/3708309
+ALI:COLLIQUE-LOS-INCAS:RAMON-CASTILLA,Ramón Castilla,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,3,confirmada,relation/3708309
+ALI:COLLIQUE-LOS-INCAS:PIURA,Piura,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,3,confirmada,relation/3708309
+ALI:COLLIQUE-LOS-INCAS:ARICA,Arica,AL-COLLIQUE-LOS-INCAS,1,osm_recorrido,3,confirmada,relation/3708309
+ALI:LOS-OLIVOS:MERCADO-COVIDA,Mercado Covida,AL-ANTUNEZ,0,previa,3,confirmada,relation/3708327
+ALI:BELAUNDE:POLITECNICO,Politécnico,AL-BELAUNDE,0,osm_recorrido,3,confirmada,relation/3708315 (invertida)
+ALI:BELAUNDE:POLITECNICO-2,Politécnico,AL-BELAUNDE,0,osm_nombre,3,confirmada,relation/3708315 (invertida)
+ALI:IZAGUIRRE:TUPAC-AMARU,Túpac Amaru,AL-IZAGUIRRE,1,osm_nombre,3,confirmada,relation/19971864 (invertida)
+ALI:LOS-ALISOS:MARACUYA,Maracuyá,AL-LOS-ALISOS,0,osm_recorrido,3,confirmada,relation/3708326
+ALI:LOS-ALISOS:EL-NARANJAL,El Naranjal,AL-LOS-ALISOS,0,osm_recorrido,3,confirmada,relation/3708326
+ALI:MILAGROS-DE-JESUS:POLITECNICO,Politécnico,AL-MILAGROS-DE-JESUS,0,osm_recorrido,3,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:BANCO-DE-LA-NACION,Banco de la Nación,AL-MILAGROS-DE-JESUS,0,osm_recorrido,3,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:MERCADO-CHACRA-CERRO,Mercado Chacra Cerro,AL-MILAGROS-DE-JESUS,1,osm_recorrido,3,confirmada,relation/3708314
+ALI:MILAGROS-DE-JESUS:LA-PASCANA,La Pascana,AL-MILAGROS-DE-JESUS,1,osm_recorrido,3,confirmada,relation/3708314
+ALI:MILAGROS-DE-JESUS:SANCHEZ-CERRO,Sánchez Cerro,AL-MILAGROS-DE-JESUS,0,osm_recorrido,3,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:CANETE,Cañete,AL-MILAGROS-DE-JESUS,0,osm_recorrido,3,confirmada,relation/3708314 (invertida)
+ALI:NARANJAL:LAS-AMERICAS,Las Américas,AL-NARANJAL,1,osm_recorrido,3,confirmada,relation/3658015
+ALI:NARANJAL:PARAMONGA,Paramonga,AL-NARANJAL,0,osm_recorrido,3,confirmada,relation/3658015 (invertida)
+ALI:PUNO:POLITECNICO,Politécnico,AL-PUNO,0,osm_recorrido,3,confirmada,relation/3708316 (invertida)
+ALI:VILLA-EL-SALVADOR:ALMACENES,Almacenes,AL-VILLA-EL-SALVADOR,0,osm_recorrido,3,confirmada,relation/2071369 (invertida)
+ALI:VILLA-EL-SALVADOR:PASTOR-SEVILLA,Pastor Sevilla,AL-VILLA-EL-SALVADOR,1,osm_recorrido,3,confirmada,relation/2071369
+ALI:VILLA-EL-SALVADOR:VELASCO-ALVARADO,Velasco Alvarado,AL-VILLA-EL-SALVADOR,1,osm_recorrido,3,confirmada,relation/2071369
+L1:BAYOVAR,Bayóvar,L1,0,previa,2,confirmada,relation/7727213
+L1:SANTA-ROSA,Santa Rosa,L1,0,previa,2,confirmada,relation/7727213
+L1:SAN-CARLOS,San Carlos,L1,0,previa,2,confirmada,relation/7727213
+L1:LOS-POSTES,Los Postes,L1,0,previa,2,confirmada,relation/7727213
+L1:LOS-JARDINES,Los Jardines,L1,0,previa,2,confirmada,relation/7727213
+L1:CAJA-DE-AGUA,Caja de Agua,L1,1,previa,2,confirmada,relation/1408101
+L1:PRESBITERO-MAESTRO,Presbítero Maestro,L1,1,previa,2,confirmada,relation/1408101
+L1:EL-ANGEL,El Ángel,L1,1,previa,2,confirmada,relation/1408101
+L1:M-GRAU,M. Grau,L1,0,previa,2,confirmada,relation/7727213
+L1:GAMARRA,Gamarra,L1,0,previa,2,confirmada,relation/7727213
+L1:ARRIOLA,Arriola,L1,1,previa,2,confirmada,relation/1408101
+L1:LA-CULTURA,La Cultura,L1,1,previa,2,confirmada,relation/1408101
+L1:SAN-BORJA-SUR,San Borja Sur,L1,0,previa,2,confirmada,relation/7727213
+L1:ANGAMOS,Angamos,L1,0,previa,2,confirmada,relation/7727213
+L1:CABITOS,Cabitos,L1,0,previa,2,confirmada,relation/7727213
+L1:AYACUCHO,Ayacucho,L1,0,previa,2,confirmada,relation/7727213
+L1:JORGE-CHAVEZ,Jorge Chávez,L1,1,previa,2,confirmada,relation/1408101
+L1:ATOCONGO,Atocongo,L1,0,previa,2,confirmada,relation/7727213
+L1:SAN-JUAN,San Juan,L1,0,previa,2,confirmada,relation/7727213
+L1:MARIA-AUXILIADORA,María Auxiliadora,L1,1,previa,2,confirmada,relation/1408101
+L1:PARQUE-INDUSTRIAL,Parque Industrial,L1,0,previa,2,confirmada,relation/7727213
+L1:VILLA-EL-SALVADOR,Villa El Salvador,L1,1,previa,2,confirmada,relation/1408101
+L2:EVITAMIENTO,Evitamiento,L2,1,previa,2,confirmada,relation/16861884
+L2:OVALO-SANTA-ANITA,Óvalo Santa Anita,L2,1,previa,2,confirmada,relation/16861884
+L2:COLECTORA-INDUSTRIAL,Colectora Industrial,L2,1,previa,2,confirmada,relation/16861884
+L2:HERMILIO-VALDIZAN,Hermilio Valdizán,L2,1,previa,2,confirmada,relation/16861884
+L2:MERCADO-SANTA-ANITA,Mercado Santa Anita,L2,1,previa,2,confirmada,relation/16861884
+MET:LA-VICTORIA:CANADA,Canadá,C,0,previa,2,confirmada,relation/9107684
+MET:BARRANCO:BALTA,Balta,C,0,previa,2,confirmada,relation/9107684
+MET:BARRANCO:BULEVAR,Bulevar,C,1,previa,2,confirmada,relation/1963019
+MET:CHORRILLOS:TERAN,Terán,C,0,previa,2,confirmada,relation/9107684
+ALI:LA-ENSENADA:PALMERAS,Palmeras,AL-LA-ENSENADA,0,osm_recorrido,2,confirmada,relation/3708317 (invertida)
+COR:CA301:AMANCAES,Amancaes,CA301,0,osm_recorrido,2,confirmada,relation/3968387
+COR:CA301:MOQUEGUA,Moquegua,CA301,0,osm_recorrido,2,confirmada,relation/3968387
+COR:CA301:BOLIVIA,Bolivia,CA301,0,osm_recorrido,2,confirmada,relation/3968387
+COR:CA301:CHIPOCO,Chipoco,CA301,0,osm_recorrido,2,confirmada,relation/3968387
+COR:CA301:F-ARANCIBIA,F. Arancibia,CA301,1,osm_recorrido,2,confirmada,relation/13690718
+COR:CM404:BASADRE,Basadre,CM404,0,osm_recorrido,2,confirmada,relation/13677761
+COR:CM404:MERCADO-DE-FLORES,Mercado de Flores,CM404,0,osm_recorrido,2,confirmada,relation/13677761
+COR:CM405:BASADRE,Basadre,CM405,0,osm_recorrido,2,confirmada,relation/13572816
+COR:CM405:MERCADO-DE-FLORES,Mercado de Flores,CM405,0,osm_recorrido,2,confirmada,relation/13572816
+COR:CM412:BASADRE,Basadre,CM412,0,osm_recorrido,2,confirmada,relation/13394864
+COR:CR204:HUAROCHIRI,Huarochirí,CR204,0,osm_recorrido,2,confirmada,relation/13736434
+ALI:CARABAYLLO-LOS-INCAS:SANTOS-CHOCANO,Santos Chocano,AL-CARABAYLLO-LOS-INCAS,0,osm_recorrido,2,confirmada,relation/3708312
+ALI:COLLIQUE-LOS-INCAS:JULIO-C-TELLO,Julio C. Tello,AL-COLLIQUE-LOS-INCAS,0,osm_recorrido,2,confirmada,relation/3708309
+ALI:TORRE-BLANCA-LOS-INCAS:PISA,Pisa,AL-TORRE-BLANCA-LOS-INCAS,1,osm_recorrido,2,confirmada,relation/19973078 (invertida)
+ALI:COMAS:TELEFONICA-2,Telefónica,AL-ANTUNEZ,0,osm_recorrido,2,confirmada,relation/3708327
+ALI:BELAUNDE:BANCO-DE-LA-NACION,Banco de La Nación,AL-BELAUNDE,0,osm_recorrido,2,confirmada,relation/3708315 (invertida)
+ALI:LOS-ALISOS:LAS-MALVAS,Las Malvas,AL-LOS-ALISOS,0,osm_recorrido,2,confirmada,relation/3708326
+ALI:LOS-OLIVOS:CALLE-3,Calle 3,AL-LOS-OLIVOS,0,osm_recorrido,2,confirmada,relation/3708328
+ALI:MILAGROS-DE-JESUS:JULIO-C-TELLO,Julio C. Tello,AL-MILAGROS-DE-JESUS,0,osm_recorrido,2,confirmada,relation/3708314 (invertida)
+ALI:MILAGROS-DE-JESUS:SANTA-CLARA,Santa Clara,AL-MILAGROS-DE-JESUS,1,osm_nombre,2,confirmada,relation/3708314
+ALI:MILAGROS-DE-JESUS:LA-MAR,La Mar,AL-MILAGROS-DE-JESUS,1,osm_nombre,2,confirmada,relation/3708314
+ALI:TAHUANTINSUYO:TUPAC-AMARU,Túpac Amaru,AL-TAHUANTINSUYO,0,osm_nombre,2,confirmada,relation/2217685
+ALI:VILLA-EL-SALVADOR:CESAR-VALLEJO,César Vallejo,AL-VILLA-EL-SALVADOR,1,osm_recorrido,2,confirmada,relation/2071369
+L1:SAN-MARTIN,San Martín,L1,0,previa,1,confirmada,relation/7727213
+L1:PUMACAHUA,Pumacahua,L1,1,previa,1,confirmada,relation/1408101
+ALI:LA-ENSENADA-EXPRESO:HOSPITAL-LOS-OLIVOS,Hospital Los Olivos,AL-LA-ENSENADA-EXPRESO,1,osm_recorrido,1,confirmada,relation/3708317
+ALI:LA-ENSENADA:HOSPITAL-LOS-OLIVOS,Hospital Los Olivos,AL-LA-ENSENADA,1,osm_recorrido,1,confirmada,relation/3708317
+COR:SANTIAGO-DE-SURCO:CAMACHO,Camacho,CR201,0,previa,1,confirmada,relation/13707077
+L1:PIRAMIDES-DEL-SOL,Pirámides del Sol,L1,0,previa,0,confirmada,relation/7727213
+ALI:LA-ENSENADA-EXPRESO:2-DE-OCTUBRE,2 de Octubre,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,0,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA-EXPRESO:LOS-PORTALES,Los Portales,AL-LA-ENSENADA-EXPRESO,0,osm_recorrido,0,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:2-DE-OCTUBRE,2 de Octubre,AL-LA-ENSENADA,0,osm_recorrido,0,confirmada,relation/3708317 (invertida)
+ALI:LA-ENSENADA:LOS-PORTALES,Los Portales,AL-LA-ENSENADA,0,osm_recorrido,0,confirmada,relation/3708317 (invertida)
+COR:SAN-ISIDRO:LAS-PALMERAS,Las Palmeras,CR201,0,previa,0,confirmada,relation/13707077
+COR:SAN-ISIDRO:ORQUIDEAS,Orquídeas,CR201,0,previa,0,confirmada,relation/13707077
+COR:LA-MOLINA:LA-FLORESTA,La Floresta,CR201,1,previa,0,confirmada,relation/22175610
+COR:SANTIAGO-DE-SURCO:EVITAMIENTO,Evitamiento,CR201,1,previa,0,confirmada,relation/22175610
+COR:LA-VICTORIA:QUINONES,Quiñones,CR201,1,previa,0,confirmada,relation/22175610
+COR:SAN-ISIDRO:LOS-NOGALES,Los Nogales,CR201,1,previa,0,confirmada,relation/22175610
+COR:SAN-ISIDRO:PERSHING,Pershing,CR201,1,previa,0,confirmada,relation/22175610
+ALI:IZAGUIRRE:CONOCOCHA,Conococha,AL-IZAGUIRRE,1,osm_recorrido,0,confirmada,relation/19971864 (invertida)

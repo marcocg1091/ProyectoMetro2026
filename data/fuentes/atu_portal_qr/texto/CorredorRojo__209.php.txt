@@ -1,0 +1,109 @@
+201
+204
+206
+209
+[IMG imagenes/Mapa-209-corredor-rojo-QR.png]
+[IMG imagenes/SM_A_ATE.png]
+[IMG imagenes/ATE_A_SM.png]
+1. San Marcos
+2. Católica
+3. La Mar
+4. La Marina & Universitaria
+5. Bartolomé Herrera
+6. Sucre
+7. Hospital Militar
+8. Gregorio Escobedo
+9. Salaverry
+10. Javier Prado
+11. Las Flores
+12. Los Cedros
+13. La Palmeras
+14. Arenales
+15. Petit Thouars
+16. Parodi
+17. Orquídeas
+18. Masías
+19. Clínica Ricardo Palma
+20. Guardia Civil
+21. Aviación
+22. San Luis
+23. Rosa Toro
+24. Circunvalación
+25. Jockey
+26. Universidad de Lima
+27. Camacho
+28. Los Frutales
+29. La Molina
+30. La Molina (Metro)
+31. La Molina & Const.
+32. Industriales
+33. Ingenieros
+34. Flora Tristán & Const.
+35. Huarochirí
+36. Separadora Industrial
+37. Mayorazgo
+38. Backus
+39. Josfel
+40. Puruchuco
+41. Pista Nueva
+42. Soldadura
+43. Los Angeles
+44. Ceres
+45. Tagore
+1. Tagore
+2. Los Angeles
+3. Soldadura
+4. Pista Nueva
+5. Josfel
+6. Backus
+7. Mayorazgo
+8. Huarochirí
+9. Constructores
+10. Flora Tristán & Const.
+11. Ingenieros & Const.
+12. Industriales
+13. La Molina & Const.
+14. La Molina
+15. Los Frutales
+16. Camacho
+17. Clínica
+18. La Floresta
+19. Evitamiento
+20. Circunvalación
+21. J. Borja
+22. Rosa Toro
+23. San Luis
+24. Aviación
+25. Guardia Civil
+26. Quiñones
+27. Masías
+28. Orquídeas
+29. Petit Thouars
+30. Arenales
+31. Las Palmeras
+32. Los Nogales
+33. Pershing
+34. Salaverry
+35. Gregorio Escobedo
+36. Hospital Militar
+37. Sucre
+38. Bartolomé Herrera
+39. Universitaria
+40. La Mar
+41. Católica
+42. San Marcos
+Horario Corredor 209
+San Miguel a Ate
+Lunes a viernes:
+5:00 a. m. a 10:20 p. m.
+Sábado:
+5:00 a. m. a 10:22 p. m.
+Domingo:
+05:00 a. m. a 10:20 p. m.
+Ate a San Miguel
+Lunes a viernes:
+05:05 a. m. a 11:52 p. m.
+Sábado:
+5:00 a. m. a 10:58 p. m.
+Domingo:
+05:00 a. m. a 10:20 p. m.

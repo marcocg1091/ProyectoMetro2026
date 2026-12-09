@@ -1,0 +1,73 @@
+301
+303
+305
+336
+370
+371
+SE-08
+[IMG imagenes/Mapa-Corredor-Azul-SE-08.jpg]
+[IMG imagenes/SE-08_abajo.jpg]
+[IMG imagenes/SE-08_arriba.jpg]
+1. Chiclayo
+2. Huancayo
+3. Plaza de Armas
+4. Andahuaylas
+5. Abancay
+6. Villa Rica
+7. San Salvador
+8. Santa Fe
+9. Pinar del Rio
+10. Pérez de Tudela
+11. Materiales
+12. Argentina
+13. Naciones Unidas
+14. Zorritos
+15. INO
+16. Arica
+17. Aguarico
+18. Loreto
+19. Huaraz
+20. Alfonso Ugarte
+21. Garcilazo de la Vega
+22. Uruguay
+23. Quilca
+24. Nicolás de Piérola
+25. Emacipación
+26. Callao
+1. Ica
+2. Nicólas de Piérola
+3. Villarán
+4. Chota
+5. Iquique
+6. Jorge Chávez
+7. Aguarico
+8. Tingo María
+9. Naciones Unidas
+10. Zorritos
+11. Galdeano y Mendoza
+12. Dansey
+13. Argentina
+14. Pedro Gárezon
+15. Duárez
+16. Perú
+17. Santo Domingo
+18. Villa Rica
+19. Camaná
+20. Iquitos
+21. Huancayo
+22. Salaverry
+Horario Corredor SE-08
+San Martin de Porres a Cercado de Lima
+Lunes a viernes:
+05:00 a. m. a 9:37 p. m.
+Sábado
+05:00 a. m. a 9:53 p. m.
+Domingo
+05:00 a. m. a 9:03 p. m.
+Cercado de Lima a San Martin de Porres
+Lunes a viernes:
+05:39 a. m. a 10:33 p. m.
+Sábado
+05:51 a. m. a 10:58 p. m.
+Domingo
+05:47 a. m. a 9:50 p. m.

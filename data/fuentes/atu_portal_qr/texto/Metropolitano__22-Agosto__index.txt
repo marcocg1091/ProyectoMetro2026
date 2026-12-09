@@ -1,0 +1,6 @@
+ESTACIÓN 22 DE AGOSTO
+B
+EX11-NS
+EX11-SN
+SXN
+[IMG ../imagenes/nuevo-Regular-B-QR.jpg]

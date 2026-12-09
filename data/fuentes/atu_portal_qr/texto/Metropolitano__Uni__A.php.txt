@@ -1,0 +1,22 @@
+ESTACIÓN UNI
+A
+B
+D
+EX5
+EX8
+EX9-NS
+EX9-SN
+EX13-NS
+Lechucero
+[IMG ../imagenes/A-REGULAR.png]
+HORARIO REGULAR A
+Terminal Naranjal a Estación Central:
+Lunes a sábado:
+5:00 a. m. - 11:00 p. m.
+Domingos:
+5:00 a. m. - 10:00 p. m.
+Estación Central a Terminal Naranjal:
+Lunes a sábado:
+5:35 a. m. - 11:00 p. m.
+Domingos:
+5:35 a. m. - 10:00 p. m.

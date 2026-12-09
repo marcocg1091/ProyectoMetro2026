@@ -1,0 +1,111 @@
+201
+204
+206
+209
+[IMG imagenes/mapa-corredor-rojo-web-206-Nuevo.png]
+[IMG imagenes/SM_A_MOLINA.png]
+[IMG imagenes/MOLINA_A_SM.png]
+1. San Marcos
+2. Católica
+3. La Mar
+4. La Marina
+5. Bartolomé Herrera
+6. Sucre
+7. Hospital Militar
+8. Gregorio Escobedo
+9. Salaverry
+10. Javier Prado
+11. Las Flores
+12. Los Cedros
+13. Palmeras
+14. Arenales
+15. Petit Thouars
+16. Parodi
+17. Orquídeas
+18. Masías
+19. Clínica Ricardo Palma
+20. Guardia Civil
+21. Aviación
+22. San Luis
+23. Rosa Toro
+24. Circunvalación
+25. Jockey
+26. U. de Lima
+27. Camacho
+28. Los Frutales
+29. La Molina
+30. Ministerio
+31. Escuela PNP
+32. Los Sauces
+33. Secoyas
+34. Cordillera Blanca
+35. El Monte
+36. Derecho
+37. El Prado
+38. Paseo de Aguas
+39. Castilla
+40. Vascongadas
+41. Chan Chan
+42. Corregidor
+43. Río Magdalena
+44. Cisne
+45. Lugo
+46. Las Palmas
+47. Calle 2
+48. Río Amarillo
+1. Santa María
+2. Chan Chan
+3. Vascongadas
+4. Castilla
+5. Paseo de Aguas
+6. El Bosque
+7. Derecho
+8. Medicina
+9. Los Bambúes
+10. Los Sauces
+11. CIAM
+12. Ministerio
+13. La Molina
+14. Frutales
+15. Camacho
+16. Clínica
+17. La Floresta
+18. Evitamiento
+19. Circunvalación
+20. J. Borja
+21. Rosa Toro
+22. San Luis
+23. Aviación
+24. Guardia Civil
+25. Quiñones
+26. Masías
+27. Orquídeas
+28. Petit Thouars
+29. Arenales
+30. Las Palmeras
+31. Los Nogales
+32. Pershing
+33. Salaverry
+34. Gregorio Escobedo
+35. Hospital Militar
+36. Sucre
+37. Bartolomé Herrera
+38. Universitaria
+39. La Mar
+40. Católica
+41. San Marcos
+Horario Corredor 206
+Santa María a San Marcos
+Lunes a viernes:
+5:00 a. m. a 10:17 p. m.
+Sábado:
+5:00 a. m. a 9:40 p. m.
+Domingo:
+05:00 a. m. a 9:45 p. m.
+San Marcos a Santa Maria
+Lunes a viernes:
+05:00 a. m. a 11:01 p. m.
+Sábado:
+05:10 a. m. a 10:30 p. m.
+Domingo:
+05:15 a. m. a 10:30 p. m.

@@ -1,0 +1,4 @@
+attribution_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+ATU,"Autoridad de Transporte Urbano para Lima y Callao (portal QR: rutas, paradas, horarios, tarifas)",0,0,1,https://portal.atu.gob.pe/QR/
+OSM,"© Colaboradores de OpenStreetMap (coordenadas de paradas y estaciones), ODbL",1,0,0,https://www.openstreetmap.org/copyright
+METRONOW,"MetroNow (proyecto académico, no oficial): integración y transcripción",1,0,0,

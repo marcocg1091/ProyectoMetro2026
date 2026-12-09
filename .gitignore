@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.*.local
+data/crudo/
+node_modules/
+.DS_Store
+# La sal del hash no se sube: con ella y los hashes se podrían recuperar los números (DP-5)
+data/estado/sal.txt
+data/conteos/
+__pycache__/
+*.pyc

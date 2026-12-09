@@ -1,0 +1,47 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,shape_id
+SX,LV,SX_0_LV,28 de Julio,0,SX_0
+SX,SAB,SX_0_SAB,28 de Julio,0,SX_0
+SX,LV,SX_1_LV,Naranjal,1,SX_1
+SXN,LV,SXN_0_LV,Estación Central,0,SXN_0
+SXN,LV,SXN_1_LV,Naranjal,1,SXN_1
+SXN-22A,LV,SXN-22A_0_LV,Estación Central,0,SXN-22A_0
+EX7,LV,EX7_0_LV,Angamos,0,EX7_0
+EX8,LV,EX8_0_LV,Plaza de Flores,0,EX8_0
+EX8,LV,EX8_1_LV,Izaguirre,1,EX8_1
+EX9,LV,EX9_1_LV,UNI,1,EX9_1
+EX9,LV,EX9_0_LV,Plaza de Flores,0,EX9_0
+EX13,LV,EX13_0_LV,Estación Central,0,EX13_0
+EX13,LV,EX13_1_LV,Chimpu Ocllo,1,EX13_1
+EX10,LV,EX10_0_LV,Estación Central,0,EX10_0
+EX11,LV,EX11_0_LV,Estación Central,0,EX11_0
+EX11,LV,EX11_1_LV,Los Incas,1,EX11_1
+A,LV,A_0_LV,Plaza de Flores,0,A_0
+A,SAB,A_0_SAB,Plaza de Flores,0,A_0
+A,DOM,A_0_DOM,Plaza de Flores,0,A_0
+A,LV,A_1_LV,Los Incas,1,A_1
+A,SAB,A_1_SAB,Los Incas,1,A_1
+A,DOM,A_1_DOM,Los Incas,1,A_1
+B,LV,B_0_LV,Estación Central,0,B_0
+B,SAB,B_0_SAB,Estación Central,0,B_0
+B,DOM,B_0_DOM,Estación Central,0,B_0
+B,LV,B_1_LV,Chimpu Ocllo,1,B_1
+B,SAB,B_1_SAB,Chimpu Ocllo,1,B_1
+B,DOM,B_1_DOM,Chimpu Ocllo,1,B_1
+C,LV,C_0_LV,Matellini,0,C_0
+C,SAB,C_0_SAB,Matellini,0,C_0
+C,DOM,C_0_DOM,Matellini,0,C_0
+C,LV,C_1_LV,Ramón Castilla,1,C_1
+C,SAB,C_1_SAB,Ramón Castilla,1,C_1
+C,DOM,C_1_DOM,Ramón Castilla,1,C_1
+CR201,LV,CR201_0_LV,Ceres,0,CR201_0
+CR201,SAB,CR201_0_SAB,Ceres,0,CR201_0
+CR201,DOM,CR201_0_DOM,Ceres,0,CR201_0
+CR201,LV,CR201_1_LV,Venezuela,1,CR201_1
+CR201,SAB,CR201_1_SAB,Venezuela,1,CR201_1
+CR201,DOM,CR201_1_DOM,Venezuela,1,CR201_1
+AL-ANTUNEZ,LV,AL-ANTUNEZ_0_LV,Nísperos,0,AL-ANTUNEZ_0
+AL-ANTUNEZ,SAB,AL-ANTUNEZ_0_SAB,Nísperos,0,AL-ANTUNEZ_0
+AL-ANTUNEZ,DOM,AL-ANTUNEZ_0_DOM,Nísperos,0,AL-ANTUNEZ_0
+AL-ANTUNEZ,LV,AL-ANTUNEZ_1_LV,Galeano,1,AL-ANTUNEZ_1
+AL-ANTUNEZ,SAB,AL-ANTUNEZ_1_SAB,Galeano,1,AL-ANTUNEZ_1
+AL-ANTUNEZ,DOM,AL-ANTUNEZ_1_DOM,Galeano,1,AL-ANTUNEZ_1

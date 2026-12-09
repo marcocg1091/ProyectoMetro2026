@@ -1,0 +1,112 @@
+301
+303
+305
+336
+370
+371
+SE-08
+[IMG imagenes/301_nuevo1.png]
+[IMG https://img.mailinblue.com/4443963/images/content_library/original/622a3a2065704d6a8629d87a.png]
+[IMG https://img.mailinblue.com/4443963/images/content_library/original/622a3a3e7bc39f7d1e23aad4.png]
+1. 24 de Junio
+2. Complejo Deportivo
+3. Eduardo Dibós
+4. Carlos Valderrama
+5. Calle 1
+6. Amancaes
+7. La Colonia
+8. Madrid
+9. Leoncio Prado
+10. Guardia Republicana
+11. Chira
+12. Virú
+13. Ica
+14. Moquegua
+15. Ilo
+16. Bolivia
+17. España
+18. Tarma
+19. Saco Oliveros
+20. Ramón Dagnino
+21. Cuba
+22. E. Villar
+23. Manuel Segura
+24. Manuel Candamo
+25. Tomás Guido
+26. Soledad
+27. Manuel Bañón
+28. Juan de Arona
+29. Choquehuanca
+30. R. Morales (Aramburú)
+31. Los Ángeles
+32. Andalucía
+33. Ayacucho
+34. Angamos
+35. Piura
+36. Pardo
+37. Berlín
+38. 28 de Julio
+39. Larco
+40. Armendáriz
+41. San Ignacio de Loyola
+42. La Paz
+43. Chipoco
+44. Centenario
+45. Balta
+46. Plaza Butters
+1. El Sol
+2. Chipoco
+3. Acacias
+4. N. Balboa
+5. Juan Fanning
+6. 28 de Julio
+7. Benavides
+8. Schell
+9. Ricardo Palma
+10. Piura
+11. Angamos
+12. Ayacucho
+13. C. Tenaud
+14. Rio de Janeiro
+15. Aramburú
+16. La Habana
+17. Juan de Arona
+18. Olavide
+19. Pedro Conde
+20. Tomás Guido
+21. Manuel Candamo
+22. Manuel Segura
+23. E. Villar
+24. E. Fernández
+25. Ramón Dagnino
+26. Saco Oliveros
+27. Bolivia
+28. Quilca
+29. Emancipación
+30. Callao
+31. Pizarro
+32. Chira
+33. G. Republicana
+34. Alcázar
+35. Las Calezas
+36. F. Arancibia
+37. Amancaes
+38. Calle 3
+39. El Sol
+40. Calle 10
+41. 24 de Junio
+Horario Corredor 301
+24 de Junio a Plaza Butters
+Lunes a Viernes:
+4:30 a. m. a 10:56 a. m
+Sábado:
+4:30 a. m. a 10:14 a. m.
+Domingo:
+05:00 a. m. a 9:22 p. m.
+El Sol a 24 de Junio
+Lunes a viernes:
+05:17 a. m. a 11:57 p. m.
+Sábado:
+05:18 a. m. a 11:28 p. m.
+Domingo:
+06:00 a. m. a 10:30 p. m.

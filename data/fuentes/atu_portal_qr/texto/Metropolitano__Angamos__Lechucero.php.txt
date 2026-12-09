@@ -1,0 +1,17 @@
+ESTACIÓN ANGAMOS
+C
+EX1-NS
+EX1-SN
+EX3-N
+EX5
+EX6
+EX7
+EX8
+X9-NS
+X9-SN
+EX12
+Lechucero
+[IMG ../imagenes/mapa-Lechucero2.png]
+HORARIO LECHUCERO L
+Viernes y Sábado:
+11:30 p.m - 4:00 a.m

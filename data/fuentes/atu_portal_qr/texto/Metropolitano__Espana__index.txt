@@ -1,0 +1,9 @@
+ESTACIÓN ESPAÑA
+B
+D
+EX5
+EX9-SN
+SXN-NS
+SXN-SN
+SXN
+[IMG ../imagenes/nuevo-Regular-B-QR.jpg]

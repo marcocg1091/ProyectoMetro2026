@@ -1,0 +1,119 @@
+404
+405
+406
+412
+SE-09
+[IMG imagenes/mapa-corredor-morado-406-OK.jpeg]
+[IMG imagenes/mapa corredor 406.jpeg]
+[IMG imagenes/mapa corredor 406 a.jpeg]
+1. La Capilla
+2. Montenegro
+3. Central
+4. La Posta
+5. Santa Maria
+6. Calle 3
+7. 8 de Mariscal
+8. 7 de Mariscal
+9. Del Cruce Este
+10. Augusto B. Leguía
+11. 5 de Mariscal
+12. Ciro Alegría
+13. Carcamo
+14. Recabarren
+15. Mercado H. del Cenepa
+16. Estacion
+17. Bayovar
+18. La Quince
+19. Santa Rosa
+20. San Martín
+21. La Ocho
+22. Del Parque
+23. Sedapal
+24. Los Ciruelos
+25. San Carlos
+26. Basadre
+27. San Hilarion
+28. Los Postes
+29. Las Sabilas
+30. La Doce
+31. La Hacienda
+32. Britanico
+33. Parque Zonal
+34. Celima
+35. Pirámide del Sol
+36. Encinas
+37. Túpac Amaru
+38. Lima
+39. Concejo
+40. Mercado de Flores
+41. Acho
+42. Ancash
+43. Ucayali
+44. Cusco
+45. Nicolás de Piérola
+46. Grau
+47. Cotabambas
+48. Garcilaso
+49. España
+50. Washington
+1. Bolivia
+2. Paseo de Los Héroes Navales
+3. José Galvez
+4. Montevideo
+5. Nicolás de Piérola
+6. Santa Rosa
+7. Acho
+8. Mercado de Flores
+9. Concejo
+10. Túpac Amaru
+11. Encinas
+12. Pirámide del Sol
+13. Ascarruz
+14. Celima
+15. Parque Zonal
+16. Britanico
+17. La Hacienda
+18. La Doce
+19. Las Amatitas
+20. Los Postes
+21. San Hilarion
+22. Basadre
+23. San Carlos
+24. Los Ciruelos
+25. Sedapal
+26. Del Parque
+27. La Ocho
+28. San Martín
+29. Santa Rosa
+30. La Quince
+31. Bayovar
+32. Heroes del Cenepa
+33. Pozo Seco
+34. Carcamo
+35. Ciro Alegria
+36. 5 de Mariscal
+37. Augusto B. Leguia
+38. Del Cruce Este
+39. 7 de Mariscal
+40. 8 de Mariscal
+41. Calle 15
+42. Santa Maria
+43. La Posta
+44. Central
+45. Montenegro
+46. La Capilla
+Horario Corredor 406
+La Capilla a Washington
+Lunes a viernes:
+4:50 a. m. a 10:00 p. m.
+Sábado:
+4:50 a. m. a 10:00 p. m.
+Domingo:
+05:00 a. m. a 9:38 p. m.
+Bolivia a La Capilla
+Lunes a viernes:
+05:50 a. m. a 11:02 p. m.
+Sábado:
+05:50 a. m. a 11:03 p. m.
+Domingo:
+05:57 a. m. a 10:40 p. m.

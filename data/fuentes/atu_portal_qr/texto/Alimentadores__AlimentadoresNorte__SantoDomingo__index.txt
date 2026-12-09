@@ -1,0 +1,72 @@
+SANTO DOMINGO (AN-10)
+[IMG Mapa-alimentador-SantoDomingo_Regular.png]
+[IMG SantoDomingo1.png]
+[IMG SantoDomingo2.png]
+1. Terminal Naranjal (inicial)
+2. Calle 20
+3. Calle 21
+4. Maestro Peruano
+5. Arcoíris
+6. México
+7. Busano
+8. 22 de Agosto
+9. Seguro
+10. Bulevar
+11. Belaunde
+12. Micaela Bastidas
+13. Jamaica
+14. Parque Sinchi Roca
+15. Sangarará
+16. Los Incas
+17. La Alborada
+18. El Paraíso
+19. San Carlos
+20. San Felipe
+21. Condorcanqui
+22. Módulo Siglo XXI
+23. Chimpu Ocllo
+24. Mercado Frontera
+25. Chany
+26. Paradero 39
+27. Paradero Q
+28. Paradero U (final)
+27. Paradero U (Inicial)
+28. Paradero Q
+29. Paradero 39
+30. Chany
+31. Mercado Frontera
+32. Chimpu Ocllo
+33. Módulo Siglo XXI
+34. Condorcanqui
+35. San Felipe
+36. San Carlos
+37. El Paraiso
+38. La Alborada
+39. Los Incas
+40. Sangarará
+41. Parque Sinchi Roca
+42. Cáceres
+43. Micaela Bastidas
+44. Belaunde
+45. Bulevar
+46. Seguro
+47. 22 de Agosto
+48. Busano
+49. México
+50. Metropolitana
+51. Maestro
+52. Calle 22
+53. Calle 30
+54. Terminal Naranjal (final)
+Horario Santo Domingo
+Terminal Naranjal a Paradero U
+Lunes a sábado:
+05:45 a. m. - 12:00 a. m.
+Domingo:
+05:45 a. m. - 11:00 p. m.
+Paradero U a Terminal Naranjal
+Lunes a sábado:
+05:00 a. m. - 11:30 p. m.
+Domingo:
+05:00 a. m. - 10:30 p. m.
+El alimentador Santo Domingo asumirá las paradas del alimentador Tungasuca que dejará de operar.

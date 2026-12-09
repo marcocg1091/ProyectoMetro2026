@@ -1,0 +1,15 @@
+ESTACIÓN UNI
+A
+B
+D
+EX5
+EX8
+EX9-NS
+EX9-SN
+EX13-NS
+Lechucero
+[IMG ../imagenes/EXPRESO-9N_SN.jpg ]
+HORARIO EXPRESO 9
+Estación Plaza de Flores a Estación UNI:
+Lunes a viernes:
+05:30 a. m. - 09:00 a. m.

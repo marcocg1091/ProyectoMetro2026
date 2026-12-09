@@ -1,0 +1,7 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+LV,1,1,1,1,1,0,0,20251016,20271231
+SAB,0,0,0,0,0,1,0,20251016,20271231
+DOM,0,0,0,0,0,0,1,20251016,20271231
+MIE-VIE,0,0,1,1,1,0,0,20251016,20271231
+SAB-MAR,1,1,0,0,0,1,1,20251016,20271231
+VIE-SAB,0,0,0,0,1,1,0,20251016,20271231

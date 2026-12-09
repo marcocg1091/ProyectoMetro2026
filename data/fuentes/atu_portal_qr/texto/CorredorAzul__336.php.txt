@@ -1,0 +1,74 @@
+301
+303
+305
+336
+370
+371
+SE-08
+[IMG imagenes/336_nuevo2.png]
+[IMG imagenes/RIMAC-A-MIRAFLORES.png]
+[IMG imagenes/MIRAFLORES-A-RIMAC.png]
+1. 24 de Junio
+2. Complejo Deportivo
+3. Eduardo Dibos
+4. Carlos Valderrama
+5. Aguilar
+6. Los Virreyes
+7. Leoncio Prado
+8. Viru
+9. Huancavelica
+10. Nicolás de Piérola
+11. Villarán
+12. España
+13. Huancayo
+14. Saco Oliveros
+15. Cuba
+16. Manuel Del Pino
+17. León Velarde
+18. Joaquin Bernal
+19. Javier Prado
+20. Manual Bañon
+21. Paz Soldán
+22. Choquehuanca
+23. Pezet
+24. Dasso
+25. Óvalo Gutierrez
+26. Angamos
+27. Pardo
+1. Pardo
+2. Angamos
+3. Óvalo Gutierrez
+4. Pardo y Aliaga
+5. Conde de la Monclava
+6. Choquehuanca
+7. Paz Soldán
+8. Olavide
+9. Domingo Casanova
+10. Risso
+11. Manuel Candamo
+12. Manuel Segura
+13. Alejandro Tirado
+14. Saco Oliveros
+15. España
+16. Bolivia
+17. Uruguay
+18. Moquegua
+19. Ica
+20. Pizarro
+21. Alcázar
+22. Los Virreyes
+23. Aguilar
+24. El Sol
+25. Calle 10
+26. 24 de Junio
+Horario Corredor 336
+Rimac a Miraflores
+Lunes a viernes:
+05:00 a.m. a 10:05 p. m.
+Sábado:
+05:00 a. m. a 10:10 p. m.
+Miraflores a Rimac
+Lunes a viernes:
+05:48 a. m. a 10:57 p. m.
+Sábado:
+05:32 a. m. a 11:00 p. m.

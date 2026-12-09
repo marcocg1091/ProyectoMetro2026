@@ -1,0 +1,7 @@
+ESTACIÓN DOS DE MAYO
+B
+D
+SXN-NS
+SXN-SN
+SXN
+[IMG ../imagenes/SXN-SN-M.png]

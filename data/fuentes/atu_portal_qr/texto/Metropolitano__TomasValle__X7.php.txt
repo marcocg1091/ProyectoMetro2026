@@ -1,0 +1,13 @@
+ESTACIÓN TOMÁS VALLE
+A
+B
+D
+EX5
+EX7
+EX8
+Lechucero
+[IMG ../imagenes/EXPRESO-7.png]
+HORARIO EXPRESO 7
+Estación Tomás Valle a Estación Angamos:
+Lunes a viernes:
+05:30 a. m. - 09:00 a. m.

@@ -1,0 +1,10 @@
+ESTACIÓN RAMÓN CASTILLA
+A
+C
+EX10
+Lechucero
+[IMG ../imagenes/EXPRESO-10.png]
+HORARIO EXPRESO 10
+Terminal Naranjal a Estación Central:
+Lunes a viernes:
+06:00 a. m. - 09:00 a. m.

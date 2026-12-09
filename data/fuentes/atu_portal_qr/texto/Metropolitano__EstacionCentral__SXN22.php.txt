@@ -1,0 +1,26 @@
+ESTACIÓN CENTRAL
+A
+B
+C
+D
+EX1-NS
+EX1-SN
+EX5
+EX6
+EX7
+EX8
+EX9-SN
+EX10
+EX11-NS
+EX11-SN
+EX12
+EX13-NS
+EX13-SN
+SXN
+SXN-NS
+SXN-SN
+[IMG ../imagenes/SXN-22-Agosto.jpg]
+HORARIO SÚPER EXPRESO NORTE
+Estación 22 de Agosto a Estación Central:
+Lunes a viernes:
+06:00 a. m. - 08:00 a. m.

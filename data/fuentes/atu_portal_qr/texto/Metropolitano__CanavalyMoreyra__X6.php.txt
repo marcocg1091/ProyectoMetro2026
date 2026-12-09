@@ -1,0 +1,18 @@
+ESTACIÓN CANAVAL Y MOREYRA
+C
+EX1-NS
+EX1-SN
+EX5
+EX6
+EX7
+EX8
+EX9-NS
+X9-SN
+X12
+SX-M
+SX-N
+[IMG ../imagenes/EXPRESO-6.png]
+HORARIO EXPRESO 6
+Estación Izaguirre a Estación Benavides:
+Lunes a viernes:
+05:30 a. m. - 10:00 a. m.

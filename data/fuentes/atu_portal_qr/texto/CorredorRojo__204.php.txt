@@ -1,0 +1,150 @@
+201
+204
+206
+209
+[IMG imagenes/204_1410.jpg?v=23]
+[IMG imagenes/PACHA_A_SM.png]
+[IMG imagenes/SM_A_PACHA2.png]
+1. Huertos
+2. Grifo
+3. Ca. 62
+4. Tres Marias
+5. Ca. 39
+6. Union
+7. Naranjos
+8. Uno
+9. San Cristobal
+10. Ecoparque
+11. Ca. 10
+12. Ca. 15
+13. Enrique Palacios
+14. Ovalo San Juan Bautista
+15. Ensenada
+16. San Juan Bautista
+17. Paradero 1
+18. Víctor Malásquez
+19. Las Dunas
+20. Sauces
+21. Madreselvas
+22. Naplo
+23. La Punta
+24. Mónaco
+25. El Sol
+26. Rinconada del Lago
+27. Laguna Grande
+28. A. Quesada
+29. Molicentro
+30. Bello Horizonte
+31. Centenario
+32. Huarochirí
+33. Flora Tristán
+34. Ingenieros
+35. La Molina
+36. Camacho
+37. Clínica
+38. Floresta
+39. Evitamiento
+40. Circunvalación
+41. J. Borja
+42. Rosa Toro
+43. San Luis
+44. Aviación
+45. Guardia Civil
+46. Quiñones
+47. Masías
+48. Orquídeas
+49. Petit Thouars
+50. Arenales
+51. Las Palmeras
+52. Los Nogales
+53. Pershing
+54. Embajada
+55. Aliaga
+56. Gonzales Prada
+57. Brasil
+58. Junin
+59. Sucre
+60. Bartolomé Herrera
+61. Universitaria
+62. Plaza San Miguel
+63. Parque de las Leyendas
+64. Rafael Escardó
+65. Contisuyo
+1. La Marina
+2. Rafael Escardó
+3. Parque de las Leyendas
+4. Universitaria
+5. Bartolomé Herrera
+6. Sucre
+7. Larco
+8. Gonzales Prada
+9. Aliaga
+10. Embajada
+11. Las Flores
+12. Los Cedros
+13. Palmera (Los Sauces)
+14. Arenales
+15. Petit Thouars
+16. Parodi
+17. Orquídeas
+18. Masías
+19. Clínica Ricardo Palma
+20. Guardia Civil
+21. Aviación
+22. San Luís
+23. Rosa Toro
+24. Circunvalación
+25. Jockey
+26. U. de Lima
+27. Camacho
+28. Los Frutales
+29. La Molina
+30. Los Ingenieros
+31. Flora Tristán
+32. Asunción
+33. Aruba
+34. Bello Horizonte
+35. Molicentro
+36. Parque
+37. Laguna Grande
+38. Rinconada del Lago
+39. El Sol
+40. Miami
+41. La Punta
+42. Naplo
+43. Madreselva
+44. Sauces
+45. Las Dunas
+46. Víctor Malásquez
+47. Paradero 1
+48. San Juan Bautista
+49. San Juan Bautista 2
+50. Ovalo San Juan Bautista
+51. Enrique Palacios
+52. Ca. 15
+53. Ca. 08
+54. Los Ficus
+55. San Cristobal
+56. Uno
+57. Naranjos
+58. Union
+59. Ca.39
+60. Tres Marias
+61. Ca. 63
+62. Grifo
+63. Huertos
+Horario Corredor 204
+Huertos a la Marina
+Lunes a viernes:
+4:30 a. m. a 9:41 p. m.
+Sábado:
+4:40 a. m. a 10:00 p. m.
+Domingo:
+04:40 a. m. a 10:00 p. m.
+La Marina a Huertos
+Lunes a viernes:
+05:00 a. m. a 10:30 p. m.
+Sábado:
+05:00 a. m. a 10:58 p. m.
+Domingo:
+05:00 a. m. a 10:30 p. m.

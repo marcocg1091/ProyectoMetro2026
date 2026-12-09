@@ -1,0 +1,10 @@
+ESTACIÓN 22 DE AGOSTO
+B
+EX11-NS
+EX11-SN
+SXN
+[IMG ../imagenes/EX11-SN.jpg]
+HORARIO EXPRESO 11
+Estación Central a Estación Los Incas:
+Lunes a viernes:
+05:45 a. m. - 10:00 a. m.

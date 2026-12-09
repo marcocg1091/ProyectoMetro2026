@@ -1,0 +1,51 @@
+LA ENSENADA (AN-13)
+REGULAR
+EXPRESO
+[IMG Mapa-alimentador-LaEnsenada_Expreso.png]
+[IMG LaEnsenada1.jpg]
+[IMG LaEnsenada2.jpg]
+1. Hospital Los Olivos
+2. Tres Postes
+3. Universitaria
+4. Santa Elvira
+5. Huandoy
+6. San Martín
+7. Los Rosales
+8. 2 de Octubre
+9. Los Portales
+10. Coordialidad
+11. Honradez
+12. Calle 27
+13. Parque Los Portales
+14. Alborada
+15. Rosedal
+16. Comisaría (Final)
+16. Comisaría (Inicial)
+17. El Rosedal
+18. Las Granadas
+19. Alborada
+20. Parque Los Portales
+21. Calle 2
+22. Honradez
+23. Los Próceres
+24. Los Portales
+25. 2 de Octubre
+26. Los Rosales
+27. San Martín
+28. Central
+29. Santa Elvira
+30. Universitaria
+31. Tres Postes
+32. Marañón
+33. Hospital Los Olivos
+Horario La Ensenada Expreso
+Terminal Naranjal a Comisaría
+Lunes a sábado:
+05:45 a. m. - 12:00 a. m.
+Domingo:
+05:45 a. m. - 11:00 p. m.
+Comisaría a Terminal Naranjal
+Lunes a viernes:
+05:00 a. m. - 11:30 a. m.
+Domingo:
+05:00 a. m. - 10:30 p. m.

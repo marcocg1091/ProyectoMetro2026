@@ -1,0 +1,113 @@
+metros,paradas_entre,route_id,direction_id,desde,origen_desde,hasta,origen_hasta,veredicto
+2421,0,CY101,0,COR:CY101:PUENTE-SANTA-ROSA,osm_recorrido,COR:CY101:JAVIER-PRADO,osm_nombre,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2421,0,CY101,1,COR:CY101:JAVIER-PRADO,osm_nombre,COR:CY101:PUENTE-SANTA-ROSA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2412,0,AL-VILLA-EL-SALVADOR,1,ALI:VILLA-EL-SALVADOR:PANTANOS-DE-VILLA,osm_recorrido,ALI:VILLA-EL-SALVADOR:LAVALLE,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2134,0,CY101,0,COR:CY101:AMERICA,osm_recorrido,COR:CY101:MODELO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2134,0,CY101,1,COR:CY101:MODELO,osm_recorrido,COR:CY101:AMERICA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2061,0,AL-UNIVERSITARIA-LOS-INCAS,1,ALI:UNIVERSITARIA-LOS-INCAS:LA-ALBORADA,osm_nombre,ALI:UNIVERSITARIA-LOS-INCAS:UNIVERSITARIA,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+4054,1,AL-TORRE-BLANCA-LOS-INCAS,0,MET:CARABAYLLO:CHIMPU-OCLLO,legado,ALI:TORRE-BLANCA-LOS-INCAS:21,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+4054,1,AL-TORRE-BLANCA-LOS-INCAS,1,ALI:TORRE-BLANCA-LOS-INCAS:21,osm_recorrido,MET:CARABAYLLO:CHIMPU-OCLLO,legado,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1994,0,AL-TRAPICHE-PUNTA,0,ALI:TRAPICHE-PUNTA:YANBAL,osm_recorrido,ALI:TRAPICHE-PUNTA:PLAZA-VEA,osm_nombre,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1994,0,AL-TRAPICHE-PUNTA,1,ALI:TRAPICHE-PUNTA:PLAZA-VEA,osm_nombre,ALI:TRAPICHE-PUNTA:YANBAL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1831,0,AL-VILLA-EL-SALVADOR,1,ALI:VILLA-EL-SALVADOR:LAVALLE,osm_recorrido,MET:CHORRILLOS:MATELLINI,legado,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1767,0,CY101,0,COR:CY101:PLAZA-NORTE,osm_recorrido,COR:CY101:PALAO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1767,0,CY101,1,COR:CY101:PALAO,osm_recorrido,COR:CY101:PLAZA-NORTE,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+3468,1,CM-SE-09,0,COR:CM-SE-09:BAYOVAR,osm_nombre,COR:CM-SE-09:SAN-CARLOS,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1729,0,AL-MILAGROS-DE-JESUS,0,ALI:MILAGROS-DE-JESUS:CUETO-FERNANDINI,osm_recorrido,ALI:MILAGROS-DE-JESUS:SANTA-ROSA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+3266,1,AL-BELAUNDE,0,ALI:BELAUNDE:BELAUNDE,osm_recorrido,ALI:BELAUNDE:PUNO,osm_nombre,tramo real: ambas paradas sobre el trazado OSM de la ruta
+3258,1,AL-PUENTE-PIEDRA,0,ALI:PUENTE-PIEDRA:PROLIMA-2,osm_recorrido,ALI:PUENTE-PIEDRA:YANBAL-2,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+4810,2,AL-BELAUNDE,0,ALI:BELAUNDE:1-DE-MAYO-2,osm_nombre,ALI:BELAUNDE:BELAUNDE,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+9510,5,CY101,0,COR:CY101:CONTROL,osm_recorrido,COR:CY101:PUENTE-SANTA-ROSA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+9510,5,CY101,1,COR:CY101:PUENTE-SANTA-ROSA,osm_recorrido,COR:CY101:CONTROL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+3109,1,AL-TRAPICHE-VALLE,0,ALI:TRAPICHE-VALLE:YANBAL,osm_recorrido,ALI:TRAPICHE-VALLE:EL-ALAMO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1547,0,AL-PUENTE-PIEDRA,0,ALI:PUENTE-PIEDRA:SHANGRI-LA,osm_recorrido,ALI:PUENTE-PIEDRA:TRES-RUEDAS,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1418,0,CR201,0,COR:ATE:MONUMENTAL,osm_recorrido,COR:ATE:PARIS,legado,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1418,0,CR201,1,COR:ATE:PARIS,legado,COR:ATE:MONUMENTAL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+4190,2,AL-VILLA-EL-SALVADOR,0,MET:CHORRILLOS:MATELLINI,legado,ALI:VILLA-EL-SALVADOR:PANTANOS-DE-VILLA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1395,0,CR204,0,COR:CR204:LA-MOLINA,osm_nombre,COR:CR204:CAMACHO,osm_nombre,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1371,0,AL-COLLIQUE,0,ALI:COLLIQUE:LA-MERCED,osm_nombre,ALI:COLLIQUE:CORREO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1344,0,AL-COLLIQUE-EXPRESOM,0,ALI:COLLIQUE-EXPRESOM:CORREO-2,osm_nombre,ALI:COLLIQUE-EXPRESOM:LA-MERCED,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1344,0,AL-COLLIQUE-EXPRESON,0,ALI:COLLIQUE-EXPRESON:LA-MERCED,osm_nombre,ALI:COLLIQUE-EXPRESON:CORREO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1344,0,AL-COLLIQUE,0,ALI:COLLIQUE:CORREO-2,osm_nombre,ALI:COLLIQUE:LA-MERCED-2,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1325,0,CM-SE-09,0,COR:CM-SE-09:PIRAMIDE-DEL-SOL,osm_nombre,COR:CM-SE-09:LIMA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1294,0,AL-COLLIQUE-EXPRESOM,0,ALI:COLLIQUE-EXPRESOM:FE-Y-ALEGRIA,osm_nombre,ALI:COLLIQUE-EXPRESOM:JULIO-C-TELLO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1294,0,AL-COLLIQUE-EXPRESON,0,ALI:COLLIQUE-EXPRESON:JULIO-C-TELLO-2,osm_nombre,ALI:COLLIQUE-EXPRESON:FE-Y-ALEGRIA-2,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2550,1,AL-PUENTE-PIEDRA,0,ALI:PUENTE-PIEDRA:TRES-RUEDAS-2,osm_nombre,ALI:PUENTE-PIEDRA:ACOBAMBA-2,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+1270,0,AL-NARANJAL,0,MET:INDEPENDENCIA:NARANJAL,legado,ALI:NARANJAL:MARCARA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1270,0,AL-NARANJAL,1,ALI:NARANJAL:MARCARA,osm_recorrido,MET:INDEPENDENCIA:NARANJAL,legado,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1257,0,CM404,0,COR:CM404:LA-QUINCE,osm_recorrido,COR:CM404:SAN-MARTIN,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1242,0,CA303,1,COR:CA303:ALCAZAR,osm_recorrido,COR:CA303:TALARA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1235,0,AL-TRAPICHE-PUNTA,0,ALI:TRAPICHE-PUNTA:PLAZA-VEA,osm_nombre,ALI:TRAPICHE-PUNTA:EL-ALAMO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+3527,2,CM-SE-09,1,COR:CM-SE-09:MERCADO-DE-FLORES,osm_nombre,COR:CM-SE-09:CELIMA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2336,1,CM-SE-09,1,COR:CM-SE-09:SAN-CARLOS,osm_nombre,COR:CM-SE-09:SANTA-ROSA-2,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2255,1,CM406,1,COR:CM406:MERCADO-DE-FLORES,osm_nombre,COR:CM406:TUPAC-AMARU,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2239,1,AL-MILAGROS-DE-JESUS,1,ALI:MILAGROS-DE-JESUS:RENIEC,osm_nombre,ALI:MILAGROS-DE-JESUS:POLITECNICO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2179,1,CM404,1,COR:CM404:MERCADO-DE-FLORES,osm_recorrido,COR:CM404:TUPAC-AMARU,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2084,1,AL-VILLA-EL-SALVADOR,0,ALI:VILLA-EL-SALVADOR:SANTA-ROSA,osm_recorrido,ALI:VILLA-EL-SALVADOR:ALMACENES,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2084,1,AL-VILLA-EL-SALVADOR,1,ALI:VILLA-EL-SALVADOR:ALMACENES,osm_recorrido,ALI:VILLA-EL-SALVADOR:SANTA-ROSA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2044,1,CM-SE-09,0,COR:CM-SE-09:LOS-POSTES,osm_nombre,COR:CM-SE-09:CELIMA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2044,1,CM-SE-09,1,COR:CM-SE-09:CELIMA,osm_nombre,COR:CM-SE-09:LOS-POSTES,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2023,1,AL-COLLIQUE-EXPRESOM,0,ALI:COLLIQUE-EXPRESOM:MIGUEL-GRAU,osm_nombre,ALI:COLLIQUE-EXPRESOM:BELAUNDE-2,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2023,1,AL-COLLIQUE-EXPRESON,0,ALI:COLLIQUE-EXPRESON:BELAUNDE,osm_nombre,ALI:COLLIQUE-EXPRESON:MIGUEL-GRAU,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2001,1,CR206,0,COR:CR206:MASIAS,osm_recorrido,COR:CR206:GUARDIA-CIVIL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2001,1,CR209,0,COR:CR209:MASIAS,osm_recorrido,COR:CR209:GUARDIA-CIVIL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1931,1,CR204,1,COR:CR204:MASIAS,osm_recorrido,COR:CR204:GUARDIA-CIVIL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1899,1,CM405,1,COR:CM405:ACHO,osm_recorrido,COR:CM405:CONSEJO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1897,1,CM406,0,COR:CM406:LIMA,osm_nombre,COR:CM406:MERCADO-DE-FLORES,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1822,1,CM404,0,COR:CM404:LIMA,osm_recorrido,COR:CM404:MERCADO-DE-FLORES,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1822,1,CM405,0,COR:CM405:LIMA,osm_recorrido,COR:CM405:MERCADO-DE-FLORES,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1792,1,CR204,0,COR:CR204:MOLICENTRO,osm_recorrido,COR:CR204:CENTENARIO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1703,1,CY107,0,COR:CY107:CANTA-CALLAO,osm_nombre,COR:CY107:LOS-OLIVOS,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1703,1,CY107,1,COR:CY107:LOS-OLIVOS,osm_nombre,COR:CY107:CANTA-CALLAO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1694,1,AL-UNIVERSITARIA-LOS-INCAS,0,ALI:UNIVERSITARIA-LOS-INCAS:UNIVERSITARIA,osm_recorrido,ALI:UNIVERSITARIA-LOS-INCAS:EL-PARAISO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1682,1,AL-ANTUNEZ,0,ALI:LOS-OLIVOS:LAS-PALMERAS,legado,ALI:COMAS:TELEFONICA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1645,1,CR204,1,COR:CR204:ARUBA,osm_recorrido,COR:CR204:MOLICENTRO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1607,1,CM406,1,COR:CM406:NICOLAS-DE-PIEROLA,osm_nombre,COR:CM406:ACHO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+3109,3,AL-TRAPICHE-VALLE,1,ALI:TRAPICHE-VALLE:EL-ALAMO,osm_recorrido,ALI:TRAPICHE-VALLE:YANBAL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1498,1,AL-TRAPICHE-PUNTA,0,ALI:TRAPICHE-PUNTA:LOS-INCAS,osm_recorrido,ALI:TRAPICHE-PUNTA:OFICINA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1498,1,AL-TRAPICHE-PUNTA,1,ALI:TRAPICHE-PUNTA:OFICINA,osm_recorrido,ALI:TRAPICHE-PUNTA:LOS-INCAS,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2906,3,CM-SE-09,0,COR:CM-SE-09:LIMA,osm_nombre,COR:CM-SE-09:ANCASH,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1443,1,AL-PUENTE-PIEDRA,0,ALI:PUENTE-PIEDRA:TOTTUS-2,osm_recorrido,ALI:PUENTE-PIEDRA:ROSA-LUZ-2,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+1425,1,CA303,1,COR:CA303:SACO-OLIVEROS,osm_recorrido,COR:CA303:BOLIVIA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1419,1,AL-PUENTE-PIEDRA,0,ALI:PUENTE-PIEDRA:ROSA-LUZ,osm_nombre,ALI:PUENTE-PIEDRA:TOTTUS,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+1414,1,AL-SANTO-DOMINGO,1,ALI:SANTO-DOMINGO:SANGARARA,osm_nombre,ALI:SANTO-DOMINGO:CACERES,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1385,1,CR209,0,COR:CR209:JOCKEY,osm_recorrido,COR:CR209:CAMACHO,osm_nombre,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1377,1,CA336,0,COR:CA336:HUANCAYO,osm_nombre,COR:CA336:CUBA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1372,1,CM-SE-09,1,COR:CM-SE-09:HUALLAGA,osm_nombre,COR:CM-SE-09:MERCADO-DE-FLORES,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1322,1,CA-SE-08,0,COR:CA-SE-08:HUANCAYO,osm_nombre,COR:CA-SE-08:ANDAHUAYLAS,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1313,1,CY107,0,COR:CY107:SANTA-ROSA,osm_nombre,COR:CY107:IZAGUIRRE,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1313,1,CY107,1,COR:CY107:IZAGUIRRE,osm_nombre,COR:CY107:SANTA-ROSA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1312,1,CR204,1,COR:CR204:ALIAGA,osm_recorrido,COR:CR204:LAS-FLORES,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1299,1,CA305,0,COR:CA305:CONDOMINIOS,osm_nombre,COR:CA305:AMANCAES,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1299,1,CA305,1,COR:CA305:AMANCAES,osm_nombre,COR:CA305:CONDOMINIOS,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+2594,3,CA336,1,COR:CA336:MANUEL-SEGURA,osm_nombre,COR:CA336:BOLIVIA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1292,1,CY101,0,COR:CY101:MODELO,osm_recorrido,COR:CY101:EL-SOL,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1292,1,CY101,1,COR:CY101:EL-SOL,osm_recorrido,COR:CY101:MODELO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1277,1,AL-VILLA-EL-SALVADOR,0,ALI:VILLA-EL-SALVADOR:ALMACENES,osm_recorrido,ALI:VILLA-EL-SALVADOR:PASTOR-SEVILLA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1277,1,AL-VILLA-EL-SALVADOR,1,ALI:VILLA-EL-SALVADOR:PASTOR-SEVILLA,osm_recorrido,ALI:VILLA-EL-SALVADOR:ALMACENES,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1258,1,CR204,0,COR:CR204:CLINICA,osm_recorrido,COR:CR204:EVITAMIENTO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1257,1,CM405,0,COR:CM405:LA-QUINCE,osm_recorrido,COR:CM405:SAN-MARTIN,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1257,1,CM406,0,COR:CM406:LA-QUINCE,osm_nombre,COR:CM406:SAN-MARTIN,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+3142,4,AL-SANTO-DOMINGO,1,ALI:SANTO-DOMINGO:MEXICO,osm_nombre,MET:INDEPENDENCIA:NARANJAL,legado,revisar: al menos una parada sin verificar contra trazado
+1242,1,CM412,1,COR:CM412:ALCAZAR,osm_recorrido,COR:CM412:TALARA,osm_nombre,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1217,1,CA303,0,COR:CA303:RAYMUNDO-MORALES,osm_recorrido,COR:CA303:ANGAMOS,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+1569,2,AL-AMERICA,0,ALI:AMERICA:EL-SOL,osm_recorrido,ALI:AMERICA:CALLE-3,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+2015,3,CA336,0,COR:CA336:CUBA,osm_nombre,COR:CA336:JAVIER-PRADO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1461,2,CA301,0,COR:CA301:TARMA,osm_recorrido,COR:CA301:CUBA,osm_nombre,tramo real: ambas paradas sobre el trazado OSM de la ruta
+2305,4,CA301,1,COR:CA301:E-VILLAR,osm_recorrido,COR:CA301:BOLIVIA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1377,2,CA305,0,COR:CA305:HUANCAYO,osm_nombre,COR:CA305:CUBA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1368,2,CY101,0,COR:CY101:ALIPIO-PONCE,osm_recorrido,COR:CY101:AMERICA,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1368,2,CY101,1,COR:CY101:AMERICA,osm_recorrido,COR:CY101:ALIPIO-PONCE,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1351,2,AL-AMERICA,0,ALI:AMERICA:VISTA-ALEGRE,osm_nombre,ALI:AMERICA:LOS-METEOROS,osm_recorrido,revisar: al menos una parada sin verificar contra trazado
+2656,5,CA305,1,COR:CA305:MANUEL-SEGURA,osm_nombre,COR:CA305:BOLIVIA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1289,2,CA336,0,COR:CA336:CARLOS-VALDERRAMA,osm_nombre,COR:CA336:LEONCIO-PRADO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1273,2,CM404,0,COR:CM404:CELIMA,osm_recorrido,COR:CM404:TUPAC-AMARU,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1273,2,CM405,0,COR:CM405:CELIMA,osm_recorrido,COR:CM405:TUPAC-AMARU,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1689,3,CA336,0,COR:CA336:CHOQUEHUANCA,osm_nombre,COR:CA336:ANGAMOS,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1689,3,CA336,1,COR:CA336:ANGAMOS,osm_nombre,COR:CA336:CHOQUEHUANCA,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1246,2,CA336,1,COR:CA336:ALCAZAR,osm_nombre,COR:CA336:EL-SOL,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1245,2,CM-SE-09,1,COR:CM-SE-09:RISSO,osm_nombre,COR:CM-SE-09:MEXICO,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1442,3,CY101,0,COR:CY101:IZAGUIRRE,osm_recorrido,COR:CY101:SANTOS-CHOCANO,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1371,4,CY101,1,COR:CY101:SANTOS-CHOCANO,osm_recorrido,COR:CY101:LOS-ALISOS,osm_recorrido,tramo real: ambas paradas sobre el trazado OSM de la ruta
+1334,4,CM406,1,COR:CM406:BAYOVAR,osm_nombre,COR:CM406:5-DE-MARISCAL,osm_nombre,revisar: al menos una parada sin verificar contra trazado
+1334,5,CM406,0,COR:CM406:5-DE-MARISCAL,osm_nombre,COR:CM406:BAYOVAR,osm_nombre,revisar: al menos una parada sin verificar contra trazado

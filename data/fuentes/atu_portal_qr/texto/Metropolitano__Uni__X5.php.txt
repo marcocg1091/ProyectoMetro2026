@@ -1,0 +1,15 @@
+ESTACIÓN UNI
+A
+B
+D
+EX5
+EX8
+EX9-NS
+EX9-SN
+EX13-NS
+Lechucero
+[IMG ../imagenes/Nuevo-mapa-EX5_2024.jpg]
+HORARIO EXPRESO 5
+Estación Plaza de Flores a Terminal Naranjal:
+Lunes a viernes:
+09:00 a. m. - 05:00 p. m.

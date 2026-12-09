@@ -1,0 +1,8 @@
+fare_id,price,currency_type,payment_method,transfers,agency_id,transfer_duration
+MET-TRONCAL,3.20,PEN,1,0,ATU,
+MET-ALIMENTADOR,3.50,PEN,1,0,ATU,
+L1,1.50,PEN,1,0,ATU,
+CR-DIRECTA,2.43,PEN,1,0,ATU,
+CA-DIRECTA,2.45,PEN,1,0,ATU,
+CA-ZONAL,1.00,PEN,1,0,ATU,
+CM-DIRECTA,2.80,PEN,1,0,ATU,

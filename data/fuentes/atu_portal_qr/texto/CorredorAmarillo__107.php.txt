@@ -1,0 +1,102 @@
+101
+107
+.
+.
+[IMG imagenes/107.png]
+[IMG imagenes/Paraderos-Corredor-Amarillo-107-Abajo.png]
+[IMG imagenes/Paraderos-Corredor-Amarillo-107-Arriba.png]
+1. Av. A
+2. Marañón
+3. Comisaría
+4. Complejo Deportivo
+5. Piscobamba
+6. Canta Callao
+7. Óvalo Canta Callao
+8. Los Olivos
+9. Los Alisos
+10. Santa Rosa
+11. Colegio
+12. Izaguirre
+13. Dominicos
+14. Pacasmayo
+15. Bertello
+16. Faucett
+17. Cedros
+18. Grupo 8
+19. Outlet
+20. Aduanas
+21. Lima Cargo
+22. Quilca
+23. Independencia
+24. Alcides de Carrión
+25. Jorge Chavez
+26. 12 de Octubre
+27. Olaya
+28. Chumpitáz
+29. Polideportivo
+30. Bella Unión
+31. Rodriguez de Mendoza
+32. Puente Nuevo
+33. Atarjea
+34. Perales
+35. Puente Azul
+36. Puente Santa Anita
+37. Puente Santa Rosa
+38. Javier Prado
+39. Jockey
+1. Jockey
+2. Manuel Olguin
+3. Tres Marias
+4. Derby
+5. Hipodromo
+6. Javier Prado
+7. Puente Santa Rosa
+8. Puente Santa Anita
+9. Puente Azul
+10. Perales
+11. Atarjea
+12. Puente Nuevo
+13. Bella Unión
+14. Polideportivo
+15. Chumpitaz
+16. Olaya
+17. 12 de Octubre
+18. Alcides Carrión
+19. Quilca
+20. Lima Cargo
+21. Aduanas
+22. Outlet
+23. Grupo 8
+24. Aeronaval
+25. Faucett
+26. Bertello
+27. Pacasmayo
+28. Dominicos
+29. Izaguirre
+30. Colegio
+31. Santa Rosa
+32. Los Alisos
+33. Los Olivos
+34. Los Nogales
+35. Canta Callao
+36. Huandoy
+37. Complejo Deportivo
+38. Marañón
+39. Próceres
+40. Av. B
+41. Av. A
+HORARIOS
+San Martín de Porres a Santiago de Surco
+Lunes a Viernes:
+04:45 a. m. - 20:58 p. m.
+Sábado:
+04:45 a. m. - 20:42 p. m.
+Domingo:
+05:00 a. m. - 20:26 p. m.
+Santiago de Surco a San Martín de Porres
+Lunes a Viernes:
+06:04 a. m. - 22:12 p. m.
+Sábado:
+06:06 a. m. - 21:56 p. m.
+Domingo:
+06:06 a. m. - 21:32 p. m.

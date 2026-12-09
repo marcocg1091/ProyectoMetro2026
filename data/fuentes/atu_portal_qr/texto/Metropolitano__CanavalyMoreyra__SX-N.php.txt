@@ -1,0 +1,18 @@
+ESTACIÓN CANAVAL Y MOREYRA
+C
+EX1-NS
+EX1-SN
+EX5
+EX6
+EX7
+EX8
+EX9-NS
+X9-SN
+X12
+SX-M
+SX-N
+[IMG ../imagenes/SX-1B.png]
+HORARIO SÚPER EXPRESO
+Estación Aramburú a Terminal Naranjal:
+Lunes a viernes:
+05:00 p. m. - 09:00 p. m.

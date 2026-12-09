@@ -1,0 +1,61 @@
+301
+303
+305
+336
+370
+371
+SE-08
+[IMG imagenes/303_red1.png]
+[IMG imagenes/SJL_A_MIRAFLORES.png]
+[IMG imagenes/MIRAFLORES_A_SJL.png]
+1. Lima
+2. Comisaria
+3. La Losa
+4. Túnel
+5. Leoncio Prado
+6. Pizarro
+7. Huancavelica
+8. Nicolás de Piérola
+9. Villarán
+10. España
+11. Huancayo
+12. Natalio Sánchez
+13. Cuba
+14. Manuel Segura
+15. Risso
+16. Soledad
+17. Manuel Bañón
+18. Raymundo Morales
+19. Teruel
+20. Angamos
+21. 2 de Mayo (Pardo)
+1. 2 de Mayo
+2. Angamos
+3. Teruel
+4. Aramburú
+5. Olavide
+6. Pedro Conde
+7. Bernardo Alcedo
+8. Manuel Segura
+9. E. Fernandéz
+10. Saco Oliveros
+11. España
+12. Bolivia
+13. Uruguay
+14. Moquegua
+15. Ica
+16. Pizarro
+17. Alcázar
+18. Talara
+19. Proceres
+Horario Corredor 303
+Lima a 2 de Mayo
+Lunes a viernes:
+05:30 a. m. a 10:56 p. m.
+Sábado:
+05:30 a. m. a 09:00 p. m.
+2 de Mayo a Av. Próceres
+Lunes a viernes:
+06:13 a. m. a 09:52 p. m.
+Sábado:
+06:10 a. m. a 09:57 p. m.

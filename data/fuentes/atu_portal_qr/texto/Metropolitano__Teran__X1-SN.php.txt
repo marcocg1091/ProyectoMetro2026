@@ -1,0 +1,5 @@
+ESTACIÓN FERNANDO TERÁN
+C
+EX1-NS
+EX1-SN
+[IMG ../imagenes/EXPRESO-1AN_SN.jpg]

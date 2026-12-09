@@ -1,0 +1,25 @@
+ESTACIÓN CANAVAL Y MOREYRA
+C
+EX1-NS
+EX1-SN
+EX5
+EX6
+EX7
+EX8
+EX9-NS
+X9-SN
+X12
+SX-M
+SX-N
+[IMG ../imagenes/Nuevo-mapa-EX5_2024.jpg]
+HORARIO EXPRESO 5
+Terminal Naranjal a Estación Plaza de Flores:
+Lunes a viernes:
+09:00 a. m. - 05:00 p. m.
+Sabado:
+05:15 a. m. - 08:20 p. m.
+Estación Plaza de Flores a Terminal Naranjal:
+Lunes a viernes:
+09:00 a. m. - 05:00 p. m.
+Sabado:
+05:15 a. m. - 08:20 p. m.

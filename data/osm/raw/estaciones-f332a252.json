@@ -1,0 +1,8309 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-18T20:10:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 8052103,
+  "members": [
+    {
+      "type": "node",
+      "ref": 6137568537,
+      "role": "stop_position"
+    },
+    {
+      "type": "node",
+      "ref": 6137568538,
+      "role": "stop_position"
+    },
+    {
+      "type": "way",
+      "ref": 436928002,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1418823155,
+      "role": "bus_station"
+    },
+    {
+      "type": "node",
+      "ref": 4347696119,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4347696121,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4347696120,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4347696122,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 172742407,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 436927999,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6139352325,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139352326,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139380363,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Gran Estación Central",
+    "name:es": "Gran Estación Central",
+    "network": "Metropolitano",
+    "operator": "Municipalidad de Lima",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "site": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107424,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4689673089,
+      "role": "substation"
+    },
+    {
+      "type": "node",
+      "ref": 6086649483,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1553701553,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763594,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763593,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Jirón de la Unión hacia el Sur",
+    "network": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107425,
+  "members": [
+    {
+      "type": "node",
+      "ref": 6086649484,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 1418822755,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1553701557,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135809702,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135809703,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Jirón de la Unión hacia el Norte",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107426,
+  "members": [
+    {
+      "type": "node",
+      "ref": 6138042694,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 4286870892,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763583,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763582,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1484791128,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Tacna hacia el Sur",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107427,
+  "members": [
+    {
+      "type": "node",
+      "ref": 2832742966,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138042722,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1484791127,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763577,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763578,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Tacna hacia el Norte",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107429,
+  "members": [
+    {
+      "type": "node",
+      "ref": 6138004922,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 6138004923,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 1418822756,
+      "role": "station"
+    },
+    {
+      "type": "node",
+      "ref": 14135763567,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763568,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763566,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763563,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763565,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763564,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763570,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763569,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1553701546,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estacion Ramón Castilla",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107441,
+  "members": [
+    {
+      "type": "node",
+      "ref": 6137979051,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 6137979050,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 1418826604,
+      "role": "station"
+    },
+    {
+      "type": "way",
+      "ref": 655090867,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 14135763539,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763538,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763540,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763541,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763537,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763536,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763534,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135763535,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Caquetá",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107458,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826610,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1870228449,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 655092151,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1379446638,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155748,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155749,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155752,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155753,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155750,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155751,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Parque del Trabajo",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport",
+    "wikidata": "Q17624515",
+    "wikipedia": "es:Parque del Trabajo (Metropolitano)"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107483,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826605,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1870228314,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 6138081077,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14133945321,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133945320,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133945322,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133945323,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Honorio Delgado",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107523,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826609,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655095975,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138101562,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1870228394,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155731,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155732,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155734,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155733,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155730,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155729,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155728,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155727,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación UNI",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107524,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826600,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138102094,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138102109,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133945307,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133945306,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133945303,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133945302,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación El Milagro",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107548,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1870265557,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 1844894703,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 1418826601,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655097470,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940282,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Tomas Valle",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107549,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1870265496,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1418826608,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655097472,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1870265499,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940276,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940286,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940285,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940275,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Los Jazmines",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107550,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826603,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4920824023,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6137979049,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655097473,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940266,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940267,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940273,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940274,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Independencia",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107561,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4437278970,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655097474,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138122811,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1870265399,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940255,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940256,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1870265400,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940259,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Pacífico",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107562,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1870310451,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4437276881,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1418818889,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655098504,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940250,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940249,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940246,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14133940247,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Izaguirre",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107656,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4784023022,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138183254,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138183253,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138183255,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1556680099,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138183256,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158735551,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158735550,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158735552,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158735553,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Balta",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107690,
+  "members": [
+    {
+      "type": "way",
+      "ref": 655106872,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6138207970,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 6138207971,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13613341425,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135809705,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135809706,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Colmena",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107716,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1278915817,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4332949151,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6137705476,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655108635,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138502394,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138502395,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138502396,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516710,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516721,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Estadio Nacional",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107717,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418824477,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6137705480,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6137705481,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 470679543,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516724,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516723,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516708,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516729,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516731,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14138516732,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación México",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107723,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418824475,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138230944,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655109078,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237337,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237336,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237335,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141234698,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237339,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237338,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Canadá",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107731,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418824478,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4003468836,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1405227803,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139541893,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1554372652,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237406,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237405,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237395,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237408,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237412,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14141237411,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Javier Prado",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107748,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4437310150,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138270895,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655113308,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1554665558,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143484670,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143484669,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143484659,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143484694,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143484696,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143484697,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estacion Aramburú",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107749,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4437323988,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502968,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502959,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138266934,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502977,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502978,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502980,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502987,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502988,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502969,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138266933,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502937,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502953,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502932,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502931,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502930,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502908,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502907,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502909,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502954,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14143502920,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1554653651,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1554653652,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1554653653,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Canaval y Moreyra",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107754,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4437312807,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 3968489045,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1555355026,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1555355027,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152637642,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152637640,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152637639,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138274278,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152637657,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152637663,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Angamos",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107765,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4437314087,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138279778,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 3967025032,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 435481826,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1555360390,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152687849,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152687850,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152687873,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139562419,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139562418,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Ricardo Palma",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107766,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4337278590,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 1418826167,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 4437314551,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158183570,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158183571,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158183572,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158183578,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1556630787,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1556630788,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158183585,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Benavides",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107767,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4437315127,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1418826168,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158393254,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158393255,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158393239,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1556652454,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1556652453,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158393248,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158393249,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158393253,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación 28 de Julio",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9107768,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4876522816,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138285509,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1839467977,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158706244,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138285513,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158706245,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158706230,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138285514,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158706243,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158706242,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655114455,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1556678134,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 489449006,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1418826161,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Plaza de Flores",
+    "network": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9108665,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826159,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138923277,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138923278,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1405227837,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158740857,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158740858,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158740859,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1556680636,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Bulevar",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9108666,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826169,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138923279,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 9442845256,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161524948,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161524949,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161524946,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161524947,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557219523,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Estadio Unión",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9108667,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826163,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138923788,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138923789,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223249,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223250,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655184765,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223248,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223247,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223246,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223251,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138923791,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161554546,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161554545,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Escuela Militar",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9108678,
+  "members": [
+    {
+      "type": "node",
+      "ref": 6138936905,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 1418826350,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138936906,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655186159,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Terán",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9108679,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418826351,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138936910,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138936911,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161554561,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161554560,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655186161,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223259,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223258,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223257,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223256,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223255,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223254,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223253,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223252,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1557223260,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Rosario de Villa",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9108680,
+  "members": [
+    {
+      "type": "node",
+      "ref": 6138936916,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 5343737181,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138936915,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138936917,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 5343737182,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161617026,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161617027,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161617019,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14161617021,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 470886835,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 470886836,
+      "role": ""
+    },
+    {
+      "type": "relation",
+      "ref": 6524344,
+      "role": ""
+    },
+    {
+      "type": "relation",
+      "ref": 6524410,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Terminal Sur Matellini",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9109214,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4682629992,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 279142317,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 397712422,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655100366,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 397712423,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655100365,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138165052,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138169907,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138169906,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552813,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552814,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4682625630,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138143026,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138142993,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138143025,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6138142994,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552816,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552818,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552819,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4004911905,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4004911902,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4004911900,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552821,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552820,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552823,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552822,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552846,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552835,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552833,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552840,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552839,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552836,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552838,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552834,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552837,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552825,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552842,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552843,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 11435095822,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14132552844,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155756,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155754,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135155755,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Terminal Norte Naranjal",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9109417,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418820348,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139325550,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139325551,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139692693,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158697410,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158697408,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158697409,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14158697411,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655235883,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1553708799,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Quilca",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9109418,
+  "members": [
+    {
+      "type": "node",
+      "ref": 4437301583,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139325560,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655235886,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1553708800,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808338,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808339,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808336,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808337,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación España",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 9110147,
+  "members": [
+    {
+      "type": "node",
+      "ref": 1418822748,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 4124946852,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139692697,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 6139692698,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 9268078986,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808318,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808317,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1553708793,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 655277292,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1553708794,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808326,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808325,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808323,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14135808324,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación 2 de Mayo",
+    "network": "Metropolitano",
+    "operator": "Municipalidad de Lima",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 19919650,
+  "members": [
+    {
+      "type": "node",
+      "ref": 10756643697,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 10756643684,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354549170,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1347885960,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14127500011,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14127500012,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14127500017,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14127500014,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246505,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246510,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246509,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246506,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "alt_name": "Terminal Chimpu Ocllo",
+    "name": "Estación Chimpu Ocllo",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 19919758,
+  "members": [
+    {
+      "type": "way",
+      "ref": 1456153473,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596151,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596152,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596150,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130289437,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130289432,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130289440,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130289439,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130289438,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Universidad",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 19919759,
+  "members": [
+    {
+      "type": "node",
+      "ref": 13354596154,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596153,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456153474,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596162,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246532,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246533,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246534,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Las Vegas",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 19919760,
+  "members": [
+    {
+      "type": "way",
+      "ref": 1456153481,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 11507265269,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596178,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596179,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246525,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246526,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246527,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246529,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación 22 de Agosto",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 19919761,
+  "members": [
+    {
+      "type": "way",
+      "ref": 1456153486,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596185,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596190,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596191,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246523,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246522,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246520,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246521,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Andrés Belaunde",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 19919762,
+  "members": [
+    {
+      "type": "way",
+      "ref": 1456153490,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596197,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 13354596198,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13354596196,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246517,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246516,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246518,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14130246519,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Los Incas",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "stop_area",
+    "public_transport:version": "2",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21357400,
+  "members": [
+    {
+      "type": "node",
+      "ref": 14152588719,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152588718,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152588712,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152588713,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152588711,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1409596921,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1409596920,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1501258051,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1409596918,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1409596919,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1409596917,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14152588720,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "name": "Estación Domingo Orué",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "node",
+  "id": 1278915817,
+  "lat": -12.0685302,
+  "lon": -77.0321386
+},
+{
+  "type": "node",
+  "id": 1379446638,
+  "lat": -12.0292650,
+  "lon": -77.0442267
+},
+{
+  "type": "node",
+  "id": 1405227803,
+  "lat": -12.0884739,
+  "lon": -77.0240254
+},
+{
+  "type": "node",
+  "id": 1405227837,
+  "lat": -12.1490018,
+  "lon": -77.0201425
+},
+{
+  "type": "node",
+  "id": 1418818889,
+  "lat": -11.9896471,
+  "lon": -77.0570750
+},
+{
+  "type": "node",
+  "id": 1418820348,
+  "lat": -12.0522011,
+  "lon": -77.0422599
+},
+{
+  "type": "node",
+  "id": 1418822748,
+  "lat": -12.0456652,
+  "lon": -77.0428116
+},
+{
+  "type": "node",
+  "id": 1418822755,
+  "lat": -12.0492947,
+  "lon": -77.0327708
+},
+{
+  "type": "node",
+  "id": 1418822756,
+  "lat": -12.0436100,
+  "lon": -77.0421035
+},
+{
+  "type": "node",
+  "id": 1418823155,
+  "lat": -12.0577299,
+  "lon": -77.0359791
+},
+{
+  "type": "node",
+  "id": 1418824475,
+  "lat": -12.0824136,
+  "lon": -77.0265799
+},
+{
+  "type": "node",
+  "id": 1418824477,
+  "lat": -12.0761016,
+  "lon": -77.0292237
+},
+{
+  "type": "node",
+  "id": 1418824478,
+  "lat": -12.0893542,
+  "lon": -77.0235184
+},
+{
+  "type": "node",
+  "id": 1418826159,
+  "lat": -12.1484921,
+  "lon": -77.0201384
+},
+{
+  "type": "node",
+  "id": 1418826161,
+  "lat": -12.1353829,
+  "lon": -77.0190255
+},
+{
+  "type": "node",
+  "id": 1418826163,
+  "lat": -12.1595233,
+  "lon": -77.0189244
+},
+{
+  "type": "node",
+  "id": 1418826167,
+  "lat": -12.1247787,
+  "lon": -77.0242396
+},
+{
+  "type": "node",
+  "id": 1418826168,
+  "lat": -12.1289579,
+  "lon": -77.0229339
+},
+{
+  "type": "node",
+  "id": 1418826169,
+  "lat": -12.1529607,
+  "lon": -77.0196944
+},
+{
+  "type": "node",
+  "id": 1418826350,
+  "lat": -12.1686435,
+  "lon": -77.0186235
+},
+{
+  "type": "node",
+  "id": 1418826351,
+  "lat": -12.1730247,
+  "lon": -77.0151099
+},
+{
+  "type": "node",
+  "id": 1418826600,
+  "lat": -12.0112957,
+  "lon": -77.0529446
+},
+{
+  "type": "node",
+  "id": 1418826601,
+  "lat": -12.0065285,
+  "lon": -77.0539793
+},
+{
+  "type": "node",
+  "id": 1418826603,
+  "lat": -11.9987456,
+  "lon": -77.0552032
+},
+{
+  "type": "node",
+  "id": 1418826604,
+  "lat": -12.0365329,
+  "lon": -77.0436359
+},
+{
+  "type": "node",
+  "id": 1418826605,
+  "lat": -12.0174523,
+  "lon": -77.0515435
+},
+{
+  "type": "node",
+  "id": 1418826608,
+  "lat": -12.0018372,
+  "lon": -77.0548151
+},
+{
+  "type": "node",
+  "id": 1418826609,
+  "lat": -12.0240526,
+  "lon": -77.0491082
+},
+{
+  "type": "node",
+  "id": 1418826610,
+  "lat": -12.0295698,
+  "lon": -77.0442306
+},
+{
+  "type": "node",
+  "id": 1839467977,
+  "lat": -12.1356584,
+  "lon": -77.0186093
+},
+{
+  "type": "node",
+  "id": 1844894703,
+  "lat": -12.0067537,
+  "lon": -77.0539821
+},
+{
+  "type": "node",
+  "id": 1870228314,
+  "lat": -12.0170649,
+  "lon": -77.0516884
+},
+{
+  "type": "node",
+  "id": 1870228394,
+  "lat": -12.0238095,
+  "lon": -77.0492655
+},
+{
+  "type": "node",
+  "id": 1870228449,
+  "lat": -12.0292741,
+  "lon": -77.0443275
+},
+{
+  "type": "node",
+  "id": 1870265399,
+  "lat": -11.9946818,
+  "lon": -77.0561991
+},
+{
+  "type": "node",
+  "id": 1870265400,
+  "lat": -11.9951961,
+  "lon": -77.0557263
+},
+{
+  "type": "node",
+  "id": 1870265496,
+  "lat": -12.0021281,
+  "lon": -77.0547115
+},
+{
+  "type": "node",
+  "id": 1870265499,
+  "lat": -12.0021319,
+  "lon": -77.0548232
+},
+{
+  "type": "node",
+  "id": 1870265557,
+  "lat": -12.0060392,
+  "lon": -77.0540083
+},
+{
+  "type": "node",
+  "id": 1870310451,
+  "lat": -11.9896535,
+  "lon": -77.0569738
+},
+{
+  "type": "node",
+  "id": 2832742966,
+  "lat": -12.0461732,
+  "lon": -77.0378627
+},
+{
+  "type": "node",
+  "id": 3967025032,
+  "lat": -12.1202899,
+  "lon": -77.0255455
+},
+{
+  "type": "node",
+  "id": 3968489045,
+  "lat": -12.1142397,
+  "lon": -77.0260500
+},
+{
+  "type": "node",
+  "id": 4003468836,
+  "lat": -12.0901697,
+  "lon": -77.0230503
+},
+{
+  "type": "node",
+  "id": 4004911900,
+  "lat": -11.9828208,
+  "lon": -77.0586948
+},
+{
+  "type": "node",
+  "id": 4004911902,
+  "lat": -11.9828031,
+  "lon": -77.0586082
+},
+{
+  "type": "node",
+  "id": 4004911905,
+  "lat": -11.9827821,
+  "lon": -77.0585063
+},
+{
+  "type": "node",
+  "id": 4124946852,
+  "lat": -12.0469966,
+  "lon": -77.0427815
+},
+{
+  "type": "node",
+  "id": 4286870892,
+  "lat": -12.0465584,
+  "lon": -77.0372210
+},
+{
+  "type": "node",
+  "id": 4332949151,
+  "lat": -12.0692900,
+  "lon": -77.0319139
+},
+{
+  "type": "node",
+  "id": 4337278590,
+  "lat": -12.1259459,
+  "lon": -77.0239946
+},
+{
+  "type": "node",
+  "id": 4347696119,
+  "lat": -12.0571283,
+  "lon": -77.0361775
+},
+{
+  "type": "node",
+  "id": 4347696120,
+  "lat": -12.0570784,
+  "lon": -77.0359264
+},
+{
+  "type": "node",
+  "id": 4347696121,
+  "lat": -12.0586559,
+  "lon": -77.0360389
+},
+{
+  "type": "node",
+  "id": 4347696122,
+  "lat": -12.0583888,
+  "lon": -77.0357748
+},
+{
+  "type": "node",
+  "id": 4437276881,
+  "lat": -11.9895485,
+  "lon": -77.0570156
+},
+{
+  "type": "node",
+  "id": 4437278970,
+  "lat": -11.9948804,
+  "lon": -77.0559897
+},
+{
+  "type": "node",
+  "id": 4437301583,
+  "lat": -12.0576070,
+  "lon": -77.0417893
+},
+{
+  "type": "node",
+  "id": 4437310150,
+  "lat": -12.1026563,
+  "lon": -77.0273261
+},
+{
+  "type": "node",
+  "id": 4437312807,
+  "lat": -12.1132067,
+  "lon": -77.0259753
+},
+{
+  "type": "node",
+  "id": 4437314087,
+  "lat": -12.1189574,
+  "lon": -77.0259296
+},
+{
+  "type": "node",
+  "id": 4437314551,
+  "lat": -12.1251887,
+  "lon": -77.0241960
+},
+{
+  "type": "node",
+  "id": 4437315127,
+  "lat": -12.1293792,
+  "lon": -77.0228415
+},
+{
+  "type": "node",
+  "id": 4437323988,
+  "lat": -12.0966099,
+  "lon": -77.0249873
+},
+{
+  "type": "node",
+  "id": 4682625630,
+  "lat": -11.9805427,
+  "lon": -77.0593110
+},
+{
+  "type": "node",
+  "id": 4682629992,
+  "lat": -11.9827434,
+  "lon": -77.0586044
+},
+{
+  "type": "node",
+  "id": 4689673089,
+  "lat": -12.0484793,
+  "lon": -77.0340358
+},
+{
+  "type": "node",
+  "id": 4784023022,
+  "lat": -12.1401574,
+  "lon": -77.0177904
+},
+{
+  "type": "node",
+  "id": 4876522816,
+  "lat": -12.1359400,
+  "lon": -77.0186746
+},
+{
+  "type": "node",
+  "id": 4920824023,
+  "lat": -11.9983247,
+  "lon": -77.0553164
+},
+{
+  "type": "node",
+  "id": 5343737181,
+  "lat": -12.1779592,
+  "lon": -77.0107297
+},
+{
+  "type": "node",
+  "id": 5343737182,
+  "lat": -12.1798941,
+  "lon": -77.0092127
+},
+{
+  "type": "node",
+  "id": 6086649483,
+  "lat": -12.0485338,
+  "lon": -77.0340162
+},
+{
+  "type": "node",
+  "id": 6086649484,
+  "lat": -12.0492728,
+  "lon": -77.0327324
+},
+{
+  "type": "node",
+  "id": 6137568537,
+  "lat": -12.0572399,
+  "lon": -77.0362345
+},
+{
+  "type": "node",
+  "id": 6137568538,
+  "lat": -12.0572141,
+  "lon": -77.0358188
+},
+{
+  "type": "node",
+  "id": 6137705476,
+  "lat": -12.0683174,
+  "lon": -77.0321839
+},
+{
+  "type": "node",
+  "id": 6137705480,
+  "lat": -12.0779587,
+  "lon": -77.0284338
+},
+{
+  "type": "node",
+  "id": 6137705481,
+  "lat": -12.0757318,
+  "lon": -77.0293151
+},
+{
+  "type": "node",
+  "id": 6137979049,
+  "lat": -11.9983190,
+  "lon": -77.0552006
+},
+{
+  "type": "node",
+  "id": 6137979050,
+  "lat": -12.0357996,
+  "lon": -77.0436450
+},
+{
+  "type": "node",
+  "id": 6137979051,
+  "lat": -12.0357935,
+  "lon": -77.0437661
+},
+{
+  "type": "node",
+  "id": 6138004922,
+  "lat": -12.0437014,
+  "lon": -77.0420046
+},
+{
+  "type": "node",
+  "id": 6138004923,
+  "lat": -12.0436443,
+  "lon": -77.0419598
+},
+{
+  "type": "node",
+  "id": 6138042694,
+  "lat": -12.0465700,
+  "lon": -77.0372441
+},
+{
+  "type": "node",
+  "id": 6138042722,
+  "lat": -12.0461140,
+  "lon": -77.0378801
+},
+{
+  "type": "node",
+  "id": 6138081077,
+  "lat": -12.0170503,
+  "lon": -77.0515771
+},
+{
+  "type": "node",
+  "id": 6138101562,
+  "lat": -12.0239096,
+  "lon": -77.0493417
+},
+{
+  "type": "node",
+  "id": 6138102094,
+  "lat": -12.0113904,
+  "lon": -77.0528652
+},
+{
+  "type": "node",
+  "id": 6138102109,
+  "lat": -12.0114065,
+  "lon": -77.0529703
+},
+{
+  "type": "node",
+  "id": 6138122811,
+  "lat": -11.9946362,
+  "lon": -77.0560787
+},
+{
+  "type": "node",
+  "id": 6138142993,
+  "lat": -11.9805187,
+  "lon": -77.0593019
+},
+{
+  "type": "node",
+  "id": 6138142994,
+  "lat": -11.9804434,
+  "lon": -77.0589801
+},
+{
+  "type": "node",
+  "id": 6138143025,
+  "lat": -11.9804619,
+  "lon": -77.0590657
+},
+{
+  "type": "node",
+  "id": 6138143026,
+  "lat": -11.9804957,
+  "lon": -77.0592183
+},
+{
+  "type": "node",
+  "id": 6138165052,
+  "lat": -11.9818986,
+  "lon": -77.0590589
+},
+{
+  "type": "node",
+  "id": 6138169906,
+  "lat": -11.9816190,
+  "lon": -77.0586107
+},
+{
+  "type": "node",
+  "id": 6138169907,
+  "lat": -11.9811397,
+  "lon": -77.0587299
+},
+{
+  "type": "node",
+  "id": 6138183253,
+  "lat": -12.1406845,
+  "lon": -77.0177912
+},
+{
+  "type": "node",
+  "id": 6138183254,
+  "lat": -12.1395739,
+  "lon": -77.0177544
+},
+{
+  "type": "node",
+  "id": 6138183255,
+  "lat": -12.1401200,
+  "lon": -77.0177262
+},
+{
+  "type": "node",
+  "id": 6138183256,
+  "lat": -12.1411158,
+  "lon": -77.0177897
+},
+{
+  "type": "node",
+  "id": 6138207970,
+  "lat": -12.0522554,
+  "lon": -77.0328864
+},
+{
+  "type": "node",
+  "id": 6138207971,
+  "lat": -12.0523026,
+  "lon": -77.0328165
+},
+{
+  "type": "node",
+  "id": 6138230944,
+  "lat": -12.0818417,
+  "lon": -77.0267282
+},
+{
+  "type": "node",
+  "id": 6138266933,
+  "lat": -12.0962125,
+  "lon": -77.0247370
+},
+{
+  "type": "node",
+  "id": 6138266934,
+  "lat": -12.0966514,
+  "lon": -77.0250309
+},
+{
+  "type": "node",
+  "id": 6138270895,
+  "lat": -12.1022567,
+  "lon": -77.0271974
+},
+{
+  "type": "node",
+  "id": 6138274278,
+  "lat": -12.1128308,
+  "lon": -77.0259118
+},
+{
+  "type": "node",
+  "id": 6138279778,
+  "lat": -12.1185105,
+  "lon": -77.0259654
+},
+{
+  "type": "node",
+  "id": 6138285509,
+  "lat": -12.1355434,
+  "lon": -77.0191139
+},
+{
+  "type": "node",
+  "id": 6138285513,
+  "lat": -12.1363313,
+  "lon": -77.0186304
+},
+{
+  "type": "node",
+  "id": 6138285514,
+  "lat": -12.1358581,
+  "lon": -77.0183262
+},
+{
+  "type": "node",
+  "id": 6138923277,
+  "lat": -12.1488010,
+  "lon": -77.0202081
+},
+{
+  "type": "node",
+  "id": 6138923278,
+  "lat": -12.1485751,
+  "lon": -77.0201209
+},
+{
+  "type": "node",
+  "id": 6138923279,
+  "lat": -12.1528512,
+  "lon": -77.0197432
+},
+{
+  "type": "node",
+  "id": 6138923788,
+  "lat": -12.1591883,
+  "lon": -77.0189322
+},
+{
+  "type": "node",
+  "id": 6138923789,
+  "lat": -12.1595851,
+  "lon": -77.0189031
+},
+{
+  "type": "node",
+  "id": 6138923791,
+  "lat": -12.1599042,
+  "lon": -77.0189805
+},
+{
+  "type": "node",
+  "id": 6138936905,
+  "lat": -12.1686240,
+  "lon": -77.0185964
+},
+{
+  "type": "node",
+  "id": 6138936906,
+  "lat": -12.1686395,
+  "lon": -77.0186484
+},
+{
+  "type": "node",
+  "id": 6138936910,
+  "lat": -12.1729726,
+  "lon": -77.0152497
+},
+{
+  "type": "node",
+  "id": 6138936911,
+  "lat": -12.1730706,
+  "lon": -77.0150107
+},
+{
+  "type": "node",
+  "id": 6138936915,
+  "lat": -12.1783339,
+  "lon": -77.0105983
+},
+{
+  "type": "node",
+  "id": 6138936916,
+  "lat": -12.1791136,
+  "lon": -77.0098493
+},
+{
+  "type": "node",
+  "id": 6138936917,
+  "lat": -12.1798879,
+  "lon": -77.0090012
+},
+{
+  "type": "node",
+  "id": 6139325550,
+  "lat": -12.0525176,
+  "lon": -77.0422886
+},
+{
+  "type": "node",
+  "id": 6139325551,
+  "lat": -12.0525106,
+  "lon": -77.0421802
+},
+{
+  "type": "node",
+  "id": 6139325560,
+  "lat": -12.0571804,
+  "lon": -77.0418834
+},
+{
+  "type": "node",
+  "id": 6139352325,
+  "lat": -12.0587220,
+  "lon": -77.0360935
+},
+{
+  "type": "node",
+  "id": 6139352326,
+  "lat": -12.0586989,
+  "lon": -77.0356900
+},
+{
+  "type": "node",
+  "id": 6139380363,
+  "lat": -12.0584215,
+  "lon": -77.0358622
+},
+{
+  "type": "node",
+  "id": 6139541893,
+  "lat": -12.0884993,
+  "lon": -77.0241032
+},
+{
+  "type": "node",
+  "id": 6139562418,
+  "lat": -12.1198704,
+  "lon": -77.0257142
+},
+{
+  "type": "node",
+  "id": 6139562419,
+  "lat": -12.1179887,
+  "lon": -77.0260628
+},
+{
+  "type": "node",
+  "id": 6139692693,
+  "lat": -12.0513332,
+  "lon": -77.0423914
+},
+{
+  "type": "node",
+  "id": 6139692697,
+  "lat": -12.0458977,
+  "lon": -77.0427481
+},
+{
+  "type": "node",
+  "id": 6139692698,
+  "lat": -12.0470759,
+  "lon": -77.0427359
+},
+{
+  "type": "node",
+  "id": 9268078986,
+  "lat": -12.0455521,
+  "lon": -77.0428092
+},
+{
+  "type": "node",
+  "id": 9442845256,
+  "lat": -12.1529438,
+  "lon": -77.0196510
+},
+{
+  "type": "node",
+  "id": 10756643684,
+  "lat": -11.8976416,
+  "lon": -77.0381612
+},
+{
+  "type": "node",
+  "id": 10756643697,
+  "lat": -11.8976788,
+  "lon": -77.0380224
+},
+{
+  "type": "node",
+  "id": 11435095822,
+  "lat": -11.9832454,
+  "lon": -77.0583467
+},
+{
+  "type": "node",
+  "id": 11507265269,
+  "lat": -11.9469984,
+  "lon": -77.0605316
+},
+{
+  "type": "node",
+  "id": 13354549170,
+  "lat": -11.8969464,
+  "lon": -77.0376941
+},
+{
+  "type": "node",
+  "id": 13354596150,
+  "lat": -11.9624253,
+  "lon": -77.0623657
+},
+{
+  "type": "node",
+  "id": 13354596151,
+  "lat": -11.9627654,
+  "lon": -77.0623422
+},
+{
+  "type": "node",
+  "id": 13354596152,
+  "lat": -11.9631069,
+  "lon": -77.0623234
+},
+{
+  "type": "node",
+  "id": 13354596153,
+  "lat": -11.9547364,
+  "lon": -77.0598538
+},
+{
+  "type": "node",
+  "id": 13354596154,
+  "lat": -11.9547327,
+  "lon": -77.0599839
+},
+{
+  "type": "node",
+  "id": 13354596162,
+  "lat": -11.9548804,
+  "lon": -77.0599260
+},
+{
+  "type": "node",
+  "id": 13354596178,
+  "lat": -11.9467911,
+  "lon": -77.0604956
+},
+{
+  "type": "node",
+  "id": 13354596179,
+  "lat": -11.9473791,
+  "lon": -77.0605522
+},
+{
+  "type": "node",
+  "id": 13354596185,
+  "lat": -11.9355628,
+  "lon": -77.0566824
+},
+{
+  "type": "node",
+  "id": 13354596190,
+  "lat": -11.9352205,
+  "lon": -77.0564124
+},
+{
+  "type": "node",
+  "id": 13354596191,
+  "lat": -11.9351704,
+  "lon": -77.0565478
+},
+{
+  "type": "node",
+  "id": 13354596196,
+  "lat": -11.9158536,
+  "lon": -77.0482698
+},
+{
+  "type": "node",
+  "id": 13354596197,
+  "lat": -11.9156333,
+  "lon": -77.0480807
+},
+{
+  "type": "node",
+  "id": 13354596198,
+  "lat": -11.9155770,
+  "lon": -77.0481859
+},
+{
+  "type": "node",
+  "id": 13613341425,
+  "lat": -12.0522870,
+  "lon": -77.0328450
+},
+{
+  "type": "node",
+  "id": 14127500011,
+  "lat": -11.8960209,
+  "lon": -77.0374114
+},
+{
+  "type": "node",
+  "id": 14127500012,
+  "lat": -11.8960245,
+  "lon": -77.0373767
+},
+{
+  "type": "node",
+  "id": 14127500014,
+  "lat": -11.8961121,
+  "lon": -77.0373875
+},
+{
+  "type": "node",
+  "id": 14127500017,
+  "lat": -11.8964388,
+  "lon": -77.0374051
+},
+{
+  "type": "node",
+  "id": 14130246505,
+  "lat": -11.8959867,
+  "lon": -77.0372862
+},
+{
+  "type": "node",
+  "id": 14130246506,
+  "lat": -11.8952033,
+  "lon": -77.0370879
+},
+{
+  "type": "node",
+  "id": 14130246509,
+  "lat": -11.8954503,
+  "lon": -77.0371593
+},
+{
+  "type": "node",
+  "id": 14130246510,
+  "lat": -11.8956728,
+  "lon": -77.0372139
+},
+{
+  "type": "node",
+  "id": 14130246516,
+  "lat": -11.9155218,
+  "lon": -77.0480865
+},
+{
+  "type": "node",
+  "id": 14130246517,
+  "lat": -11.9155280,
+  "lon": -77.0480748
+},
+{
+  "type": "node",
+  "id": 14130246518,
+  "lat": -11.9155310,
+  "lon": -77.0481053
+},
+{
+  "type": "node",
+  "id": 14130246519,
+  "lat": -11.9162002,
+  "lon": -77.0483875
+},
+{
+  "type": "node",
+  "id": 14130246520,
+  "lat": -11.9351601,
+  "lon": -77.0564587
+},
+{
+  "type": "node",
+  "id": 14130246521,
+  "lat": -11.9351636,
+  "lon": -77.0564461
+},
+{
+  "type": "node",
+  "id": 14130246522,
+  "lat": -11.9351643,
+  "lon": -77.0564695
+},
+{
+  "type": "node",
+  "id": 14130246523,
+  "lat": -11.9357242,
+  "lon": -77.0568504
+},
+{
+  "type": "node",
+  "id": 14130246525,
+  "lat": -11.9466069,
+  "lon": -77.0605731
+},
+{
+  "type": "node",
+  "id": 14130246526,
+  "lat": -11.9466026,
+  "lon": -77.0605835
+},
+{
+  "type": "node",
+  "id": 14130246527,
+  "lat": -11.9466228,
+  "lon": -77.0605972
+},
+{
+  "type": "node",
+  "id": 14130246529,
+  "lat": -11.9467911,
+  "lon": -77.0606346
+},
+{
+  "type": "node",
+  "id": 14130246532,
+  "lat": -11.9551808,
+  "lon": -77.0598970
+},
+{
+  "type": "node",
+  "id": 14130246533,
+  "lat": -11.9551755,
+  "lon": -77.0599125
+},
+{
+  "type": "node",
+  "id": 14130246534,
+  "lat": -11.9551577,
+  "lon": -77.0599316
+},
+{
+  "type": "node",
+  "id": 14130289432,
+  "lat": -11.9627241,
+  "lon": -77.0623518
+},
+{
+  "type": "node",
+  "id": 14130289437,
+  "lat": -11.9627255,
+  "lon": -77.0623724
+},
+{
+  "type": "node",
+  "id": 14130289438,
+  "lat": -11.9622922,
+  "lon": -77.0624613
+},
+{
+  "type": "node",
+  "id": 14130289439,
+  "lat": -11.9622968,
+  "lon": -77.0624757
+},
+{
+  "type": "node",
+  "id": 14130289440,
+  "lat": -11.9626550,
+  "lon": -77.0623587
+},
+{
+  "type": "node",
+  "id": 14132552813,
+  "lat": -11.9810414,
+  "lon": -77.0592451
+},
+{
+  "type": "node",
+  "id": 14132552814,
+  "lat": -11.9814447,
+  "lon": -77.0591575
+},
+{
+  "type": "node",
+  "id": 14132552816,
+  "lat": -11.9806641,
+  "lon": -77.0588482
+},
+{
+  "type": "node",
+  "id": 14132552818,
+  "lat": -11.9826881,
+  "lon": -77.0585342
+},
+{
+  "type": "node",
+  "id": 14132552819,
+  "lat": -11.9827235,
+  "lon": -77.0583954
+},
+{
+  "type": "node",
+  "id": 14132552820,
+  "lat": -11.9827456,
+  "lon": -77.0584977
+},
+{
+  "type": "node",
+  "id": 14132552821,
+  "lat": -11.9827869,
+  "lon": -77.0587176
+},
+{
+  "type": "node",
+  "id": 14132552822,
+  "lat": -11.9808493,
+  "lon": -77.0589221
+},
+{
+  "type": "node",
+  "id": 14132552823,
+  "lat": -11.9809105,
+  "lon": -77.0591623
+},
+{
+  "type": "node",
+  "id": 14132552825,
+  "lat": -11.9805447,
+  "lon": -77.0591961
+},
+{
+  "type": "node",
+  "id": 14132552833,
+  "lat": -11.9815952,
+  "lon": -77.0589624
+},
+{
+  "type": "node",
+  "id": 14132552834,
+  "lat": -11.9808701,
+  "lon": -77.0591212
+},
+{
+  "type": "node",
+  "id": 14132552835,
+  "lat": -11.9821028,
+  "lon": -77.0588466
+},
+{
+  "type": "node",
+  "id": 14132552836,
+  "lat": -11.9811988,
+  "lon": -77.0590501
+},
+{
+  "type": "node",
+  "id": 14132552837,
+  "lat": -11.9806517,
+  "lon": -77.0589905
+},
+{
+  "type": "node",
+  "id": 14132552838,
+  "lat": -11.9809602,
+  "lon": -77.0589212
+},
+{
+  "type": "node",
+  "id": 14132552839,
+  "lat": -11.9813297,
+  "lon": -77.0588269
+},
+{
+  "type": "node",
+  "id": 14132552840,
+  "lat": -11.9817855,
+  "lon": -77.0587165
+},
+{
+  "type": "node",
+  "id": 14132552842,
+  "lat": -11.9830172,
+  "lon": -77.0587084
+},
+{
+  "type": "node",
+  "id": 14132552843,
+  "lat": -11.9829878,
+  "lon": -77.0585316
+},
+{
+  "type": "node",
+  "id": 14132552844,
+  "lat": -11.9832598,
+  "lon": -77.0584389
+},
+{
+  "type": "node",
+  "id": 14132552846,
+  "lat": -11.9818837,
+  "lon": -77.0585449
+},
+{
+  "type": "node",
+  "id": 14133940246,
+  "lat": -11.9893444,
+  "lon": -77.0569944
+},
+{
+  "type": "node",
+  "id": 14133940247,
+  "lat": -11.9893469,
+  "lon": -77.0569751
+},
+{
+  "type": "node",
+  "id": 14133940249,
+  "lat": -11.9901324,
+  "lon": -77.0571220
+},
+{
+  "type": "node",
+  "id": 14133940250,
+  "lat": -11.9901416,
+  "lon": -77.0570141
+},
+{
+  "type": "node",
+  "id": 14133940255,
+  "lat": -11.9944336,
+  "lon": -77.0562644
+},
+{
+  "type": "node",
+  "id": 14133940256,
+  "lat": -11.9944190,
+  "lon": -77.0562526
+},
+{
+  "type": "node",
+  "id": 14133940259,
+  "lat": -11.9952258,
+  "lon": -77.0558565
+},
+{
+  "type": "node",
+  "id": 14133940266,
+  "lat": -11.9989980,
+  "lon": -77.0552276
+},
+{
+  "type": "node",
+  "id": 14133940267,
+  "lat": -11.9989896,
+  "lon": -77.0551171
+},
+{
+  "type": "node",
+  "id": 14133940273,
+  "lat": -11.9980674,
+  "lon": -77.0552798
+},
+{
+  "type": "node",
+  "id": 14133940274,
+  "lat": -11.9980672,
+  "lon": -77.0552632
+},
+{
+  "type": "node",
+  "id": 14133940275,
+  "lat": -12.0017901,
+  "lon": -77.0548086
+},
+{
+  "type": "node",
+  "id": 14133940276,
+  "lat": -12.0017888,
+  "lon": -77.0548179
+},
+{
+  "type": "node",
+  "id": 14133940282,
+  "lat": -12.0067413,
+  "lon": -77.0538754
+},
+{
+  "type": "node",
+  "id": 14133940285,
+  "lat": -12.0025623,
+  "lon": -77.0546426
+},
+{
+  "type": "node",
+  "id": 14133940286,
+  "lat": -12.0025768,
+  "lon": -77.0547516
+},
+{
+  "type": "node",
+  "id": 14133945302,
+  "lat": -12.0113294,
+  "lon": -77.0529487
+},
+{
+  "type": "node",
+  "id": 14133945303,
+  "lat": -12.0113371,
+  "lon": -77.0529307
+},
+{
+  "type": "node",
+  "id": 14133945306,
+  "lat": -12.0120880,
+  "lon": -77.0528140
+},
+{
+  "type": "node",
+  "id": 14133945307,
+  "lat": -12.0120706,
+  "lon": -77.0527113
+},
+{
+  "type": "node",
+  "id": 14133945320,
+  "lat": -12.0177692,
+  "lon": -77.0514520
+},
+{
+  "type": "node",
+  "id": 14133945321,
+  "lat": -12.0177698,
+  "lon": -77.0514668
+},
+{
+  "type": "node",
+  "id": 14133945322,
+  "lat": -12.0175716,
+  "lon": -77.0514447
+},
+{
+  "type": "node",
+  "id": 14133945323,
+  "lat": -12.0176079,
+  "lon": -77.0515497
+},
+{
+  "type": "node",
+  "id": 14135155727,
+  "lat": -12.0246907,
+  "lon": -77.0483444
+},
+{
+  "type": "node",
+  "id": 14135155728,
+  "lat": -12.0246896,
+  "lon": -77.0483555
+},
+{
+  "type": "node",
+  "id": 14135155729,
+  "lat": -12.0237382,
+  "lon": -77.0494853
+},
+{
+  "type": "node",
+  "id": 14135155730,
+  "lat": -12.0237310,
+  "lon": -77.0494657
+},
+{
+  "type": "node",
+  "id": 14135155731,
+  "lat": -12.0241941,
+  "lon": -77.0488053
+},
+{
+  "type": "node",
+  "id": 14135155732,
+  "lat": -12.0243022,
+  "lon": -77.0488699
+},
+{
+  "type": "node",
+  "id": 14135155733,
+  "lat": -12.0245918,
+  "lon": -77.0485219
+},
+{
+  "type": "node",
+  "id": 14135155734,
+  "lat": -12.0244879,
+  "lon": -77.0484408
+},
+{
+  "type": "node",
+  "id": 14135155748,
+  "lat": -12.0299375,
+  "lon": -77.0442705
+},
+{
+  "type": "node",
+  "id": 14135155749,
+  "lat": -12.0299309,
+  "lon": -77.0441648
+},
+{
+  "type": "node",
+  "id": 14135155750,
+  "lat": -12.0291044,
+  "lon": -77.0442987
+},
+{
+  "type": "node",
+  "id": 14135155751,
+  "lat": -12.0291028,
+  "lon": -77.0442772
+},
+{
+  "type": "node",
+  "id": 14135155752,
+  "lat": -12.0300725,
+  "lon": -77.0442001
+},
+{
+  "type": "node",
+  "id": 14135155753,
+  "lat": -12.0300739,
+  "lon": -77.0442181
+},
+{
+  "type": "node",
+  "id": 14135155754,
+  "lat": -11.9804648,
+  "lon": -77.0589906
+},
+{
+  "type": "node",
+  "id": 14135155755,
+  "lat": -11.9804827,
+  "lon": -77.0589707
+},
+{
+  "type": "node",
+  "id": 14135155756,
+  "lat": -11.9805690,
+  "lon": -77.0592904
+},
+{
+  "type": "node",
+  "id": 14135763534,
+  "lat": -12.0356266,
+  "lon": -77.0437294
+},
+{
+  "type": "node",
+  "id": 14135763535,
+  "lat": -12.0356282,
+  "lon": -77.0437208
+},
+{
+  "type": "node",
+  "id": 14135763536,
+  "lat": -12.0369560,
+  "lon": -77.0436179
+},
+{
+  "type": "node",
+  "id": 14135763537,
+  "lat": -12.0369554,
+  "lon": -77.0436077
+},
+{
+  "type": "node",
+  "id": 14135763538,
+  "lat": -12.0363000,
+  "lon": -77.0437180
+},
+{
+  "type": "node",
+  "id": 14135763539,
+  "lat": -12.0363163,
+  "lon": -77.0435998
+},
+{
+  "type": "node",
+  "id": 14135763540,
+  "lat": -12.0367189,
+  "lon": -77.0435654
+},
+{
+  "type": "node",
+  "id": 14135763541,
+  "lat": -12.0366920,
+  "lon": -77.0436844
+},
+{
+  "type": "node",
+  "id": 14135763563,
+  "lat": -12.0439992,
+  "lon": -77.0415223
+},
+{
+  "type": "node",
+  "id": 14135763564,
+  "lat": -12.0442838,
+  "lon": -77.0410614
+},
+{
+  "type": "node",
+  "id": 14135763565,
+  "lat": -12.0442147,
+  "lon": -77.0410323
+},
+{
+  "type": "node",
+  "id": 14135763566,
+  "lat": -12.0439353,
+  "lon": -77.0414867
+},
+{
+  "type": "node",
+  "id": 14135763567,
+  "lat": -12.0435730,
+  "lon": -77.0421440
+},
+{
+  "type": "node",
+  "id": 14135763568,
+  "lat": -12.0435690,
+  "lon": -77.0421337
+},
+{
+  "type": "node",
+  "id": 14135763569,
+  "lat": -12.0443700,
+  "lon": -77.0408589
+},
+{
+  "type": "node",
+  "id": 14135763570,
+  "lat": -12.0443541,
+  "lon": -77.0408609
+},
+{
+  "type": "node",
+  "id": 14135763577,
+  "lat": -12.0462338,
+  "lon": -77.0377520
+},
+{
+  "type": "node",
+  "id": 14135763578,
+  "lat": -12.0462240,
+  "lon": -77.0377572
+},
+{
+  "type": "node",
+  "id": 14135763582,
+  "lat": -12.0464852,
+  "lon": -77.0373473
+},
+{
+  "type": "node",
+  "id": 14135763583,
+  "lat": -12.0464801,
+  "lon": -77.0373356
+},
+{
+  "type": "node",
+  "id": 14135763593,
+  "lat": -12.0483992,
+  "lon": -77.0341763
+},
+{
+  "type": "node",
+  "id": 14135763594,
+  "lat": -12.0483984,
+  "lon": -77.0341693
+},
+{
+  "type": "node",
+  "id": 14135808317,
+  "lat": -12.0469905,
+  "lon": -77.0426787
+},
+{
+  "type": "node",
+  "id": 14135808318,
+  "lat": -12.0458972,
+  "lon": -77.0428598
+},
+{
+  "type": "node",
+  "id": 14135808323,
+  "lat": -12.0470584,
+  "lon": -77.0427154
+},
+{
+  "type": "node",
+  "id": 14135808324,
+  "lat": -12.0470572,
+  "lon": -77.0427245
+},
+{
+  "type": "node",
+  "id": 14135808325,
+  "lat": -12.0457005,
+  "lon": -77.0428116
+},
+{
+  "type": "node",
+  "id": 14135808326,
+  "lat": -12.0456832,
+  "lon": -77.0428001
+},
+{
+  "type": "node",
+  "id": 14135808336,
+  "lat": -12.0578569,
+  "lon": -77.0417719
+},
+{
+  "type": "node",
+  "id": 14135808337,
+  "lat": -12.0578430,
+  "lon": -77.0417873
+},
+{
+  "type": "node",
+  "id": 14135808338,
+  "lat": -12.0564503,
+  "lon": -77.0418787
+},
+{
+  "type": "node",
+  "id": 14135808339,
+  "lat": -12.0564384,
+  "lon": -77.0418921
+},
+{
+  "type": "node",
+  "id": 14135809702,
+  "lat": -12.0494518,
+  "lon": -77.0324929
+},
+{
+  "type": "node",
+  "id": 14135809703,
+  "lat": -12.0494376,
+  "lon": -77.0324985
+},
+{
+  "type": "node",
+  "id": 14135809705,
+  "lat": -12.0524605,
+  "lon": -77.0329725
+},
+{
+  "type": "node",
+  "id": 14135809706,
+  "lat": -12.0524510,
+  "lon": -77.0329747
+},
+{
+  "type": "node",
+  "id": 14138502394,
+  "lat": -12.0689128,
+  "lon": -77.0319992
+},
+{
+  "type": "node",
+  "id": 14138502395,
+  "lat": -12.0678489,
+  "lon": -77.0323591
+},
+{
+  "type": "node",
+  "id": 14138502396,
+  "lat": -12.0697184,
+  "lon": -77.0317535
+},
+{
+  "type": "node",
+  "id": 14138516708,
+  "lat": -12.0766539,
+  "lon": -77.0289730
+},
+{
+  "type": "node",
+  "id": 14138516710,
+  "lat": -12.0689166,
+  "lon": -77.0320086
+},
+{
+  "type": "node",
+  "id": 14138516721,
+  "lat": -12.0689091,
+  "lon": -77.0320091
+},
+{
+  "type": "node",
+  "id": 14138516723,
+  "lat": -12.0766655,
+  "lon": -77.0289692
+},
+{
+  "type": "node",
+  "id": 14138516724,
+  "lat": -12.0766601,
+  "lon": -77.0289636
+},
+{
+  "type": "node",
+  "id": 14138516729,
+  "lat": -12.0770411,
+  "lon": -77.0288047
+},
+{
+  "type": "node",
+  "id": 14138516731,
+  "lat": -12.0770281,
+  "lon": -77.0288063
+},
+{
+  "type": "node",
+  "id": 14138516732,
+  "lat": -12.0770299,
+  "lon": -77.0288002
+},
+{
+  "type": "node",
+  "id": 14141234698,
+  "lat": -12.0822880,
+  "lon": -77.0266288
+},
+{
+  "type": "node",
+  "id": 14141237335,
+  "lat": -12.0834531,
+  "lon": -77.0261824
+},
+{
+  "type": "node",
+  "id": 14141237336,
+  "lat": -12.0830030,
+  "lon": -77.0263545
+},
+{
+  "type": "node",
+  "id": 14141237337,
+  "lat": -12.0813814,
+  "lon": -77.0269262
+},
+{
+  "type": "node",
+  "id": 14141237338,
+  "lat": -12.0822970,
+  "lon": -77.0266417
+},
+{
+  "type": "node",
+  "id": 14141237339,
+  "lat": -12.0822987,
+  "lon": -77.0266390
+},
+{
+  "type": "node",
+  "id": 14141237395,
+  "lat": -12.0906219,
+  "lon": -77.0228406
+},
+{
+  "type": "node",
+  "id": 14141237405,
+  "lat": -12.0906261,
+  "lon": -77.0228574
+},
+{
+  "type": "node",
+  "id": 14141237406,
+  "lat": -12.0906276,
+  "lon": -77.0228541
+},
+{
+  "type": "node",
+  "id": 14141237408,
+  "lat": -12.0893079,
+  "lon": -77.0235405
+},
+{
+  "type": "node",
+  "id": 14141237411,
+  "lat": -12.0893147,
+  "lon": -77.0235431
+},
+{
+  "type": "node",
+  "id": 14141237412,
+  "lat": -12.0893153,
+  "lon": -77.0235468
+},
+{
+  "type": "node",
+  "id": 14143484659,
+  "lat": -12.1026768,
+  "lon": -77.0272914
+},
+{
+  "type": "node",
+  "id": 14143484669,
+  "lat": -12.1026862,
+  "lon": -77.0273065
+},
+{
+  "type": "node",
+  "id": 14143484670,
+  "lat": -12.1026932,
+  "lon": -77.0273148
+},
+{
+  "type": "node",
+  "id": 14143484694,
+  "lat": -12.1017355,
+  "lon": -77.0270930
+},
+{
+  "type": "node",
+  "id": 14143484696,
+  "lat": -12.1034819,
+  "lon": -77.0274282
+},
+{
+  "type": "node",
+  "id": 14143484697,
+  "lat": -12.1039640,
+  "lon": -77.0274397
+},
+{
+  "type": "node",
+  "id": 14143502907,
+  "lat": -12.0944423,
+  "lon": -77.0239454
+},
+{
+  "type": "node",
+  "id": 14143502908,
+  "lat": -12.0945035,
+  "lon": -77.0240005
+},
+{
+  "type": "node",
+  "id": 14143502909,
+  "lat": -12.0944805,
+  "lon": -77.0239762
+},
+{
+  "type": "node",
+  "id": 14143502920,
+  "lat": -12.0934011,
+  "lon": -77.0234884
+},
+{
+  "type": "node",
+  "id": 14143502930,
+  "lat": -12.0948706,
+  "lon": -77.0241852
+},
+{
+  "type": "node",
+  "id": 14143502931,
+  "lat": -12.0948575,
+  "lon": -77.0241496
+},
+{
+  "type": "node",
+  "id": 14143502932,
+  "lat": -12.0948537,
+  "lon": -77.0241344
+},
+{
+  "type": "node",
+  "id": 14143502937,
+  "lat": -12.0957313,
+  "lon": -77.0245066
+},
+{
+  "type": "node",
+  "id": 14143502953,
+  "lat": -12.0953050,
+  "lon": -77.0243054
+},
+{
+  "type": "node",
+  "id": 14143502954,
+  "lat": -12.0940757,
+  "lon": -77.0237245
+},
+{
+  "type": "node",
+  "id": 14143502959,
+  "lat": -12.0966401,
+  "lon": -77.0250138
+},
+{
+  "type": "node",
+  "id": 14143502968,
+  "lat": -12.0966483,
+  "lon": -77.0249865
+},
+{
+  "type": "node",
+  "id": 14143502969,
+  "lat": -12.0966530,
+  "lon": -77.0249747
+},
+{
+  "type": "node",
+  "id": 14143502977,
+  "lat": -12.0968898,
+  "lon": -77.0250638
+},
+{
+  "type": "node",
+  "id": 14143502978,
+  "lat": -12.0968985,
+  "lon": -77.0250720
+},
+{
+  "type": "node",
+  "id": 14143502980,
+  "lat": -12.0969057,
+  "lon": -77.0250865
+},
+{
+  "type": "node",
+  "id": 14143502987,
+  "lat": -12.0973061,
+  "lon": -77.0253556
+},
+{
+  "type": "node",
+  "id": 14143502988,
+  "lat": -12.0978492,
+  "lon": -77.0256010
+},
+{
+  "type": "node",
+  "id": 14152588711,
+  "lat": -12.1084634,
+  "lon": -77.0264533
+},
+{
+  "type": "node",
+  "id": 14152588712,
+  "lat": -12.1085005,
+  "lon": -77.0264484
+},
+{
+  "type": "node",
+  "id": 14152588713,
+  "lat": -12.1085065,
+  "lon": -77.0264508
+},
+{
+  "type": "node",
+  "id": 14152588718,
+  "lat": -12.1080232,
+  "lon": -77.0266102
+},
+{
+  "type": "node",
+  "id": 14152588719,
+  "lat": -12.1092020,
+  "lon": -77.0263254
+},
+{
+  "type": "node",
+  "id": 14152588720,
+  "lat": -12.1084776,
+  "lon": -77.0264514
+},
+{
+  "type": "node",
+  "id": 14152637639,
+  "lat": -12.1133134,
+  "lon": -77.0259375
+},
+{
+  "type": "node",
+  "id": 14152637640,
+  "lat": -12.1133293,
+  "lon": -77.0259511
+},
+{
+  "type": "node",
+  "id": 14152637642,
+  "lat": -12.1132528,
+  "lon": -77.0259706
+},
+{
+  "type": "node",
+  "id": 14152637657,
+  "lat": -12.1123315,
+  "lon": -77.0259381
+},
+{
+  "type": "node",
+  "id": 14152637663,
+  "lat": -12.1147123,
+  "lon": -77.0260828
+},
+{
+  "type": "node",
+  "id": 14152687849,
+  "lat": -12.1189685,
+  "lon": -77.0259373
+},
+{
+  "type": "node",
+  "id": 14152687850,
+  "lat": -12.1189773,
+  "lon": -77.0259410
+},
+{
+  "type": "node",
+  "id": 14152687873,
+  "lat": -12.1189543,
+  "lon": -77.0259295
+},
+{
+  "type": "node",
+  "id": 14158183570,
+  "lat": -12.1252093,
+  "lon": -77.0241794
+},
+{
+  "type": "node",
+  "id": 14158183571,
+  "lat": -12.1252448,
+  "lon": -77.0241971
+},
+{
+  "type": "node",
+  "id": 14158183572,
+  "lat": -12.1252547,
+  "lon": -77.0242033
+},
+{
+  "type": "node",
+  "id": 14158183578,
+  "lat": -12.1242940,
+  "lon": -77.0243605
+},
+{
+  "type": "node",
+  "id": 14158183585,
+  "lat": -12.1264221,
+  "lon": -77.0238407
+},
+{
+  "type": "node",
+  "id": 14158393239,
+  "lat": -12.1284458,
+  "lon": -77.0230925
+},
+{
+  "type": "node",
+  "id": 14158393248,
+  "lat": -12.1294484,
+  "lon": -77.0228252
+},
+{
+  "type": "node",
+  "id": 14158393249,
+  "lat": -12.1294578,
+  "lon": -77.0228299
+},
+{
+  "type": "node",
+  "id": 14158393253,
+  "lat": -12.1294197,
+  "lon": -77.0228239
+},
+{
+  "type": "node",
+  "id": 14158393254,
+  "lat": -12.1302023,
+  "lon": -77.0226128
+},
+{
+  "type": "node",
+  "id": 14158393255,
+  "lat": -12.1306818,
+  "lon": -77.0224568
+},
+{
+  "type": "node",
+  "id": 14158697408,
+  "lat": -12.0510952,
+  "lon": -77.0423486
+},
+{
+  "type": "node",
+  "id": 14158697409,
+  "lat": -12.0510938,
+  "lon": -77.0423394
+},
+{
+  "type": "node",
+  "id": 14158697410,
+  "lat": -12.0527759,
+  "lon": -77.0422076
+},
+{
+  "type": "node",
+  "id": 14158697411,
+  "lat": -12.0527806,
+  "lon": -77.0422123
+},
+{
+  "type": "node",
+  "id": 14158706230,
+  "lat": -12.1360847,
+  "lon": -77.0188218
+},
+{
+  "type": "node",
+  "id": 14158706242,
+  "lat": -12.1358537,
+  "lon": -77.0183376
+},
+{
+  "type": "node",
+  "id": 14158706243,
+  "lat": -12.1358608,
+  "lon": -77.0183338
+},
+{
+  "type": "node",
+  "id": 14158706244,
+  "lat": -12.1363300,
+  "lon": -77.0186434
+},
+{
+  "type": "node",
+  "id": 14158706245,
+  "lat": -12.1363170,
+  "lon": -77.0186378
+},
+{
+  "type": "node",
+  "id": 14158735550,
+  "lat": -12.1414379,
+  "lon": -77.0177881
+},
+{
+  "type": "node",
+  "id": 14158735551,
+  "lat": -12.1414469,
+  "lon": -77.0177992
+},
+{
+  "type": "node",
+  "id": 14158735552,
+  "lat": -12.1393055,
+  "lon": -77.0178094
+},
+{
+  "type": "node",
+  "id": 14158735553,
+  "lat": -12.1392973,
+  "lon": -77.0178003
+},
+{
+  "type": "node",
+  "id": 14158740857,
+  "lat": -12.1491462,
+  "lon": -77.0202282
+},
+{
+  "type": "node",
+  "id": 14158740858,
+  "lat": -12.1483711,
+  "lon": -77.0201392
+},
+{
+  "type": "node",
+  "id": 14158740859,
+  "lat": -12.1483765,
+  "lon": -77.0201478
+},
+{
+  "type": "node",
+  "id": 14161524946,
+  "lat": -12.1534036,
+  "lon": -77.0196338
+},
+{
+  "type": "node",
+  "id": 14161524947,
+  "lat": -12.1534099,
+  "lon": -77.0196428
+},
+{
+  "type": "node",
+  "id": 14161524948,
+  "lat": -12.1527499,
+  "lon": -77.0196784
+},
+{
+  "type": "node",
+  "id": 14161524949,
+  "lat": -12.1530370,
+  "lon": -77.0197171
+},
+{
+  "type": "node",
+  "id": 14161554545,
+  "lat": -12.1598834,
+  "lon": -77.0189778
+},
+{
+  "type": "node",
+  "id": 14161554546,
+  "lat": -12.1598935,
+  "lon": -77.0189858
+},
+{
+  "type": "node",
+  "id": 14161554560,
+  "lat": -12.1735063,
+  "lon": -77.0147075
+},
+{
+  "type": "node",
+  "id": 14161554561,
+  "lat": -12.1735205,
+  "lon": -77.0147075
+},
+{
+  "type": "node",
+  "id": 14161617019,
+  "lat": -12.1777678,
+  "lon": -77.0109015
+},
+{
+  "type": "node",
+  "id": 14161617021,
+  "lat": -12.1782065,
+  "lon": -77.0104994
+},
+{
+  "type": "node",
+  "id": 14161617026,
+  "lat": -12.1788608,
+  "lon": -77.0100180
+},
+{
+  "type": "node",
+  "id": 14161617027,
+  "lat": -12.1788554,
+  "lon": -77.0100227
+},
+{
+  "type": "node",
+  "id": 1278915817,
+  "lat": -12.0685302,
+  "lon": -77.0321386,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Estadio Nacional",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17631553",
+    "wikipedia": "es:Estadio Nacional (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418820348,
+  "lat": -12.0522011,
+  "lon": -77.0422599,
+  "tags": {
+    "alt_name": "Estación El Peruano",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Quilca",
+    "name:es": "Estación Quilca",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17627948",
+    "wikipedia": "es:Quilca (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418822748,
+  "lat": -12.0456652,
+  "lon": -77.0428116,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación 2 de Mayo",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17619727",
+    "wikipedia": "es:2 de Mayo (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418822755,
+  "lat": -12.0492947,
+  "lon": -77.0327708,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Jirón de la Unión hacia el Norte",
+    "name:es": "Estación Jirón de la Unión",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q28729486",
+    "wikipedia": "en:Jirón de la Unión (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418822756,
+  "lat": -12.0436100,
+  "lon": -77.0421035,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Ramón Castilla",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17628168",
+    "wikipedia": "es:Ramón Castilla (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418823155,
+  "lat": -12.0577299,
+  "lon": -77.0359791,
+  "tags": {
+    "addr:city": "Cercado de Lima",
+    "addr:housenumber": "170",
+    "addr:postcode": "15001",
+    "addr:street": "Avenida Paseo de la República",
+    "amenity": "bus_station",
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "description": "Estación central de autobuses del Metropolitano.",
+    "ele": "70",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "level": "-1",
+    "name": "Estación Central",
+    "network": "Metropolitano",
+    "note": "Detallando con exactitud según http://www.skyscrapercity.com/showthread.php?t=400225&page=6",
+    "operator": "Municipalidad Metropolitana de Lima",
+    "public_transport": "station",
+    "ref": "EC",
+    "shelter": "yes",
+    "start_date": "2009",
+    "toilets:wheelchair": "yes",
+    "website": "http://www.metropolitano.com/",
+    "wheelchair": "yes",
+    "wheelchair:description": "Muy bien las ramapas. Baño no independiente asi que si necesitas ayuda toca entrar a cualquiera de los baños que usan las personas sin impedimento fisico.",
+    "wikidata": "Q5841462",
+    "wikipedia": "es:Estación Central (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418824475,
+  "lat": -12.0824136,
+  "lon": -77.0265799,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Canadá",
+    "name:es": "Estación Canadá",
+    "public_transport": "station",
+    "shelter": "yes",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17623996",
+    "wikipedia": "es:Canadá (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418824477,
+  "lat": -12.0761016,
+  "lon": -77.0292237,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación México",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17623175"
+  }
+},
+{
+  "type": "node",
+  "id": 1418824478,
+  "lat": -12.0893542,
+  "lon": -77.0235184,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Javier Prado",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17635241",
+    "wikipedia": "es:Javier Prado (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826159,
+  "lat": -12.1484921,
+  "lon": -77.0201384,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Bulevar",
+    "name:en": "Bulevar Station",
+    "name:fr": "Station Bulevar",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17623186",
+    "wikipedia": "es:Bulevar (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826163,
+  "lat": -12.1595233,
+  "lon": -77.0189244,
+  "tags": {
+    "amenity": "bus_station",
+    "bench": "yes",
+    "bus": "yes",
+    "name": "Estación Escuela Militar",
+    "network": "Metropolitano",
+    "operator": "Municipalidad Metropolitana de Lima",
+    "public_transport": "station",
+    "wheelchair": "yes",
+    "wikidata": "Q17630950",
+    "wikipedia": "es:Escuela Militar (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826169,
+  "lat": -12.1529607,
+  "lon": -77.0196944,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Estadio Unión",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17631580",
+    "wikipedia": "es:Estadio Unión (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826350,
+  "lat": -12.1686435,
+  "lon": -77.0186235,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Terán",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17631314",
+    "wikipedia": "es:Terán (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826351,
+  "lat": -12.1730247,
+  "lon": -77.0151099,
+  "tags": {
+    "amenity": "bus_station",
+    "bench": "yes",
+    "bus": "yes",
+    "name": "Estación Rosario de Villa",
+    "name:en": "Rosario de Villa Station",
+    "network": "Metropolitano",
+    "old_name": "Estación Plaza Lima Sur",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17625435",
+    "wikipedia": "es:Rosario de Villa (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826600,
+  "lat": -12.0112957,
+  "lon": -77.0529446,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación El Milagro",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17630032",
+    "wikipedia": "es:El Milagro (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826601,
+  "lat": -12.0065285,
+  "lon": -77.0539793,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Tomas Valle",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17631678",
+    "wikipedia": "es:Tomás Valle (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826603,
+  "lat": -11.9987456,
+  "lon": -77.0552032,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Independencia",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17634653",
+    "wikipedia": "es:Independencia (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826604,
+  "lat": -12.0365329,
+  "lon": -77.0436359,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Caquetá",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17624151"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826605,
+  "lat": -12.0174523,
+  "lon": -77.0515435,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Honorio Delgado",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17633860",
+    "wikipedia": "es:Honorio Delgado (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826608,
+  "lat": -12.0018372,
+  "lon": -77.0548151,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Los Jazmines",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "shelter": "yes",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17620321",
+    "wikipedia": "es:Los Jazmines (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826609,
+  "lat": -12.0240526,
+  "lon": -77.0491082,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación UNI",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17632249"
+  }
+},
+{
+  "type": "node",
+  "id": 1418826610,
+  "lat": -12.0295698,
+  "lon": -77.0442306,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Parque del Trabajo",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17624515",
+    "wikipedia": "es:Parque del Trabajo (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 1846396663,
+  "lat": -12.0240272,
+  "lon": -77.1336786,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Paradero linea 129",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 2832742966,
+  "lat": -12.0461732,
+  "lon": -77.0378627,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Tacna hacia el Norte",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17630964",
+    "wikipedia": "en:Tacna (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 2833979844,
+  "lat": -11.9849547,
+  "lon": -77.0067756,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Próceres de la Independencia",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "San Carlos",
+    "name:en": "San Carlos",
+    "name:fr": "San Carlos",
+    "name:it": "San Carlos",
+    "name:pt": "San Carlos",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266567",
+    "wikipedia": "es:San Carlos (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 2833979885,
+  "lat": -11.9747322,
+  "lon": -77.0001297,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Fernando Wiese",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "San Martín",
+    "name:en": "San Martín",
+    "name:fr": "San Martín",
+    "name:it": "San Martín",
+    "name:pt": "San Martín",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266566",
+    "wikipedia": "es:San Martín (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 2987136566,
+  "lat": -12.0170930,
+  "lon": -76.8934170,
+  "tags": {
+    "name": "Santa Clara",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3505148693,
+  "lat": -12.0723671,
+  "lon": -77.0028335,
+  "tags": {
+    "addr:housenumber": "2090",
+    "addr:street": "Avenida Nicolas Arriola",
+    "addr:street:corner": "Avenida San Luis",
+    "contact:phone": "+51 1 7198739",
+    "name": "Expreso Molina Union",
+    "public_transport": "station",
+    "shop": "ticket"
+  }
+},
+{
+  "type": "node",
+  "id": 4181097404,
+  "lat": -12.0985614,
+  "lon": -77.0326425,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación de Autobuses República de Colombia",
+    "name:es": "Estación de Autobuses República de Colombia",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4205771919,
+  "lat": -12.0708202,
+  "lon": -77.0309633,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Transporte tunesa",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4214598769,
+  "lat": -12.0652802,
+  "lon": -77.0123842,
+  "tags": {
+    "addr:city": "La Victoria",
+    "addr:street": "Avenida Aviación",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Gamarra",
+    "name:en": "Gamarra",
+    "name:fr": "Gamarra",
+    "name:it": "Gamarra",
+    "name:pt": "Gamarra",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "toilets:wheelchair": "no",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wheelchair:description": "Es usado por los alimentadores del metropolitano y otros. Se supone que el 10% es diseñado para silla de ruedas. No te quedes esperando. Solo le puse naranja porque espero algún día si sea así.",
+    "wikidata": "Q5808798",
+    "wikipedia": "es:Gamarra (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 4286870892,
+  "lat": -12.0465584,
+  "lon": -77.0372210,
+  "tags": {
+    "addr:street": "Emancipación",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Tacna hacia el Sur",
+    "network": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17630964"
+  }
+},
+{
+  "type": "node",
+  "id": 4328135941,
+  "lat": -12.0583280,
+  "lon": -77.0311714,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "PeruBus",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4356803421,
+  "lat": -12.0621044,
+  "lon": -77.0278857,
+  "tags": {
+    "addr:city": "Lima",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Express Internacional Palomino",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG."
+  }
+},
+{
+  "type": "node",
+  "id": 4360441492,
+  "lat": -12.0400186,
+  "lon": -77.0986095,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "REYNOSO-TACNA Paradero Inicial",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4365132621,
+  "lat": -12.0634859,
+  "lon": -76.9960831,
+  "tags": {
+    "addr:city": "Ate",
+    "addr:housenumber": "1301",
+    "addr:street": "Avenida Nicolás de Ayllón",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Turismo Raraz",
+    "phone": "+51 1 3260223",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico por KG 2016.",
+    "website": "https://turismoraraz.com.pe/"
+  }
+},
+{
+  "type": "node",
+  "id": 4437276881,
+  "lat": -11.9895485,
+  "lon": -77.0570156,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Izaguirre",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17635130",
+    "wikipedia": "es:Izaguirre (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437278970,
+  "lat": -11.9948804,
+  "lon": -77.0559897,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Pacífico",
+    "name:es": "Estación Pacífico",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17624251",
+    "wikipedia": "es:Pacífico (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437301583,
+  "lat": -12.0576070,
+  "lon": -77.0417893,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación España",
+    "name:es": "Estación España",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17631042",
+    "wikipedia": "es:España (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437310150,
+  "lat": -12.1026563,
+  "lon": -77.0273261,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estacion Aramburú",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17621505",
+    "wikipedia": "es:Aramburú (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437312807,
+  "lat": -12.1132067,
+  "lon": -77.0259753,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Angamos",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17621079",
+    "wikipedia": "es:Angamos (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437314087,
+  "lat": -12.1189574,
+  "lon": -77.0259296,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Ricardo Palma",
+    "name:es": "Estación Ricardo Palma",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17628711",
+    "wikipedia": "es:Ricardo Palma (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437314551,
+  "lat": -12.1251887,
+  "lon": -77.0241960,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Benavides",
+    "name:es": "Estación Benavides",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17622715",
+    "wikipedia": "es:Benavides (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437315127,
+  "lat": -12.1293792,
+  "lon": -77.0228415,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación 28 de Julio",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17619724",
+    "wikipedia": "es:28 de Julio (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4437323988,
+  "lat": -12.0966099,
+  "lon": -77.0249873,
+  "tags": {
+    "alt_name": "Andrés Reyes",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Canaval y Moreyra",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17624075",
+    "wikipedia": "es:Canaval y Moreyra (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4682629992,
+  "lat": -11.9827434,
+  "lon": -77.0586044,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Naranjal",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "ref": "N",
+    "wikidata": "Q6142762",
+    "wikipedia": "es:Terminal Norte Naranjal"
+  }
+},
+{
+  "type": "node",
+  "id": 4689673089,
+  "lat": -12.0484793,
+  "lon": -77.0340358,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Jirón de la Unión hacia el Sur",
+    "name:es": "Estación Jirón de la Unión",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4784023022,
+  "lat": -12.1401574,
+  "lon": -77.0177904,
+  "tags": {
+    "addr:city": "Barranco",
+    "addr:street": "Avenida República de Panamá",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Balta",
+    "name:es": "Estación Balta",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17622399",
+    "wikipedia": "es:Balta (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 4820089717,
+  "lat": -12.0656472,
+  "lon": -77.0320841,
+  "tags": {
+    "addr:housenumber": "562",
+    "addr:street": "Avenida José Galvez",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Julio César S. R. L.",
+    "phone": "+51 1 4248060",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4876522816,
+  "lat": -12.1359400,
+  "lon": -77.0186746,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Plaza de Flores",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17625461",
+    "wikipedia": "es:Plaza de Flores (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 5047084994,
+  "lat": -12.0067742,
+  "lon": -77.0054930,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Próceres de la Independencia",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Los Jardines",
+    "name:en": "Los Jardines",
+    "name:fr": "Los Jardines",
+    "name:it": "Los Jardines",
+    "name:pt": "Los Jardines",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "toilets:wheelchair": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266570",
+    "wikipedia": "es:Los Jardines (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5229272542,
+  "lat": -12.0651209,
+  "lon": -77.0317030,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "description": "Huanuco - Lima Lima - Huanuco",
+    "internet_access:fee": "no",
+    "name": "Turismo Real",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5302541444,
+  "lat": -12.0414660,
+  "lon": -77.0118992,
+  "tags": {
+    "addr:city": "El Agustino",
+    "addr:street": "Jose Rivera y Davalos",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Presbítero Maestro",
+    "name:en": "Presbítero Maestro",
+    "name:fr": "Presbítero Maestro",
+    "name:it": "Presbítero Maestro",
+    "name:pt": "Presbítero Maestro",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266574",
+    "wikipedia": "es:Presbítero Maestro (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5302564903,
+  "lat": -12.0277285,
+  "lon": -77.0112038,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Próceres de la Independencia",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Caja de Agua",
+    "name:en": "Caja de Agua",
+    "name:fr": "Caja de Agua",
+    "name:it": "Caja de Agua",
+    "name:pt": "Caja de Agua",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266573",
+    "wikipedia": "es:Caja de Agua (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5302565067,
+  "lat": -12.0181034,
+  "lon": -77.0027868,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Próceres de la Independencia",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Pirámide del Sol",
+    "name:en": "Pyramid of the Sun",
+    "name:fr": "Pirámide del Sol",
+    "name:it": "Pirámide del Sol",
+    "name:pt": "Pirámide del Sol",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266571",
+    "wikipedia": "es:Pirámide del Sol (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5302565074,
+  "lat": -11.9960572,
+  "lon": -77.0100059,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Próceres de la Independencia",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Los Postes",
+    "name:en": "Los Postes",
+    "name:fr": "Los Postes",
+    "name:it": "Los Postes",
+    "name:pt": "Los Postes",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266569",
+    "wikipedia": "es:Los Postes (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5302585870,
+  "lat": -11.9595662,
+  "lon": -76.9874380,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Fernando Wiese",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Bayóvar",
+    "name:en": "Bayóvar",
+    "name:fr": "Bayóvar",
+    "name:it": "Bayóvar",
+    "name:pt": "Bayóvar",
+    "network": "Linea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266564",
+    "wikipedia": "es:Bayóvar (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5307198412,
+  "lat": -11.9682742,
+  "lon": -76.9936547,
+  "tags": {
+    "addr:city": "San Juan de Lurigancho",
+    "addr:street": "Avenida Fernando Wiese",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Santa Rosa",
+    "name:en": "Santa Rosa",
+    "name:fr": "Santa Rosa",
+    "name:it": "Santa Rosa",
+    "name:pt": "Santa Rosa",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "0800 11121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17266565",
+    "wikipedia": "es:Santa Rosa (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5308588785,
+  "lat": -12.0460947,
+  "lon": -77.0097644,
+  "tags": {
+    "addr:city": "El Agustino",
+    "addr:street": "Avenida Locumba",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "El Ángel",
+    "name:en": "El Ángel",
+    "name:fr": "El Ángel",
+    "name:it": "El Angel",
+    "name:pt": "El Ángel",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2014-05-12",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q17630330",
+    "wikipedia": "es:El Ángel (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5308595101,
+  "lat": -12.0545266,
+  "lon": -77.0130623,
+  "tags": {
+    "addr:city": "Lima",
+    "addr:street": "Avenida Almirante Miguel Grau",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Miguel Grau",
+    "name:en": "Miguel Grau",
+    "name:fr": "Miguel Grau",
+    "name:it": "Miguel Grau",
+    "name:pt": "Miguel Grau",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "toilets:wheelchair": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5919017",
+    "wikipedia": "es:Miguel Grau (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5308656759,
+  "lat": -12.0747256,
+  "lon": -77.0111132,
+  "tags": {
+    "addr:city": "La Victoria",
+    "addr:street": "Avenida Aviación",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Arriola",
+    "name:en": "Arriola",
+    "name:fr": "Arriola",
+    "name:it": "Arriola",
+    "name:pt": "Arriola",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wikidata": "Q6042096",
+    "wikipedia": "es:Nicolás Arriola (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5308688295,
+  "lat": -12.0867325,
+  "lon": -77.0037841,
+  "tags": {
+    "addr:city": "San Borja",
+    "addr:street": "Avenida Aviación",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Estacion La Cultura",
+    "name:en": "Estacion La Cultura",
+    "name:fr": "Estacion La Cultura",
+    "name:it": "Estacion La Cultura",
+    "name:pt": "Estacion La Cultura",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5963124",
+    "wikipedia": "es:La Cultura (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5308958331,
+  "lat": -12.1006883,
+  "lon": -77.0017550,
+  "tags": {
+    "addr:city": "San Borja",
+    "addr:street": "Avenida Aviación",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "San Borja Sur",
+    "name:en": "San Borja Sur",
+    "name:fr": "San Borja Sur",
+    "name:it": "San Borja Sur",
+    "name:pt": "San Borja Sur",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q6118503",
+    "wikipedia": "es:San Borja Sur (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309007967,
+  "lat": -12.1103560,
+  "lon": -77.0003817,
+  "tags": {
+    "addr:city": "San Borja",
+    "addr:street": "Avenida Aviación",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Angamos",
+    "name:en": "Angamos",
+    "name:fr": "Angamos",
+    "name:it": "Angamos",
+    "name:pt": "Angamos",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5676475",
+    "wikipedia": "es:Angamos (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309032527,
+  "lat": -12.1268600,
+  "lon": -77.0002828,
+  "tags": {
+    "addr:city": "Santiago de Surco",
+    "addr:street": "Avenida Aviación",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Cabitos",
+    "name:en": "Cabitos",
+    "name:fr": "Cabitos",
+    "name:it": "Cabitos",
+    "name:pt": "Cabitos",
+    "network": "Linea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5402135",
+    "wikipedia": "es:Los Cabitos (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309082018,
+  "lat": -12.1348601,
+  "lon": -76.9968576,
+  "tags": {
+    "addr:city": "Santiago de Surco",
+    "addr:street": "Avenida Santiago de Surco",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Ayacucho",
+    "name:en": "Ayacucho",
+    "name:fr": "Ayacucho",
+    "name:it": "Ayacucho",
+    "name:pt": "Ayacucho",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5714589",
+    "wikipedia": "es:Ayacucho (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309119130,
+  "lat": -12.1425884,
+  "lon": -76.9910092,
+  "tags": {
+    "addr:city": "Santiago de Surco",
+    "addr:street": "Avenida Jorge Chávez",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Jorge Chávez",
+    "name:en": "Jorge Chávez",
+    "name:fr": "Jorge Chávez",
+    "name:it": "Jorge Chávez",
+    "name:pt": "Jorge Chávez",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2011-07-11",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5393068",
+    "wikipedia": "es:Jorge Chávez (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309165050,
+  "lat": -12.1508622,
+  "lon": -76.9794918,
+  "tags": {
+    "addr:city": "San Juan de Miraflores",
+    "addr:street": "Avenida Los Héroes",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Atocongo",
+    "name:en": "Atocongo",
+    "name:fr": "Atocongo",
+    "name:it": "Atocongo",
+    "name:pt": "Atocongo",
+    "network": "Linea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1990-04-28",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5711037",
+    "wikipedia": "es:Atocongo (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309190298,
+  "lat": -12.1566917,
+  "lon": -76.9652487,
+  "tags": {
+    "addr:city": "San Juan de Miraflores",
+    "addr:street": "Avenida Los Héroes",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "San Juan",
+    "name:en": "San Juan",
+    "name:fr": "San Juan",
+    "name:it": "San Juan",
+    "name:pt": "San Juan",
+    "network": "Linea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1990-04-28",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q5856216",
+    "wikipedia": "es:San Juan (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309211777,
+  "lat": -12.1607603,
+  "lon": -76.9565974,
+  "tags": {
+    "addr:city": "Villa María del Triunfo",
+    "addr:street": "Avenida Pachacutec",
+    "alt_name": "Miguel Iglesias",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "María Auxiliadora",
+    "name:en": "María Auxiliadora",
+    "name:fr": "María Auxiliadora",
+    "name:it": "María Auxiliadora",
+    "name:pt": "María Auxiliadora",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1990-04-28",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q6003400",
+    "wikipedia": "es:María Auxiliadora (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309260996,
+  "lat": -12.1687866,
+  "lon": -76.9506099,
+  "tags": {
+    "addr:city": "Villa María del Triunfo",
+    "addr:street": "Avenida Pachacutec",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Villa María",
+    "name:en": "Villa María",
+    "name:fr": "Villa María",
+    "name:it": "Villa María",
+    "name:pt": "Villa María",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1990-04-28",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q6162268",
+    "wikipedia": "es:Villa María (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309263907,
+  "lat": -12.2069537,
+  "lon": -76.9335222,
+  "tags": {
+    "addr:city": "Villa El Salvador",
+    "addr:street": "Avenida Separadora Industrial",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Villa El Salvador",
+    "name:en": "Villa El Salvador",
+    "name:fr": "Villa El Salvador",
+    "name:it": "Villa El Salvador",
+    "name:pt": "Villa El Salvador",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1990-04-28",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q6162135",
+    "wikipedia": "es:Villa El Salvador (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309271110,
+  "lat": -12.1823457,
+  "lon": -76.9468845,
+  "tags": {
+    "addr:city": "Villa María del Triunfo",
+    "addr:street": "Avenida La Unión",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Pumacahua",
+    "name:en": "Pumacahua",
+    "name:fr": "Pumacahua",
+    "name:it": "Pumacahua",
+    "name:pt": "Pumacahua",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1990-04-28",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q6092777",
+    "wikipedia": "es:Pumacahua (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5309284750,
+  "lat": -12.1959490,
+  "lon": -76.9401366,
+  "tags": {
+    "addr:city": "Villa El Salvador",
+    "addr:neighbourhood": "Parque Industrial",
+    "addr:street": "Avenida Separadora Industrial",
+    "alt_name": "Estación El Sol",
+    "contact:facebook": "https://www.facebook.com/Lineauno.pe/",
+    "contact:twitter": "https://twitter.com/lineaunope",
+    "contact:youtube": "https://www.youtube.com/user/MetrodeLima",
+    "internet_access": "no",
+    "name": "Parque Industrial",
+    "name:en": "Industrial Park",
+    "name:fr": "Parc Industriel",
+    "name:it": "Parco Industriale",
+    "name:pt": "Parque Industrial",
+    "network": "Línea 1",
+    "opening_hours": "Mo-Sa 05:00-22:00; Su 05:30-22:00",
+    "operator": "AATE",
+    "payment:prepaid_ticket": "yes",
+    "phone:PE": "080011121",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1990-04-28",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "website": "https://www.lineauno.pe/",
+    "wheelchair": "yes",
+    "wikidata": "Q6062239",
+    "wikipedia": "es:Parque Industrial (Metro de Lima)"
+  }
+},
+{
+  "type": "node",
+  "id": 5501975170,
+  "lat": -12.0404755,
+  "lon": -76.9532898,
+  "tags": {
+    "addr:city": "Santa Anita",
+    "addr:full": "Mz. A30 Lt. 11 Avenida Huarochirí",
+    "addr:street": "Avenida Huarochiri",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Expreso Perez e Hijos S.A.C.",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5501975189,
+  "lat": -12.0372238,
+  "lon": -76.9532598,
+  "tags": {
+    "addr:city": "Santa Anita",
+    "addr:full": "Mz. F Lt. 28 Santa Anita",
+    "addr:street": "Avenida Barrio Alto Huancaray",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Transporte Asunción",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5501975194,
+  "lat": -12.0371212,
+  "lon": -76.9529749,
+  "tags": {
+    "addr:city": "Santa Anita",
+    "addr:full": "Mz. F Lt. 24 Santa Anita",
+    "addr:street": "Avenida Barrio Alto Huancaray",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Turismo Santa María",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5501975199,
+  "lat": -12.0375117,
+  "lon": -76.9528258,
+  "tags": {
+    "addr:city": "Santa Anita",
+    "addr:full": "Mz B1 Lt. 17 Santa Anita",
+    "addr:street": "Avenida Barrio Alto Huancaray",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Turismo San Juan",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5538508412,
+  "lat": -12.0635309,
+  "lon": -76.9957633,
+  "tags": {
+    "addr:city": "Ate",
+    "addr:housenumber": "1329",
+    "addr:street": "Avenida Nicolás de Ayllón",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Terminal Terrestre Salazar",
+    "phone": "+51 1 7177474",
+    "public_transport": "station",
+    "website": "https://www.transportesalazar.com.pe/"
+  }
+},
+{
+  "type": "node",
+  "id": 6022495285,
+  "lat": -12.0638178,
+  "lon": -77.0276679,
+  "tags": {
+    "addr:housenumber": "459",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Expreso Los Chancas",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6022495286,
+  "lat": -12.0637204,
+  "lon": -77.0276851,
+  "tags": {
+    "addr:housenumber": "453",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Turismo Sol Peruano",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6022514585,
+  "lat": -12.0636882,
+  "lon": -77.0278018,
+  "tags": {
+    "addr:housenumber": "450",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Turismo Central",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6022777385,
+  "lat": -12.0626536,
+  "lon": -77.0266380,
+  "tags": {
+    "addr:housenumber": "1581",
+    "addr:street": "Avenida 28 de Julio",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Transportes La Merced",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6041981694,
+  "lat": -12.0629577,
+  "lon": -77.0274885,
+  "tags": {
+    "addr:housenumber": "1520",
+    "addr:street": "Avenida 28 de Julio",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "León de Huánuco",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6128815486,
+  "lat": -12.0628376,
+  "lon": -77.0303580,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Ronco Perú - Plaza Mancokapac",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6138936916,
+  "lat": -12.1791136,
+  "lon": -77.0098493,
+  "tags": {
+    "addr:city": "Chorrillos",
+    "addr:street": "Avenida Ariosto Matellini",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Terminal Matellini",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "ref": "M",
+    "wheelchair": "yes",
+    "wikidata": "Q6142777",
+    "wikipedia": "es:Terminal Sur Matellini"
+  }
+},
+{
+  "type": "node",
+  "id": 6170407386,
+  "lat": -12.0604713,
+  "lon": -77.0275084,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Rey Bus",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6295770685,
+  "lat": -12.0735033,
+  "lon": -77.0023325,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Expreso Antezana Hermanos",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6448508900,
+  "lat": -12.0627609,
+  "lon": -77.0272094,
+  "tags": {
+    "addr:housenumber": "1541",
+    "addr:street": "Avenida 28 de Julio",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Alcimar",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6448816211,
+  "lat": -11.9448437,
+  "lon": -77.0690418,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6714541991,
+  "lat": -12.0620478,
+  "lon": -77.0280606,
+  "tags": {
+    "addr:housenumber": "338",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estrella Polar",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6849013085,
+  "lat": -12.0608478,
+  "lon": -77.0282045,
+  "tags": {
+    "addr:housenumber": "240",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Megabus",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7165191624,
+  "lat": -11.9765436,
+  "lon": -77.0840198,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "VANS PERU HUANDOY A PRO",
+    "network": "HUANDOY A PRO",
+    "operator": "VANS PERU",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7165198590,
+  "lat": -11.9378546,
+  "lon": -77.0728315,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "VANS PERU DE PRO A HUANDOY",
+    "network": "PRO HUANDOY",
+    "operator": "VANS PERU",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 8840401917,
+  "lat": -12.0662308,
+  "lon": -77.0318143,
+  "tags": {
+    "addr:housenumber": "599",
+    "addr:street": "Avenida José Galvez",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Transportes Moquegua Turismo",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9841725617,
+  "lat": -12.0402597,
+  "lon": -77.0240975,
+  "tags": {
+    "addr:housenumber": "501",
+    "addr:street": "Jirón Cajamarca",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Zbuss",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9960562418,
+  "lat": -12.0607921,
+  "lon": -77.0280161,
+  "tags": {
+    "addr:housenumber": "251",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "ETECSA",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10281239909,
+  "lat": -12.0628015,
+  "lon": -77.0305738,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Cosmos",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11445066446,
+  "lat": -12.0473160,
+  "lon": -76.9467267,
+  "tags": {
+    "name": "Hermilio Valdizán",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q25906639"
+  }
+},
+{
+  "type": "node",
+  "id": 11445066447,
+  "lat": -12.0510626,
+  "lon": -76.9561825,
+  "tags": {
+    "name": "Colectora Industrial",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q25906638"
+  }
+},
+{
+  "type": "node",
+  "id": 11445066448,
+  "lat": -12.0441295,
+  "lon": -76.9387096,
+  "tags": {
+    "name": "Mercado Santa Anita",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q25861201"
+  }
+},
+{
+  "type": "node",
+  "id": 11445066449,
+  "lat": -12.0544289,
+  "lon": -76.9639797,
+  "tags": {
+    "name": "Óvalo Santa Anita",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q25906631"
+  }
+},
+{
+  "type": "node",
+  "id": 11445066450,
+  "lat": -12.0585936,
+  "lon": -76.9738431,
+  "tags": {
+    "name": "Evitamiento",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q20794910"
+  }
+},
+{
+  "type": "node",
+  "id": 11507265269,
+  "lat": -11.9469984,
+  "lon": -77.0605316,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estación 22 de Agosto",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "wikidata": "Q125122586"
+  }
+},
+{
+  "type": "node",
+  "id": 13354549170,
+  "lat": -11.8969464,
+  "lon": -77.0376941,
+  "tags": {
+    "alt_name": "Terminal Chimpu Ocllo",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Chimpu Ocllo",
+    "public_transport": "station",
+    "wikidata": "Q124176392",
+    "wikimedia_commons": "Category:Terminal Chimpu Ocllo"
+  }
+},
+{
+  "type": "node",
+  "id": 13354596151,
+  "lat": -11.9627654,
+  "lon": -77.0623422,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Universidad",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "wikidata": "Q124177875"
+  }
+},
+{
+  "type": "node",
+  "id": 13354596162,
+  "lat": -11.9548804,
+  "lon": -77.0599260,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Las Vegas",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "wikidata": "Q126953770"
+  }
+},
+{
+  "type": "node",
+  "id": 13354596185,
+  "lat": -11.9355628,
+  "lon": -77.0566824,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Andrés Belaunde",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "wikidata": "Q125122580",
+    "wikimedia_commons": "File:Estación Andrés Belaunde.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 13354596196,
+  "lat": -11.9158536,
+  "lon": -77.0482698,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Los Incas",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "wikidata": "Q125122576"
+  }
+},
+{
+  "type": "node",
+  "id": 13356829906,
+  "lat": -12.0711220,
+  "lon": -77.0306982,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13613341425,
+  "lat": -12.0522870,
+  "lon": -77.0328450,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "covered": "yes",
+    "name": "Estación Colmena",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wikidata": "Q17625747",
+    "wikipedia": "es:Colmena (Metropolitano)"
+  }
+},
+{
+  "type": "node",
+  "id": 13685940205,
+  "lat": -12.1340364,
+  "lon": -77.0291212,
+  "tags": {
+    "aerialway": "station",
+    "aerialway:access": "both",
+    "aerialway:summer:access": "both",
+    "internet_access:fee": "yes",
+    "name": "Andén Entrada - Salida",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13685940206,
+  "lat": -12.1325379,
+  "lon": -77.0315878,
+  "tags": {
+    "aerialway": "station",
+    "aerialway:access": "both",
+    "aerialway:summer:access": "both",
+    "internet_access:fee": "yes",
+    "name": "Andén Entrada - Salida",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 14055151268,
+  "lat": -12.0527232,
+  "lon": -77.1382937,
+  "tags": {
+    "addr:street": "Avenida Guardia Chalaca",
+    "construction": "yes",
+    "name": "Puerto del Callao",
+    "public_transport": "station",
+    "railway": "station",
+    "source": "local knowledge",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14152588720,
+  "lat": -12.1084776,
+  "lon": -77.0264514,
+  "tags": {
+    "addr:street": "Avenida Domingo Orué",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Domingo Orué",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "wikidata": "Q17629386"
+  }
+},
+{
+  "type": "node",
+  "id": 14363368970,
+  "lat": -12.0387672,
+  "lon": -76.9320896,
+  "tags": {
+    "name": "Estación Vista Alegre",
+    "network": "Línea 2 del Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 181368198,
+  "center": {
+    "lat": -12.0050739,
+    "lon": -77.0556110
+  },
+  "tags": {
+    "alt_name": "Gran Terminal Terrestre de Lima",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "contact:twitter": "GranTerminal",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Gran Terminal Terrestre Plaza Norte",
+    "opening_hours": "Mo-Su 06:00-00:00",
+    "operator": "Plaza Norte",
+    "phone": "+51 1 6403600",
+    "public_transport": "station",
+    "website": "https://granterminalterrestre.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 279127551,
+  "center": {
+    "lat": -12.1907578,
+    "lon": -77.0019473
+  },
+  "tags": {
+    "access": "no",
+    "addr:city": "Chorrillos",
+    "addr:district": "Chorrillos",
+    "addr:full": "Avenida Confraternidad S/N – Mz 72 AAHH Buenos Aires de Villa",
+    "addr:street": "Avenida Confraternidad",
+    "addr:suburb": "AAHH Buenos Aires de Villa",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "contact:website": "http://www.metropolitano.com.pe/conocenos/infraestructura/patios/",
+    "name": "Metropolitano Patio Sur",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 279127899,
+  "center": {
+    "lat": -11.9187428,
+    "lon": -77.0468771
+  },
+  "tags": {
+    "access": "private",
+    "addr:housenumber": "400",
+    "addr:street": "Avenida Los Incas",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Metropolitano Patio Taller Norte",
+    "note": "Avenida Los Incas cuadra 4 esquina con la Avenida Sinchi Roca – Urbanización San Juan Bautista",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 279142317,
+  "center": {
+    "lat": -11.9817045,
+    "lon": -77.0588391
+  },
+  "tags": {
+    "alt_name": "Terminal Norte",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Estación Naranjal",
+    "network": "Metropolitano",
+    "operator": "Metropolitano",
+    "public_transport": "station",
+    "wheelchair": "yes",
+    "wikidata": "Q6142762",
+    "wikimedia_commons": "Category:Terminal_Naranjal",
+    "wikipedia": "es:Terminal Norte Naranjal"
+  }
+},
+{
+  "type": "way",
+  "id": 319964192,
+  "center": {
+    "lat": -12.1564938,
+    "lon": -76.9842151
+  },
+  "tags": {
+    "addr:city": "Santiago de Surco",
+    "addr:street": "Avenida Los Alamos",
+    "amenity": "bus_station",
+    "barrier": "wall",
+    "bus": "yes",
+    "name": "Terminal Terrestre Atocongo",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 372402213,
+  "center": {
+    "lat": -12.2349577,
+    "lon": -76.9124310
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Transportes Urbanos Los Chinos S.A.",
+    "operator": "Empresa de Transportes Urbanos Los Chinos S.A.",
+    "operator:short": "ETUCHISA",
+    "public_transport": "station",
+    "short_name": "ETUCHISA"
+  }
+},
+{
+  "type": "way",
+  "id": 384737249,
+  "center": {
+    "lat": -12.0699815,
+    "lon": -77.0307386
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Transportes Línea",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG"
+  }
+},
+{
+  "type": "way",
+  "id": 405206668,
+  "center": {
+    "lat": -12.0645005,
+    "lon": -76.9962843
+  },
+  "tags": {
+    "addr:city": "San Luis",
+    "addr:housenumber": "1352",
+    "addr:street": "Avenida Nicolás de Ayllón",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Terminal Terrestre Yerbateros",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 408467527,
+  "center": {
+    "lat": -12.0886359,
+    "lon": -77.0173055
+  },
+  "tags": {
+    "addr:city": "La Victoria",
+    "addr:housenumber": "197",
+    "addr:postcode": "La Victoria 15034",
+    "addr:street": "Avenida Nicolas Arriola",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "description": "Terminal Nicolás Arriola.",
+    "name": "Transmar Express SAC",
+    "opening_hours": "Mo-Su 08:30-18:00",
+    "phone": "+51 1 2650190",
+    "public_transport": "station",
+    "website": "http://www.transmar.com.pe/empresa.html"
+  }
+},
+{
+  "type": "way",
+  "id": 413032439,
+  "center": {
+    "lat": -12.0893496,
+    "lon": -77.0157641
+  },
+  "tags": {
+    "addr:city": "La Victoria",
+    "addr:housenumber": "1155",
+    "addr:street": "Javier Prado Este",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "description": "Terrapuerto de la suite ExcluCIVA de la empresa CIVA, se destaca los asientos cama (160º y 180º) y sistema de etretenimiento a bordo.",
+    "internet_access": "wlan",
+    "name": "ExcluCIVA",
+    "operator": "Transportes CIVA",
+    "phone": "+51 1 4181111",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG",
+    "website": "https://www.excluciva.com.pe/"
+  }
+},
+{
+  "type": "way",
+  "id": 421713161,
+  "center": {
+    "lat": -12.0656598,
+    "lon": -77.0327326
+  },
+  "tags": {
+    "addr:city": "La Victoria",
+    "addr:housenumber": "749",
+    "addr:street": "Paseo de la República",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "email": "info@moviltours.com.pe",
+    "name": "Movil Tours",
+    "phone": "+51 1 7168000 opción 1",
+    "public_transport": "station",
+    "website": "http://www.moviltours.com.pe/agencias/"
+  }
+},
+{
+  "type": "way",
+  "id": 421713164,
+  "center": {
+    "lat": -11.9882187,
+    "lon": -77.0650709
+  },
+  "tags": {
+    "addr:housenumber": "3883",
+    "addr:street": "Alfredo Mendiola",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "email": "losolivos@moviltours.com.pe",
+    "name": "Movil Tours",
+    "phone": "+51 1 7168010",
+    "public_transport": "station",
+    "website": "http://www.moviltours.com.pe/agencias/"
+  }
+},
+{
+  "type": "way",
+  "id": 435369489,
+  "center": {
+    "lat": -12.0732646,
+    "lon": -77.0298097
+  },
+  "tags": {
+    "addr:street": "Avenida Iquitos",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "GH Bus",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG"
+  }
+},
+{
+  "type": "way",
+  "id": 435850038,
+  "center": {
+    "lat": -12.0662499,
+    "lon": -77.0326725
+  },
+  "tags": {
+    "addr:housenumber": "799",
+    "addr:street": "Avenida Paseo de la República",
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Emtrafesa",
+    "office": "company",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG"
+  }
+},
+{
+  "type": "way",
+  "id": 437902878,
+  "center": {
+    "lat": -12.0627217,
+    "lon": -77.0277312
+  },
+  "tags": {
+    "addr:city": "Lima",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Transmar",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG."
+  }
+},
+{
+  "type": "way",
+  "id": 438478822,
+  "center": {
+    "lat": -12.0625531,
+    "lon": -77.0230316
+  },
+  "tags": {
+    "addr:city": "Lima",
+    "addr:housenumber": "1860",
+    "addr:street": "Avenida 28 de Julio",
+    "building": "yes",
+    "name": "Expreso Internacional Molina",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG."
+  }
+},
+{
+  "type": "way",
+  "id": 438807282,
+  "center": {
+    "lat": -12.0617504,
+    "lon": -77.0198183
+  },
+  "tags": {
+    "addr:city": "Lima",
+    "addr:street": "Avenida 28 de Julio",
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Expreso Lobato",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG."
+  }
+},
+{
+  "type": "way",
+  "id": 440260236,
+  "center": {
+    "lat": -12.0104480,
+    "lon": -77.0662890
+  },
+  "tags": {
+    "addr:city": "San Martín de Porres",
+    "addr:housenumber": "651",
+    "addr:street": "Avenida Tomás Valle",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Terrapuerto del Norte",
+    "operator": "Movil Tours",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 444217539,
+  "center": {
+    "lat": -11.9777325,
+    "lon": -77.1076538
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Transportes El 10",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 447098042,
+  "center": {
+    "lat": -12.0821006,
+    "lon": -77.0130489
+  },
+  "tags": {
+    "addr:city": "Lima",
+    "addr:housenumber": "780",
+    "addr:postcode": "15034",
+    "addr:street": "Avenida Nicolas Arriola",
+    "amenity": "bus_station",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "name": "Movil Bus",
+    "operator": "MovilBus",
+    "phone": "+511716800",
+    "public_transport": "station",
+    "website": "https://movilbus.pe",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 540541647,
+  "center": {
+    "lat": -12.0630009,
+    "lon": -77.0314641
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "description": "Huanuco - Lima Lima - Huanuco",
+    "internet_access:fee": "no",
+    "layer": "1",
+    "name": "G&M",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 605385781,
+  "center": {
+    "lat": -11.9753444,
+    "lon": -77.1125859
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "NORLIMA SA",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 631935237,
+  "center": {
+    "lat": -12.2294972,
+    "lon": -76.9013952
+  },
+  "tags": {
+    "addr:street": "Avenida Los Eucaliptos",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Transportes y Servicios Virgen de la Puerta S.A.",
+    "operator": "Empresa de Transportes y Servicios Virgen de la Puerta S.A.",
+    "operator:short": "VIPUSA",
+    "public_transport": "station",
+    "short_name": "VIPUSA"
+  }
+},
+{
+  "type": "way",
+  "id": 824719328,
+  "center": {
+    "lat": -12.0418253,
+    "lon": -77.0706474
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Movil Tours",
+    "operator:type": "private",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1016994546,
+  "center": {
+    "lat": -12.0633650,
+    "lon": -77.0334980
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "CIVA",
+    "public_transport": "station",
+    "website": "https://www.civa.com.pe/"
+  }
+},
+{
+  "type": "way",
+  "id": 1102258267,
+  "center": {
+    "lat": -12.0510242,
+    "lon": -77.0430605
+  },
+  "tags": {
+    "addr:housenumber": "153",
+    "addr:street": "Jirón Zorritos",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Transportes Cruz del Norte",
+    "public_transport": "station",
+    "website": "http://www.transportescruzdelnorte.com/#agencias"
+  }
+},
+{
+  "type": "way",
+  "id": 1106510871,
+  "center": {
+    "lat": -11.9715086,
+    "lon": -77.0662031
+  },
+  "tags": {
+    "addr:district": "Los Olivos",
+    "addr:housenumber": "5360",
+    "addr:street": "Avenida Alfredo Mendiola",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "email": "mcunza@outlook.com",
+    "name": "Terminal Terrestre Lima Norte Los Olivos",
+    "opening_hours": "24/7",
+    "phone": "+51 914763612",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1230926543,
+  "center": {
+    "lat": -12.0540718,
+    "lon": -76.9628929
+  },
+  "tags": {
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1235548755,
+  "center": {
+    "lat": -12.0544180,
+    "lon": -76.9649364
+  },
+  "tags": {
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1239981336,
+  "center": {
+    "lat": -12.0512310,
+    "lon": -76.9564880
+  },
+  "tags": {
+    "addr:city": "Lima",
+    "addr:street": "Avenida Nicolás de Ayllón",
+    "building": "train_station",
+    "layer": "-2",
+    "location": "underground",
+    "name": "Estación Colectora Industrial",
+    "network": "Linea 2 del Metro de Lima",
+    "public_transport": "station",
+    "wikidata": "Q25906638"
+  }
+},
+{
+  "type": "way",
+  "id": 1362433393,
+  "center": {
+    "lat": -12.1060205,
+    "lon": -77.0181452
+  },
+  "tags": {
+    "addr:city": "Surquillo",
+    "amenity": "bus_station",
+    "building": "no",
+    "bus": "yes",
+    "name": "TRC Express",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1412371169,
+  "center": {
+    "lat": -12.0330644,
+    "lon": -77.1135282
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "capacity": "22",
+    "fee": "yes",
+    "name": "E4 - Parqueo Buses Autorizados",
+    "name:en": "E4 - Parking Authorized Buses",
+    "name:es": "E4 - Parqueo Buses Autorizados",
+    "operator": "Apparka",
+    "operator:type": "private",
+    "parking": "surface",
+    "public_transport": "station",
+    "website": "https://www.lima-airport.com/pasajeros/transporte/estacionamiento-eventual"
+  }
+},
+{
+  "type": "way",
+  "id": 1412371224,
+  "center": {
+    "lat": -12.0336835,
+    "lon": -77.1111861
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1453169457,
+  "center": {
+    "lat": -12.0113426,
+    "lon": -77.0603569
+  },
+  "tags": {
+    "abandoned": "yes",
+    "addr:city": "San Martín de Porres",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Antiguo Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1470365671,
+  "center": {
+    "lat": -11.9362601,
+    "lon": -77.0900593
+  },
+  "tags": {
+    "addr:city": "Lima",
+    "addr:street": "Calle Los Alamos",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa De Transporte Y Servicios Amancaes. S.A",
+    "operator": "Empresa De Transporte Y Servicios Amancaes. S.A",
+    "phone": "+51 1 980031518",
+    "public_transport": "station",
+    "short_name": "ETAMSA"
+  }
+},
+{
+  "type": "way",
+  "id": 1476350217,
+  "center": {
+    "lat": -11.9365039,
+    "lon": -77.0945428
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Empresa de Transportes Mariscal Ramón Castilla S.A.",
+    "operator": "Empresa de Transportes Mariscal Ramón Castilla S.A.",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1497814482,
+  "center": {
+    "lat": -12.1080648,
+    "lon": -77.0176877
+  },
+  "tags": {
+    "addr:city": "Surquillo",
+    "addr:housenumber": "380",
+    "addr:street": "Calle Portocarrero",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Oltursa",
+    "public_transport": "station",
+    "wikidata": "Q138501340"
+  }
+},
+{
+  "type": "relation",
+  "id": 19390251,
+  "center": {
+    "lat": -12.0893810,
+    "lon": -77.0169660
+  },
+  "tags": {
+    "addr:city": "Lima",
+    "addr:district": "La Victoria",
+    "addr:housenumber": "1108",
+    "addr:postcode": "15034",
+    "addr:street": "Avenida Javier Prado Este",
+    "amenity": "bus_station",
+    "area": "yes",
+    "bus": "yes",
+    "description": "Terrapuerto independiente de Cruz del Sur en La Victoria.",
+    "name": "Cruz del Sur",
+    "operator": "Cruz del Sur",
+    "public_transport": "station",
+    "source": "Reconocimiento cartográfico de campo 2016 por KG",
+    "type": "multipolygon",
+    "website": "https://www.cruzdelsur.com.pe/destinos/lima"
+  }
+}
+
+  ]
+}

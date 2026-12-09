@@ -1,0 +1,35 @@
+{
+  "_descripcion": "Relación OSM (type=route) que corresponde a cada recorrido <route_id>_<direction_id>. 0 = N→S / ida, 1 = S→N / vuelta. null = OSM no tiene relación para ese sentido. 'pool' son relaciones adicionales que se usan solo para completar tramos entre paradas consecutivas cuando la relación propia no cubre la secuencia del CSV.",
+  "recorridos": {
+    "A_0":          { "rel": 9107317,  "osm_nombre": "Regular A Naranjal - Estación Central" },
+    "A_1":          { "rel": 2051510,  "osm_nombre": "Regular A Estación Central - Naranjal" },
+    "B_0":          { "rel": 9109138,  "osm_nombre": "Regular B Chimpu Ocllo - Estación Central" },
+    "B_1":          { "rel": 2113936,  "osm_nombre": "Regular B Estación Central - Chimpu Ocllo" },
+    "C_0":          { "rel": 9107684,  "osm_nombre": "Regular C Castilla - Matellini" },
+    "C_1":          { "rel": 1963019,  "osm_nombre": "Regular C Matellini - Castilla" },
+    "EX7_0":        { "rel": 19931024, "osm_nombre": "Expreso 7 Estación Tomás Valle - Estación Angamos" },
+    "EX8_0":        { "rel": 19931265, "osm_nombre": "Expreso 8 Estación Izaguirre - Estación Plaza de Flores" },
+    "EX8_1":        { "rel": 19931266, "osm_nombre": "Expreso 8 Estación Plaza de Flores - Estación Izaguirre" },
+    "EX9_0":        { "rel": 19934889, "osm_nombre": "Expreso 9 Estación UNI - Estación Benavides" },
+    "EX9_1":        { "rel": 19935611, "osm_nombre": "Expreso 9 Estación Plaza de Flores - Estación UNI" },
+    "EX10_0":       { "rel": 19935795, "osm_nombre": "Expreso 10 Naranjal - Estación Central" },
+    "EX11_0":       { "rel": 19938589, "osm_nombre": "Expreso 11 Estación Los Incas - Estación Central" },
+    "EX11_1":       { "rel": 19938633, "osm_nombre": "Expreso 11 Estación Central - Estación Los Incas" },
+    "EX13_0":       { "rel": 19947387, "osm_nombre": "Expreso 13 Chimpu Ocllo - Estación Central" },
+    "EX13_1":       { "rel": 19947410, "osm_nombre": "Expreso 13 Estación Central - Chimpu Ocllo" },
+    "SX_0":         { "rel": 19947782, "osm_nombre": "Súper Expreso Naranjal - Estación 28 de Julio" },
+    "SX_1":         { "rel": 19948013, "osm_nombre": "Súper Expreso Estación Aramburú - Naranjal" },
+    "SXN_0":        { "rel": 9110133,  "osm_nombre": "Súper Expreso Norte (Original)" },
+    "SXN_1":        { "rel": 9110168,  "osm_nombre": "Súper Expreso Norte (Reversa)" },
+    "SXN-22A_0":    { "rel": 19948156, "osm_nombre": "Súper Expreso Norte (22 de Agosto)" },
+    "CR201_0":      { "rel": 13707077, "osm_nombre": "Corredor Rojo 201 -> Ceres" },
+    "CR201_1":      { "rel": null,     "osm_nombre": null, "nota": "OSM no tiene la relación 201 en sentido Ceres → Callao." },
+    "AL-ANTUNEZ_0": { "rel": 3708327,  "osm_nombre": "Alimentadora Norte Antúnez de Mayolo (AN-17)", "nota": "Relación circular: ida y vuelta en una sola relación." },
+    "AL-ANTUNEZ_1": { "rel": 3708327,  "osm_nombre": "Alimentadora Norte Antúnez de Mayolo (AN-17)", "nota": "Relación circular: ida y vuelta en una sola relación." }
+  },
+  "pool": {
+    "metropolitano": [9465430, 9465431, 19922540, 19922541, 19922759, 19922760, 19924157, 19924279, 19926250, 19930949, 19943426, 19950877, 19950954],
+    "corredor": [],
+    "alimentador": []
+  }
+}

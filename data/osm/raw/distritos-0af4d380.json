@@ -1,0 +1,2632 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-18T20:13:06Z",
+    "timestamp_areas_base": "2026-11-18T15:27:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "area",
+  "id": 3601944701,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Carabayllo",
+    "pe:ubigeo": "150106",
+    "population": "430807",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2937786",
+    "wikipedia": "es:Distrito de Carabayllo",
+    "wikipedia:en": "Carabayllo District"
+  }
+},
+{
+  "type": "marca",
+  "id": 1,
+  "tags": {
+    "k": "0"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944720,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Comas",
+    "pe:ubigeo": "150110",
+    "population": "578818",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1113426",
+    "wikipedia": "es:Distrito de Comas",
+    "wikipedia:en": "Comas District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 2,
+  "tags": {
+    "k": "1"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944720,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Comas",
+    "pe:ubigeo": "150110",
+    "population": "578818",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1113426",
+    "wikipedia": "es:Distrito de Comas",
+    "wikipedia:en": "Comas District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 3,
+  "tags": {
+    "k": "2"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944720,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Comas",
+    "pe:ubigeo": "150110",
+    "population": "578818",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1113426",
+    "wikipedia": "es:Distrito de Comas",
+    "wikipedia:en": "Comas District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 4,
+  "tags": {
+    "k": "3"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944720,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Comas",
+    "pe:ubigeo": "150110",
+    "population": "578818",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1113426",
+    "wikipedia": "es:Distrito de Comas",
+    "wikipedia:en": "Comas District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 5,
+  "tags": {
+    "k": "4"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944720,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Comas",
+    "pe:ubigeo": "150110",
+    "population": "578818",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1113426",
+    "wikipedia": "es:Distrito de Comas",
+    "wikipedia:en": "Comas District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 6,
+  "tags": {
+    "k": "5"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944743,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Independencia",
+    "pe:ubigeo": "150112",
+    "population": "225078",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303776",
+    "wikipedia": "es:Distrito de Independencia (Lima)",
+    "wikipedia:en": "Independencia District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 7,
+  "tags": {
+    "k": "6"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944743,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Independencia",
+    "pe:ubigeo": "150112",
+    "population": "225078",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303776",
+    "wikipedia": "es:Distrito de Independencia (Lima)",
+    "wikipedia:en": "Independencia District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 8,
+  "tags": {
+    "k": "7"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 9,
+  "tags": {
+    "k": "8"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 10,
+  "tags": {
+    "k": "9"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 11,
+  "tags": {
+    "k": "10"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 12,
+  "tags": {
+    "k": "11"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944796,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Rímac",
+    "pe:ubigeo": "150128",
+    "population": "197361",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q963403",
+    "wikipedia": "es:Distrito del Rímac",
+    "wikipedia:en": "Rímac District"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 13,
+  "tags": {
+    "k": "12"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 14,
+  "tags": {
+    "k": "13"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 15,
+  "tags": {
+    "k": "14"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944796,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Rímac",
+    "pe:ubigeo": "150128",
+    "population": "197361",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q963403",
+    "wikipedia": "es:Distrito del Rímac",
+    "wikipedia:en": "Rímac District"
+  }
+},
+{
+  "type": "marca",
+  "id": 16,
+  "tags": {
+    "k": "15"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 17,
+  "tags": {
+    "k": "16"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 18,
+  "tags": {
+    "k": "17"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 19,
+  "tags": {
+    "k": "18"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 20,
+  "tags": {
+    "k": "19"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 21,
+  "tags": {
+    "k": "20"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 22,
+  "tags": {
+    "k": "21"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 23,
+  "tags": {
+    "k": "22"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 24,
+  "tags": {
+    "k": "23"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 25,
+  "tags": {
+    "k": "24"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944748,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Victoria",
+    "pe:ubigeo": "150115",
+    "population": "192325",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2482813",
+    "wikipedia": "es:Distrito de La Victoria",
+    "wikipedia:en": "La Victoria District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 26,
+  "tags": {
+    "k": "25"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944756,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "is_in:iso_3166_2": "PE-LMA",
+    "name": "Lima",
+    "pe:ubigeo": "150101",
+    "population": "314869",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "whc:inscription_date": "1988",
+    "wikidata": "Q3031413",
+    "wikipedia": "es:Distrito de Lima",
+    "wikipedia:en": "Lima District"
+  }
+},
+{
+  "type": "marca",
+  "id": 27,
+  "tags": {
+    "k": "26"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944748,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Victoria",
+    "pe:ubigeo": "150115",
+    "population": "192325",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2482813",
+    "wikipedia": "es:Distrito de La Victoria",
+    "wikipedia:en": "La Victoria District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 28,
+  "tags": {
+    "k": "27"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944748,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Victoria",
+    "pe:ubigeo": "150115",
+    "population": "192325",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2482813",
+    "wikipedia": "es:Distrito de La Victoria",
+    "wikipedia:en": "La Victoria District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 29,
+  "tags": {
+    "k": "28"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 30,
+  "tags": {
+    "k": "29"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 31,
+  "tags": {
+    "k": "30"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944852,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Surquillo",
+    "pe:ubigeo": "150141",
+    "population": "119236",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2718553",
+    "wikipedia": "es:Distrito de Surquillo",
+    "wikipedia:en": "Surquillo"
+  }
+},
+{
+  "type": "marca",
+  "id": 32,
+  "tags": {
+    "k": "31"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944852,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Surquillo",
+    "pe:ubigeo": "150141",
+    "population": "119236",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2718553",
+    "wikipedia": "es:Distrito de Surquillo",
+    "wikipedia:en": "Surquillo"
+  }
+},
+{
+  "type": "marca",
+  "id": 33,
+  "tags": {
+    "k": "32"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944770,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Distrito de Miraflores",
+    "boundary": "administrative",
+    "name": "Miraflores",
+    "pe:ubigeo": "150122",
+    "population": "126049",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1026229",
+    "wikipedia": "es:Distrito de Miraflores (Lima)",
+    "wikipedia:en": "Miraflores District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 34,
+  "tags": {
+    "k": "33"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944770,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Distrito de Miraflores",
+    "boundary": "administrative",
+    "name": "Miraflores",
+    "pe:ubigeo": "150122",
+    "population": "126049",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1026229",
+    "wikipedia": "es:Distrito de Miraflores (Lima)",
+    "wikipedia:en": "Miraflores District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 35,
+  "tags": {
+    "k": "34"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944770,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Distrito de Miraflores",
+    "boundary": "administrative",
+    "name": "Miraflores",
+    "pe:ubigeo": "150122",
+    "population": "126049",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q1026229",
+    "wikipedia": "es:Distrito de Miraflores (Lima)",
+    "wikipedia:en": "Miraflores District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 36,
+  "tags": {
+    "k": "35"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944691,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Barranco",
+    "pe:ubigeo": "150104",
+    "population": "42986",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q808823",
+    "wikipedia": "es:Distrito de Barranco",
+    "wikipedia:en": "Barranco District"
+  }
+},
+{
+  "type": "marca",
+  "id": 37,
+  "tags": {
+    "k": "36"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944691,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Barranco",
+    "pe:ubigeo": "150104",
+    "population": "42986",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q808823",
+    "wikipedia": "es:Distrito de Barranco",
+    "wikipedia:en": "Barranco District"
+  }
+},
+{
+  "type": "marca",
+  "id": 38,
+  "tags": {
+    "k": "37"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944691,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Barranco",
+    "pe:ubigeo": "150104",
+    "population": "42986",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q808823",
+    "wikipedia": "es:Distrito de Barranco",
+    "wikipedia:en": "Barranco District"
+  }
+},
+{
+  "type": "marca",
+  "id": 39,
+  "tags": {
+    "k": "38"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944691,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Barranco",
+    "pe:ubigeo": "150104",
+    "population": "42986",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q808823",
+    "wikipedia": "es:Distrito de Barranco",
+    "wikipedia:en": "Barranco District"
+  }
+},
+{
+  "type": "marca",
+  "id": 40,
+  "tags": {
+    "k": "39"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944714,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Chorrillos",
+    "pe:ubigeo": "150108",
+    "population": "377175",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2321093",
+    "wikipedia": "es:Distrito de Chorrillos",
+    "wikipedia:en": "Chorrillos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 41,
+  "tags": {
+    "k": "40"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944714,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Chorrillos",
+    "pe:ubigeo": "150108",
+    "population": "377175",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2321093",
+    "wikipedia": "es:Distrito de Chorrillos",
+    "wikipedia:en": "Chorrillos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 42,
+  "tags": {
+    "k": "41"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944714,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Chorrillos",
+    "pe:ubigeo": "150108",
+    "population": "377175",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2321093",
+    "wikipedia": "es:Distrito de Chorrillos",
+    "wikipedia:en": "Chorrillos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 43,
+  "tags": {
+    "k": "42"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944714,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Chorrillos",
+    "pe:ubigeo": "150108",
+    "population": "377175",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2321093",
+    "wikipedia": "es:Distrito de Chorrillos",
+    "wikipedia:en": "Chorrillos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 44,
+  "tags": {
+    "k": "43"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944825,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Miguel",
+    "pe:ubigeo": "150136",
+    "population": "189301",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q665293",
+    "wikipedia": "es:Distrito de San Miguel",
+    "wikipedia:en": "San Miguel District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 45,
+  "tags": {
+    "k": "44"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944825,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Miguel",
+    "pe:ubigeo": "150136",
+    "population": "189301",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q665293",
+    "wikipedia": "es:Distrito de San Miguel",
+    "wikipedia:en": "San Miguel District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 46,
+  "tags": {
+    "k": "45"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944825,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Miguel",
+    "pe:ubigeo": "150136",
+    "population": "189301",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q665293",
+    "wikipedia": "es:Distrito de San Miguel",
+    "wikipedia:en": "San Miguel District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 47,
+  "tags": {
+    "k": "46"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944825,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Miguel",
+    "pe:ubigeo": "150136",
+    "population": "189301",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q665293",
+    "wikipedia": "es:Distrito de San Miguel",
+    "wikipedia:en": "San Miguel District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 48,
+  "tags": {
+    "k": "47"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944825,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Miguel",
+    "pe:ubigeo": "150136",
+    "population": "189301",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q665293",
+    "wikipedia": "es:Distrito de San Miguel",
+    "wikipedia:en": "San Miguel District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 49,
+  "tags": {
+    "k": "48"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 50,
+  "tags": {
+    "k": "49"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 51,
+  "tags": {
+    "k": "50"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 52,
+  "tags": {
+    "k": "51"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 53,
+  "tags": {
+    "k": "52"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944764,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Pueblo Libre",
+    "pe:ubigeo": "150121",
+    "population": "99936",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321959",
+    "wikipedia": "es:Distrito de Pueblo Libre",
+    "wikipedia:en": "Pueblo Libre"
+  }
+},
+{
+  "type": "marca",
+  "id": 54,
+  "tags": {
+    "k": "53"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944765,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Magdalena del Mar",
+    "pe:ubigeo": "150120",
+    "population": "82146",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303729",
+    "wikipedia": "es:Distrito de Magdalena del Mar",
+    "wikipedia:en": "Magdalena del Mar"
+  }
+},
+{
+  "type": "marca",
+  "id": 55,
+  "tags": {
+    "k": "54"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944765,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Magdalena del Mar",
+    "pe:ubigeo": "150120",
+    "population": "82146",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303729",
+    "wikipedia": "es:Distrito de Magdalena del Mar",
+    "wikipedia:en": "Magdalena del Mar"
+  }
+},
+{
+  "type": "marca",
+  "id": 56,
+  "tags": {
+    "k": "55"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 57,
+  "tags": {
+    "k": "56"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 58,
+  "tags": {
+    "k": "57"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 59,
+  "tags": {
+    "k": "58"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 60,
+  "tags": {
+    "k": "59"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 61,
+  "tags": {
+    "k": "60"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 62,
+  "tags": {
+    "k": "61"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944802,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Borja",
+    "pe:ubigeo": "150130",
+    "population": "126125",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2566267",
+    "wikipedia": "es:Distrito de San Borja",
+    "wikipedia:en": "San Borja District"
+  }
+},
+{
+  "type": "marca",
+  "id": 63,
+  "tags": {
+    "k": "62"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944802,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Borja",
+    "pe:ubigeo": "150130",
+    "population": "126125",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2566267",
+    "wikipedia": "es:Distrito de San Borja",
+    "wikipedia:en": "San Borja District"
+  }
+},
+{
+  "type": "marca",
+  "id": 64,
+  "tags": {
+    "k": "63"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944748,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Victoria",
+    "pe:ubigeo": "150115",
+    "population": "192325",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2482813",
+    "wikipedia": "es:Distrito de La Victoria",
+    "wikipedia:en": "La Victoria District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 65,
+  "tags": {
+    "k": "64"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 66,
+  "tags": {
+    "k": "65"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 67,
+  "tags": {
+    "k": "66"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 68,
+  "tags": {
+    "k": "67"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944812,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Isidro",
+    "pe:ubigeo": "150131",
+    "population": "73401",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2632912",
+    "wikipedia": "es:Distrito de San Isidro (Lima)",
+    "wikipedia:en": "San Isidro District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 69,
+  "tags": {
+    "k": "68"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944802,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Borja",
+    "pe:ubigeo": "150130",
+    "population": "126125",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2566267",
+    "wikipedia": "es:Distrito de San Borja",
+    "wikipedia:en": "San Borja District"
+  }
+},
+{
+  "type": "marca",
+  "id": 70,
+  "tags": {
+    "k": "69"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944802,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Borja",
+    "pe:ubigeo": "150130",
+    "population": "126125",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2566267",
+    "wikipedia": "es:Distrito de San Borja",
+    "wikipedia:en": "San Borja District"
+  }
+},
+{
+  "type": "marca",
+  "id": 71,
+  "tags": {
+    "k": "70"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944844,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Santiago de Surco",
+    "pe:ubigeo": "150140",
+    "population": "401980",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q427011",
+    "wikipedia": "es:Distrito de Santiago de Surco",
+    "wikipedia:en": "Santiago de Surco"
+  }
+},
+{
+  "type": "marca",
+  "id": 72,
+  "tags": {
+    "k": "71"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944844,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Santiago de Surco",
+    "pe:ubigeo": "150140",
+    "population": "401980",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q427011",
+    "wikipedia": "es:Distrito de Santiago de Surco",
+    "wikipedia:en": "Santiago de Surco"
+  }
+},
+{
+  "type": "marca",
+  "id": 73,
+  "tags": {
+    "k": "72"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944844,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Santiago de Surco",
+    "pe:ubigeo": "150140",
+    "population": "401980",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q427011",
+    "wikipedia": "es:Distrito de Santiago de Surco",
+    "wikipedia:en": "Santiago de Surco"
+  }
+},
+{
+  "type": "marca",
+  "id": 74,
+  "tags": {
+    "k": "73"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944844,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Santiago de Surco",
+    "pe:ubigeo": "150140",
+    "population": "401980",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q427011",
+    "wikipedia": "es:Distrito de Santiago de Surco",
+    "wikipedia:en": "Santiago de Surco"
+  }
+},
+{
+  "type": "marca",
+  "id": 75,
+  "tags": {
+    "k": "74"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944745,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Molina",
+    "pe:ubigeo": "150114",
+    "population": "151360",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303762",
+    "wikipedia": "es:Distrito de La Molina",
+    "wikipedia:en": "La Molina District"
+  }
+},
+{
+  "type": "marca",
+  "id": 76,
+  "tags": {
+    "k": "75"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944745,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Molina",
+    "pe:ubigeo": "150114",
+    "population": "151360",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303762",
+    "wikipedia": "es:Distrito de La Molina",
+    "wikipedia:en": "La Molina District"
+  }
+},
+{
+  "type": "marca",
+  "id": 77,
+  "tags": {
+    "k": "76"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944745,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Molina",
+    "pe:ubigeo": "150114",
+    "population": "151360",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303762",
+    "wikipedia": "es:Distrito de La Molina",
+    "wikipedia:en": "La Molina District"
+  }
+},
+{
+  "type": "marca",
+  "id": 78,
+  "tags": {
+    "k": "77"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944825,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Miguel",
+    "pe:ubigeo": "150136",
+    "population": "189301",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q665293",
+    "wikipedia": "es:Distrito de San Miguel",
+    "wikipedia:en": "San Miguel District, Lima"
+  }
+},
+{
+  "type": "marca",
+  "id": 79,
+  "tags": {
+    "k": "78"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944745,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Molina",
+    "pe:ubigeo": "150114",
+    "population": "151360",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303762",
+    "wikipedia": "es:Distrito de La Molina",
+    "wikipedia:en": "La Molina District"
+  }
+},
+{
+  "type": "marca",
+  "id": 80,
+  "tags": {
+    "k": "79"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944745,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Molina",
+    "pe:ubigeo": "150114",
+    "population": "151360",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3303762",
+    "wikipedia": "es:Distrito de La Molina",
+    "wikipedia:en": "La Molina District"
+  }
+},
+{
+  "type": "marca",
+  "id": 81,
+  "tags": {
+    "k": "80"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944683,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Ate",
+    "pe:ubigeo": "150103",
+    "population": "703028",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3769630",
+    "wikipedia": "es:Distrito de Ate",
+    "wikipedia:en": "Ate District"
+  }
+},
+{
+  "type": "marca",
+  "id": 82,
+  "tags": {
+    "k": "81"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944683,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Ate",
+    "pe:ubigeo": "150103",
+    "population": "703028",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3769630",
+    "wikipedia": "es:Distrito de Ate",
+    "wikipedia:en": "Ate District"
+  }
+},
+{
+  "type": "marca",
+  "id": 83,
+  "tags": {
+    "k": "82"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944683,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Ate",
+    "pe:ubigeo": "150103",
+    "population": "703028",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3769630",
+    "wikipedia": "es:Distrito de Ate",
+    "wikipedia:en": "Ate District"
+  }
+},
+{
+  "type": "marca",
+  "id": 84,
+  "tags": {
+    "k": "83"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944683,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Ate",
+    "pe:ubigeo": "150103",
+    "population": "703028",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3769630",
+    "wikipedia": "es:Distrito de Ate",
+    "wikipedia:en": "Ate District"
+  }
+},
+{
+  "type": "marca",
+  "id": 85,
+  "tags": {
+    "k": "84"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944683,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Ate",
+    "pe:ubigeo": "150103",
+    "population": "703028",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3769630",
+    "wikipedia": "es:Distrito de Ate",
+    "wikipedia:en": "Ate District"
+  }
+},
+{
+  "type": "marca",
+  "id": 86,
+  "tags": {
+    "k": "85"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944683,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Ate",
+    "pe:ubigeo": "150103",
+    "population": "703028",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3769630",
+    "wikipedia": "es:Distrito de Ate",
+    "wikipedia:en": "Ate District"
+  }
+},
+{
+  "type": "marca",
+  "id": 87,
+  "tags": {
+    "k": "86"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944759,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Los Olivos",
+    "pe:ubigeo": "150117",
+    "population": "362039",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2100996",
+    "wikimedia_commons": "Category:Los_Olivos_District",
+    "wikipedia": "es:Distrito de Los Olivos",
+    "wikipedia:en": "Los Olivos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 88,
+  "tags": {
+    "k": "87"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944759,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Los Olivos",
+    "pe:ubigeo": "150117",
+    "population": "362039",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2100996",
+    "wikimedia_commons": "Category:Los_Olivos_District",
+    "wikipedia": "es:Distrito de Los Olivos",
+    "wikipedia:en": "Los Olivos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 89,
+  "tags": {
+    "k": "88"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944759,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Los Olivos",
+    "pe:ubigeo": "150117",
+    "population": "362039",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2100996",
+    "wikimedia_commons": "Category:Los_Olivos_District",
+    "wikipedia": "es:Distrito de Los Olivos",
+    "wikipedia:en": "Los Olivos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 90,
+  "tags": {
+    "k": "89"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944759,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Los Olivos",
+    "pe:ubigeo": "150117",
+    "population": "362039",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2100996",
+    "wikimedia_commons": "Category:Los_Olivos_District",
+    "wikipedia": "es:Distrito de Los Olivos",
+    "wikipedia:en": "Los Olivos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 91,
+  "tags": {
+    "k": "90"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944759,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Los Olivos",
+    "pe:ubigeo": "150117",
+    "population": "362039",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2100996",
+    "wikimedia_commons": "Category:Los_Olivos_District",
+    "wikipedia": "es:Distrito de Los Olivos",
+    "wikipedia:en": "Los Olivos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 92,
+  "tags": {
+    "k": "91"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944759,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Los Olivos",
+    "pe:ubigeo": "150117",
+    "population": "362039",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2100996",
+    "wikimedia_commons": "Category:Los_Olivos_District",
+    "wikipedia": "es:Distrito de Los Olivos",
+    "wikipedia:en": "Los Olivos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 93,
+  "tags": {
+    "k": "92"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 94,
+  "tags": {
+    "k": "93"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 95,
+  "tags": {
+    "k": "94"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 96,
+  "tags": {
+    "k": "95"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 97,
+  "tags": {
+    "k": "96"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 98,
+  "tags": {
+    "k": "97"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 99,
+  "tags": {
+    "k": "98"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944821,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "San Martín de Porras",
+    "boundary": "administrative",
+    "name": "San Martín de Porres",
+    "pe:ubigeo": "150135",
+    "population": "764012",
+    "population:date": "2025",
+    "short_name": "SMP",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q3321984",
+    "wikipedia": "es:Distrito de San Martín de Porres",
+    "wikipedia:en": "San Martín de Porres District"
+  }
+},
+{
+  "type": "marca",
+  "id": 100,
+  "tags": {
+    "k": "99"
+  }
+},
+{
+  "type": "area",
+  "id": 3601944759,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Los Olivos",
+    "pe:ubigeo": "150117",
+    "population": "362039",
+    "population:date": "2025",
+    "source": "www.minam.gob.pe",
+    "source:population": "INEI",
+    "type": "boundary",
+    "wikidata": "Q2100996",
+    "wikimedia_commons": "Category:Los_Olivos_District",
+    "wikipedia": "es:Distrito de Los Olivos",
+    "wikipedia:en": "Los Olivos District"
+  }
+},
+{
+  "type": "marca",
+  "id": 101,
+  "tags": {
+    "k": "100"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,2594 @@
+{
+ "_descripcion": "Transcripción manual (lectura de imagen) de las imágenes del portal QR de la ATU. Cada entrada indica la imagen, la página, la fecha de lectura y lo que dice literalmente. 'secuencia' va en el orden en que la imagen dibuja el recorrido; 'sentido_dibujado' indica de dónde a dónde. Nada se infiere: si la imagen no lo dice, el campo no existe.",
+ "leido": "2026-12-09",
+ "imagenes": [
+  {
+   "id": "metro_L1_mapa",
+   "imagen": "imagenes/MetroLima/L1/Mapa-LInea-1.png",
+   "pagina": "MetroLima/L1/",
+   "ruta": "L1",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Bayóvar (inicial) → Villa El Salvador (final)",
+   "secuencia": [
+    "Bayóvar",
+    "Santa Rosa",
+    "San Martín",
+    "San Carlos",
+    "Los Postes",
+    "Los Jardines",
+    "Pirámides del Sol",
+    "Caja de Agua",
+    "Presbítero Maestro",
+    "El Ángel",
+    "M. Grau",
+    "Gamarra",
+    "Arriola",
+    "La Cultura",
+    "San Borja Sur",
+    "Angamos",
+    "Cabitos",
+    "Ayacucho",
+    "Jorge Chávez",
+    "Atocongo",
+    "San Juan",
+    "María Auxiliadora",
+    "Villa María",
+    "Pumacahua",
+    "Parque Industrial",
+    "Villa El Salvador"
+   ]
+  },
+  {
+   "id": "metro_L2_mapa",
+   "imagen": "imagenes/MetroLima/L2/Mapa-Linea-2.png",
+   "pagina": "MetroLima/L2/",
+   "ruta": "L2",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Evitamiento → Mercado Santa Anita (tramo en operación dibujado en negro; el resto de la línea en amarillo sin estaciones nombradas)",
+   "secuencia": [
+    "Evitamiento",
+    "Óvalo Santa Anita",
+    "Colectora Industrial",
+    "Hermilio Valdizán",
+    "Mercado Santa Anita"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a domingo",
+     "inicio": "06:00",
+     "fin": "23:00"
+    }
+   ],
+   "notas": [
+    "La imagen dice 'GRATIS por 3 meses - SIN TARJETA' sin fecha de inicio: es una promoción temporal y el tramo puede haber cambiado desde que se publicó la imagen."
+   ]
+  },
+  {
+   "id": "tarifa_metro",
+   "imagen": "imagenes/Tarifarios/imagenes/Tarifario-Metro.png",
+   "pagina": "Tarifarios/Metro.php",
+   "ruta": "L1",
+   "tipo": "tarifa",
+   "titulo": "Tarifas de la Línea 1 del Metro de Lima y Callao",
+   "tarifas": [
+    {
+     "categoria": "Adulto",
+     "para_quien": "Pasajero general",
+     "tarjeta_soles": 5.0,
+     "pasaje_soles": 1.5
+    },
+    {
+     "categoria": "Medio",
+     "para_quien": "Escolares, universitarios y alumnos de institutos superiores",
+     "tarjeta_soles": 5.0,
+     "pasaje_soles": 0.75
+    }
+   ]
+  },
+  {
+   "id": "met_regular_A",
+   "imagen": "imagenes/Metropolitano/imagenes/A-REGULAR.png",
+   "pagina": "Metropolitano/Servicios/RegularA.php",
+   "ruta": "A",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial y final) → Estación Central (inicial y final). El dibujo muestra un lazo en el centro: de Caquetá baja directo a Estación Central por un lado y por el otro pasa por Ramón Castilla, Tacna, Jirón de la Unión y Colmena.",
+   "secuencia": [
+    "Naranjal",
+    "Izaguirre",
+    "Pacífico",
+    "Independencia",
+    "Los Jazmines",
+    "Tomás Valle",
+    "El Milagro",
+    "Honorio Delgado",
+    "UNI",
+    "Parque del Trabajo",
+    "Caquetá",
+    "Ramón Castilla",
+    "Tacna",
+    "Jirón de la Unión",
+    "Colmena",
+    "Estación Central"
+   ],
+   "notas": [
+    "16 paradas, coincide con el conteo oficial de 16.",
+    "Los extremos NO son Los Incas → Plaza de Flores, como dice la descripción cargada en el GTFS: son Naranjal ↔ Estación Central (también en el texto de la página)."
+   ]
+  },
+  {
+   "id": "met_regular_B",
+   "imagen": "imagenes/Metropolitano/imagenes/nuevo-Regular-B-QR.jpg",
+   "pagina": "Metropolitano/Servicios/RegularB.php",
+   "ruta": "B",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Chimpu Ocllo (inicial y final) → Estación Central (inicial y final), con lazo en el centro por Dos de Mayo, Quilca y España.",
+   "secuencia": [
+    "Chimpu Ocllo",
+    "Los Incas",
+    "Andrés Belaunde",
+    "22 de Agosto",
+    "Las Vegas",
+    "Universidad",
+    "Naranjal",
+    "Izaguirre",
+    "Pacífico",
+    "Independencia",
+    "Los Jazmines",
+    "Tomás Valle",
+    "El Milagro",
+    "Honorio Delgado",
+    "UNI",
+    "Parque del Trabajo",
+    "Caquetá",
+    "Dos de Mayo",
+    "Quilca",
+    "España",
+    "Estación Central"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "sentido": "ambos",
+     "inicio": "10:00",
+     "fin": "23:00"
+    },
+    {
+     "dias": "Sábado",
+     "sentido": "ambos",
+     "inicio": "05:00",
+     "fin": "23:00"
+    },
+    {
+     "dias": "Domingo",
+     "sentido": "ambos",
+     "inicio": "05:00",
+     "fin": "22:00"
+    }
+   ],
+   "notas": [
+    "Título 'NUEVA PARADA': Las Vegas marcada como 'Nueva estación'.",
+    "21 paradas con Estación Central; el conteo oficial dice 20.",
+    "De lunes a viernes empieza a las 10:00, no a las 05:00 como en el GTFS."
+   ]
+  },
+  {
+   "id": "met_regular_C",
+   "imagen": "imagenes/Metropolitano/imagenes/REGULAR-C-QR.png",
+   "pagina": "Metropolitano/Servicios/RegularC.php",
+   "ruta": "C",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Estación Ramón Castilla (inicial y final) → Terminal Matellini (inicial y final)",
+   "secuencia": [
+    "Ramón Castilla",
+    "Tacna",
+    "Jirón de la Unión",
+    "Colmena",
+    "Estación Central",
+    "Estadio Nacional",
+    "México",
+    "Canadá",
+    "Javier Prado",
+    "Canaval y Moreyra",
+    "Aramburú",
+    "Domingo Orué",
+    "Angamos",
+    "Ricardo Palma",
+    "Benavides",
+    "28 de Julio",
+    "Plaza de Flores",
+    "Balta",
+    "Bulevar",
+    "Estadio Unión",
+    "Escuela Militar",
+    "Terán",
+    "Rosario de Villa",
+    "Matellini"
+   ],
+   "conexiones": {
+    "Tacna": "Corredor Azul",
+    "México": "Corredor Morado",
+    "Javier Prado": "Corredor Rojo",
+    "Canaval y Moreyra": "Corredor Morado",
+    "Balta": "Corredor Azul"
+   },
+   "notas": [
+    "24 paradas dibujadas; el conteo oficial dice 26."
+   ]
+  },
+  {
+   "id": "met_regular_D",
+   "imagen": "imagenes/Metropolitano/imagenes/D-REGULAR.png",
+   "pagina": "Metropolitano/Servicios/RegularD.php",
+   "ruta": "D",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial y final) → Estación Central (inicial y final), con lazo por Dos de Mayo, Quilca y España.",
+   "secuencia": [
+    "Naranjal",
+    "Izaguirre",
+    "Pacífico",
+    "Independencia",
+    "Los Jazmines",
+    "Tomás Valle",
+    "El Milagro",
+    "Honorio Delgado",
+    "UNI",
+    "Parque del Trabajo",
+    "Caquetá",
+    "Dos de Mayo",
+    "Quilca",
+    "España",
+    "Estación Central"
+   ],
+   "notas": [
+    "El GTFS dice que la ruta D fue eliminada (migración 20251016070646), pero el portal la publica con página y horario."
+   ]
+  },
+  {
+   "id": "met_EX1_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/EXPRESO-1AN_NS.jpg",
+   "pagina": "Metropolitano/Servicios/X1-M.php",
+   "ruta": "EX1",
+   "sentido": "NS",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Estación Central (inicial) → Terminal Matellini (final)",
+   "secuencia": [
+    "Estación Central",
+    "Estadio Nacional",
+    "Javier Prado",
+    "Canaval y Moreyra",
+    "Angamos",
+    "28 de Julio",
+    "Balta",
+    "Estadio Unión",
+    "Terán",
+    "Matellini"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "05:30",
+     "fin": "21:00"
+    },
+    {
+     "dias": "Sábado y domingo",
+     "inicio": "06:30",
+     "fin": "21:00"
+    }
+   ],
+   "notas": [
+    "Título 'NUEVAS PARADAS': Estadio Unión y Terán."
+   ]
+  },
+  {
+   "id": "met_EX1_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/EXPRESO-1AN_SN.jpg",
+   "pagina": "Metropolitano/Servicios/X1-SN-N.php",
+   "ruta": "EX1",
+   "sentido": "SN",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Terminal Matellini (inicial) → Estación Central (final)",
+   "secuencia": [
+    "Matellini",
+    "Terán",
+    "Estadio Unión",
+    "Balta",
+    "Angamos",
+    "Canaval y Moreyra",
+    "Javier Prado",
+    "Estadio Nacional",
+    "Estación Central"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "05:00",
+     "fin": "21:00"
+    },
+    {
+     "dias": "Sábado y domingo",
+     "inicio": "06:00",
+     "fin": "21:00"
+    }
+   ],
+   "notas": [
+    "En sentido sur-norte no dibuja parada en 28 de Julio (el trazo pasa sin círculo)."
+   ]
+  },
+  {
+   "id": "met_EX2_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/nuevo-EX2-(norte-a-sur)-QR.jpg",
+   "pagina": "Metropolitano/Servicios/X2-NS-M.php",
+   "ruta": "EX2",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial) → 28 de Julio (final)",
+   "secuencia": [
+    "Naranjal",
+    "Canadá",
+    "Javier Prado",
+    "Ricardo Palma",
+    "28 de Julio"
+   ]
+  },
+  {
+   "id": "met_EX2_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/nuevo-EX2-(sur-a-norte)-QR.jpg",
+   "pagina": "Metropolitano/Servicios/X2-SN-M.php",
+   "ruta": "EX2",
+   "sentido": "SN",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Ricardo Palma (inicial) → Terminal Naranjal (final)",
+   "secuencia": [
+    "Ricardo Palma",
+    "Javier Prado",
+    "Canadá",
+    "Naranjal"
+   ]
+  },
+  {
+   "id": "met_EX3_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/EXPRESO-3A.png",
+   "pagina": "Metropolitano/Servicios/X3-M.php",
+   "ruta": "EX3",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial) → Estación 28 de Julio (final)",
+   "secuencia": [
+    "Naranjal",
+    "Angamos",
+    "Benavides",
+    "28 de Julio"
+   ]
+  },
+  {
+   "id": "met_EX3_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/EXPRESO-3B.png",
+   "pagina": "Metropolitano/Servicios/X3-N.php",
+   "ruta": "EX3",
+   "sentido": "SN",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Estación Benavides (inicial) → Terminal Naranjal (final)",
+   "secuencia": [
+    "Benavides",
+    "Angamos",
+    "Naranjal"
+   ]
+  },
+  {
+   "id": "met_EX5",
+   "imagen": "imagenes/Metropolitano/imagenes/Nuevo-mapa-EX5_2024.jpg",
+   "pagina": "Metropolitano/Servicios/X5.php",
+   "ruta": "EX5",
+   "sentido": "ambos",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial y final) ↔ Plaza de Flores (inicial y final)",
+   "secuencia": [
+    "Naranjal",
+    "Izaguirre",
+    "Tomás Valle",
+    "UNI",
+    "Caquetá",
+    "España",
+    "Estación Central",
+    "Canadá",
+    "Javier Prado",
+    "Canaval y Moreyra",
+    "Angamos",
+    "Ricardo Palma",
+    "Plaza de Flores"
+   ],
+   "notas": [
+    "Título 'RECORRIDO MODIFICADO'. El nombre del archivo dice 2024.",
+    "El lazo del centro dibuja España en un ramal y Estación Central en el otro; no indica en qué sentido para en cada una."
+   ]
+  },
+  {
+   "id": "met_EX6",
+   "imagen": "imagenes/Metropolitano/imagenes/EXPRESO-6.png",
+   "pagina": "Metropolitano/Servicios/X6.php",
+   "ruta": "EX6",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Izaguirre (inicial) → Estación Benavides (final)",
+   "secuencia": [
+    "Izaguirre",
+    "Independencia",
+    "Estación Central",
+    "Javier Prado",
+    "Canaval y Moreyra",
+    "Angamos",
+    "Benavides"
+   ]
+  },
+  {
+   "id": "met_EX7",
+   "imagen": "imagenes/Metropolitano/imagenes/EXPRESO-7.png",
+   "pagina": "Metropolitano/Servicios/X7.php",
+   "ruta": "EX7",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Tomás Valle (inicial) → Estación Angamos (final)",
+   "secuencia": [
+    "Tomás Valle",
+    "Estación Central",
+    "Javier Prado",
+    "Canaval y Moreyra",
+    "Angamos"
+   ]
+  },
+  {
+   "id": "met_EX8",
+   "imagen": "imagenes/Metropolitano/imagenes/nuevo-EX8-QR.jpg",
+   "pagina": "Metropolitano/Servicios/X8.php",
+   "ruta": "EX8",
+   "sentido": "ambos",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Izaguirre (inicial y final) ↔ Plaza de Flores (inicial y final)",
+   "secuencia": [
+    "Izaguirre",
+    "Independencia",
+    "Tomás Valle",
+    "UNI",
+    "Estación Central",
+    "Javier Prado",
+    "Canaval y Moreyra",
+    "Angamos",
+    "Benavides",
+    "Plaza de Flores"
+   ],
+   "notas": [
+    "Título 'RECORRIDO MODIFICADO'."
+   ]
+  },
+  {
+   "id": "met_EX9_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/nuevo-EX9-(norte-a-sur)-QR.jpg",
+   "pagina": "Metropolitano/Servicios/EX9-NS.php",
+   "ruta": "EX9",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "UNI (inicial) → Benavides (final)",
+   "secuencia": [
+    "UNI",
+    "Caquetá",
+    "Canadá",
+    "Canaval y Moreyra",
+    "Angamos",
+    "Benavides"
+   ],
+   "notas": [
+    "Pasa por el lazo central sin dibujar parada en Estación Central."
+   ]
+  },
+  {
+   "id": "met_EX9_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/nuevo-EX9-(sur-a-norte)-QR.jpg",
+   "pagina": "Metropolitano/Servicios/EX9-SN.php",
+   "ruta": "EX9",
+   "sentido": "SN",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Plaza de Flores (inicial) → UNI (final)",
+   "secuencia": [
+    "Plaza de Flores",
+    "Benavides",
+    "Angamos",
+    "Canaval y Moreyra",
+    "Javier Prado",
+    "Estación Central",
+    "España",
+    "Caquetá",
+    "UNI"
+   ],
+   "notas": [
+    "Título 'NUEVO RECORRIDO'."
+   ]
+  },
+  {
+   "id": "met_EX10",
+   "imagen": "imagenes/Metropolitano/imagenes/EXPRESO-10.png",
+   "pagina": "Metropolitano/Servicios/X10.php",
+   "ruta": "EX10",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial) → Estación Central (final)",
+   "secuencia": [
+    "Naranjal",
+    "Caquetá",
+    "Ramón Castilla",
+    "Tacna",
+    "Jirón de la Unión",
+    "Colmena",
+    "Estación Central"
+   ],
+   "notas": [
+    "Coincide con la relación OSM 19935795 que ya usaba el GTFS (7 paradas)."
+   ]
+  },
+  {
+   "id": "met_EX11_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/EX11-NS.jpg",
+   "pagina": "Metropolitano/Servicios/EX11-NS.php",
+   "ruta": "EX11",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Los Incas (inicial) → Estación Central (final)",
+   "secuencia": [
+    "Los Incas",
+    "Andrés Belaunde",
+    "22 de Agosto",
+    "Las Vegas",
+    "Universidad",
+    "Pacífico",
+    "Estación Central"
+   ],
+   "notas": [
+    "Título 'NUEVA PARADA' (Las Vegas)."
+   ]
+  },
+  {
+   "id": "met_EX11_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/EX11-SN.jpg",
+   "pagina": "Metropolitano/Servicios/EX11-SN.php",
+   "ruta": "EX11",
+   "sentido": "SN",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Estación Central (inicial) → Los Incas (final)",
+   "secuencia": [
+    "Estación Central",
+    "Naranjal",
+    "Universidad",
+    "Las Vegas",
+    "22 de Agosto",
+    "Andrés Belaunde",
+    "Los Incas"
+   ]
+  },
+  {
+   "id": "met_EX12",
+   "imagen": "imagenes/Metropolitano/imagenes/EX12.jpg",
+   "pagina": "Metropolitano/Servicios/X12.php",
+   "ruta": "EX12",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Estación Central (inicial) → Benavides (final)",
+   "secuencia": [
+    "Estación Central",
+    "Estadio Nacional",
+    "Javier Prado",
+    "Canaval y Moreyra",
+    "Angamos",
+    "Benavides"
+   ],
+   "notas": [
+    "Título 'NUEVO EXPRESO'."
+   ]
+  },
+  {
+   "id": "met_EX13_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/EX13-NS.png",
+   "pagina": "Metropolitano/Servicios/EX13-NS.php",
+   "ruta": "EX13",
+   "sentido": "NS",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Chimpu Ocllo (inicial) → Estación Central (final)",
+   "secuencia": [
+    "Chimpu Ocllo",
+    "Andrés Belaunde",
+    "UNI",
+    "Estación Central"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "05:00",
+     "fin": "10:00"
+    }
+   ],
+   "notas": [
+    "Título 'NUEVO RECORRIDO'. 4 paradas; el conteo oficial antiguo dice 5."
+   ]
+  },
+  {
+   "id": "met_EX13_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/EX13-SN.png",
+   "pagina": "Metropolitano/Servicios/EX13-SN.php",
+   "ruta": "EX13",
+   "sentido": "SN",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Estación Central (inicial) → Chimpu Ocllo (final)",
+   "secuencia": [
+    "Estación Central",
+    "Los Incas",
+    "Chimpu Ocllo"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "05:50",
+     "fin": "10:00"
+    }
+   ],
+   "notas": [
+    "3 paradas: en sur-norte para en Los Incas y no en Andrés Belaunde ni UNI."
+   ]
+  },
+  {
+   "id": "met_SX_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/SX-Recorrido-nuevo2026.jpg",
+   "pagina": "Metropolitano/Servicios/SX-M.php",
+   "ruta": "SX",
+   "sentido": "NS",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial) → 28 de Julio (final)",
+   "secuencia": [
+    "Naranjal",
+    "Canaval y Moreyra",
+    "Aramburú",
+    "Angamos",
+    "Benavides",
+    "28 de Julio"
+   ],
+   "notas": [
+    "Título 'RECORRIDO MODIFICADO'; el nombre del archivo dice 2026. La imagen llama a la estación 'Aramburú / Comunidad Andina'."
+   ]
+  },
+  {
+   "id": "met_SX_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/SX-1B.png",
+   "pagina": "Metropolitano/Servicios/SX-N.php",
+   "ruta": "SX",
+   "sentido": "SN",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Estación Aramburú (inicial) → Terminal Naranjal (final)",
+   "secuencia": [
+    "Aramburú",
+    "Canaval y Moreyra",
+    "Naranjal"
+   ]
+  },
+  {
+   "id": "met_SXN_NS",
+   "imagen": "imagenes/Metropolitano/imagenes/SXN-NS-M.png",
+   "pagina": "Metropolitano/Servicios/SXN-NS-M.php",
+   "ruta": "SXN",
+   "sentido": "NS",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Terminal Naranjal (inicial) → Estación Central (final)",
+   "secuencia": [
+    "Naranjal",
+    "Dos de Mayo",
+    "Quilca",
+    "España",
+    "Estación Central"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "05:00",
+     "fin": "10:00"
+    },
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "16:30",
+     "fin": "20:30"
+    }
+   ],
+   "notas": [
+    "Título 'NUEVAS PARADAS' (Dos de Mayo, Quilca, España)."
+   ]
+  },
+  {
+   "id": "met_SXN_SN",
+   "imagen": "imagenes/Metropolitano/imagenes/SXN-SN-M.png",
+   "pagina": "Metropolitano/Servicios/SXN-SN-M.php",
+   "ruta": "SXN",
+   "sentido": "SN",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "Estación Central (inicial) → Terminal Naranjal (final)",
+   "secuencia": [
+    "Estación Central",
+    "España",
+    "Quilca",
+    "Dos de Mayo",
+    "Naranjal"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "05:30",
+     "fin": "10:00"
+    },
+    {
+     "dias": "Lunes a viernes",
+     "inicio": "17:00",
+     "fin": "21:00"
+    }
+   ],
+   "notas": [
+    "El orden en el lazo central (Estación Central → España → Quilca → Dos de Mayo) se deduce del dibujo; la imagen no lo numera."
+   ]
+  },
+  {
+   "id": "met_SXN22",
+   "imagen": "imagenes/Metropolitano/imagenes/SXN-22-Agosto.jpg",
+   "pagina": "Metropolitano/Servicios/SXN22.php",
+   "ruta": "SXN-22A",
+   "sentido": "NS",
+   "tipo": "secuencia_y_horario",
+   "sentido_dibujado": "22 de Agosto (inicial) → Estación Central (final)",
+   "secuencia": [
+    "22 de Agosto",
+    "Las Vegas",
+    "Universidad",
+    "Naranjal",
+    "Dos de Mayo",
+    "Quilca",
+    "España",
+    "Estación Central"
+   ],
+   "horario": [
+    {
+     "dias": "Lunes a viernes",
+     "sentido": "NS",
+     "inicio": "06:00",
+     "fin": "08:30"
+    }
+   ],
+   "notas": [
+    "Título 'NUEVA PARADA' (Las Vegas)."
+   ]
+  },
+  {
+   "id": "met_Lechucero",
+   "imagen": "imagenes/Metropolitano/imagenes/mapa-Lechucero2.png",
+   "pagina": "Metropolitano/Servicios/Lechucero.php",
+   "ruta": "LECHUCERO",
+   "sentido": "ambos",
+   "tipo": "secuencia",
+   "sentido_dibujado": "Terminal Naranjal (inicial y final) ↔ Terminal Matellini (inicial y final)",
+   "secuencia": [
+    "Naranjal",
+    "Izaguirre",
+    "Tomás Valle",
+    "UNI",
+    "Ramón Castilla",
+    "Jirón de la Unión",
+    "Canadá",
+    "Angamos",
+    "Ricardo Palma",
+    "Balta",
+    "Bulevar",
+    "Matellini"
+   ],
+   "notas": [
+    "Título 'RECORRIDO MODIFICADO'. 12 paradas; la descripción antigua decía 18.",
+    "El horario está en el texto de la página: 11:30 p. m. - 4:00 a. m."
+   ]
+  },
+  {
+   "id": "tarifa_metropolitano",
+   "imagen": "imagenes/Tarifarios/imagenes/Tarifa-Metropolitano JULIO.png",
+   "pagina": "Tarifarios/Metropolitano.php",
+   "sistema": "metropolitano",
+   "tipo": "tarifa",
+   "tarifas": [
+    {
+     "concepto": "Troncal",
+     "soles": 3.2
+    },
+    {
+     "concepto": "Alimentadores",
+     "soles": 3.5,
+     "aplica_a": "La Ensenada, Puente Piedra, Trapiche, Villa el Salvador, Milagro de Jesús, Collique, Carabayllo, Universitaria, San Juan de Dios, Torre Blanca, Naranjal, Los Alisos, Bertello, Izaguirre, Los Olivos, Antúnez de Mayolo, Payet, Tahuantinsuyo, Puno, Belaunde, América, Cedros de Villa y Los Próceres"
+    },
+    {
+     "concepto": "Troncal + Alimentador (integrada)",
+     "soles": 3.5
+    },
+    {
+     "concepto": "Alimentador + Troncal + Alimentador (integrada)",
+     "soles": 3.5
+    },
+    {
+     "concepto": "Estudiantes: Troncal + alimentador + troncal",
+     "soles": 1.75
+    },
+    {
+     "concepto": "Estudiantes: Troncal + alimentador",
+     "soles": 1.75
+    },
+    {
+     "concepto": "Estudiantes: Solo troncal",
+     "soles": 1.6
+    },
+    {
+     "concepto": "Estudiantes: Alimentador",
+     "soles": 1.75
+    }
+   ],
+   "notas": [
+    "El nombre del archivo dice 'JULIO', sin año. La imagen no tiene fecha de vigencia."
+   ]
+  },
+  {
+   "id": "tarifa_corredor_azul",
+   "imagen": "imagenes/Tarifarios/imagenes/NuevaTarifa-corredor-azul-VF.png",
+   "pagina": "Tarifarios/Corredor-Azul.php",
+   "sistema": "corredor_azul",
+   "tipo": "tarifa",
+   "tarifas": [
+    {
+     "concepto": "Tarifa directa",
+     "servicios": "301, 303, 305, 336",
+     "soles": 2.45
+    },
+    {
+     "concepto": "Tarifa diferencial (zonal)",
+     "servicios": "370, 371",
+     "soles": 1.0
+    },
+    {
+     "concepto": "Tarifa diferencial (zonal) Norte: Pizarro→24 de Junio (301-336), Pizarro→Condominios (305), Alcázar→Caja de Agua (303)",
+     "soles": 1.0
+    },
+    {
+     "concepto": "Tarifa diferencial (zonal) Sur: Pardo→Plaza Butters (301), Javier Prado→Pardo (336)",
+     "soles": 1.5
+    },
+    {
+     "concepto": "Tarifa integrada Corredor Azul (dos servicios, ver tabla en la imagen)",
+     "soles": 2.45
+    }
+   ],
+   "terminales": {
+    "301": "24 de Junio (Rímac) ↔ Plaza Butters (Barranco); sur: El Sol (Barranco) → 24 de Junio",
+    "303": "Caja de Agua (SJL) → 2 de Mayo (Miraflores); sur: 2 de Mayo → Próceres (SJL)",
+    "305": "Condominios (Rímac) → 2 de Mayo (Miraflores); sur: Piura (Miraflores) → Condominios",
+    "336": "24 de Junio (Rímac) → Pardo (Miraflores); sur: Pardo → 24 de Junio",
+    "370": "Flor de Amancaes (Rímac) ↔ Acho (Rímac)",
+    "371": "Condominios (Rímac) ↔ Amancaes (Rímac)"
+   },
+   "reglas": [
+    "Tiempo máximo de conexión: 2 horas.",
+    "La tarifa de estudiantes es el 50 % de la tarifa general o zonal."
+   ]
+  },
+  {
+   "id": "tarifa_corredor_rojo",
+   "imagen": "imagenes/Tarifarios/imagenes/NuevaTarifas-ROJOVF.png",
+   "pagina": "Tarifarios/Corredor-Rojo.php",
+   "sistema": "corredor_rojo",
+   "tipo": "tarifa",
+   "tarifas": [
+    {
+     "concepto": "Tarifa directa",
+     "servicios": "201, 204, 206, 209",
+     "soles": 2.43
+    },
+    {
+     "concepto": "Tarifa diferencial (zonal) Oeste: Aliaga→Contisuyo-Faucett (204), Gregorio Escobedo→San Marcos (206-209), Gregorio Escobedo→Óvalo La Perla (201); Este: La Molina→Ceres/Tagore (201-209), La Molina→Huertos (204), La Molina→Río Amarillo (206)",
+     "soles": 1.2
+    },
+    {
+     "concepto": "Tarifa integrada Corredor Rojo (dos servicios, ver tabla en la imagen)",
+     "soles": 2.43
+    }
+   ],
+   "terminales": {
+    "201": "Óvalo La Perla (Callao) ↔ Ceres (Ate)",
+    "204": "Faucett (Callao) → Huertos (Manchay); este-oeste: Huertos (Machay) → Contisuyo (San Miguel)",
+    "206": "San Marcos (Cercado de Lima) → Río Amarillo (La Molina); este-oeste: Santa María (La Molina) → San Marcos",
+    "209": "San Marcos (Cercado de Lima) ↔ Tagore (Ate)"
+   },
+   "reglas": [
+    "Tiempo máximo de conexión: 2 horas.",
+    "La tarifa de estudiantes es el 50 % de la tarifa general o zonal."
+   ]
+  },
+  {
+   "id": "tarifa_corredor_morado",
+   "imagen": "imagenes/Tarifarios/imagenes/Tarifario-Corredor-Morado.png",
+   "pagina": "Tarifarios/Corredor-Morado.php",
+   "sistema": "corredor_morado",
+   "tipo": "tarifa",
+   "tarifas": [
+    {
+     "concepto": "Tarifa directa",
+     "servicios": "404, 405, 406, 412",
+     "soles": 2.8
+    },
+    {
+     "concepto": "Tarifa diferencial (zonal) Sur: paraderos av. Abancay→La Virgen (404), av. Abancay→C. Moreyra (405), Ancash→Washington (406)",
+     "soles": 2.0
+    },
+    {
+     "concepto": "Tarifa diferencial (zonal) Sur: Lima (av. Las Flores, SJL)→N. Piérola (412)",
+     "soles": 1.5
+    },
+    {
+     "concepto": "Tarifa diferencial (zonal): Ov. Bolognesi→La Virgen (404), 15 de Caja de Agua→La Capilla (412), Concejo (SJL)→La Capilla (404-405-406)",
+     "soles": 1.0
+    },
+    {
+     "concepto": "Tarifa integrada: cualquier paradero del Corredor Morado, conexión en av. Abancay, segunda validación S/ 0.00",
+     "soles": 2.8
+    }
+   ],
+   "terminales": {
+    "404": "La Capilla (SJL) ↔ La Virgen (Magdalena)",
+    "405": "La Capilla (SJL) → Canaval Moreyra (San Isidro); sur: Javier Prado (San Isidro) → La Capilla",
+    "406": "La Capilla (SJL) ↔ Jr. Washington (Cercado de Lima)",
+    "412": "La Capilla (SJL) ↔ Nicolás de Piérola (Cercado de Lima)"
+   },
+   "reglas": [
+    "Tiempo máximo de conexión: 2 horas.",
+    "La tarifa de estudiantes es el 50 % de la tarifa general o zonal.",
+    "La segunda validación debe hacerse en un paradero de la av. Abancay en el mismo sentido."
+   ]
+  },
+  {
+   "id": "tarifa_integrada_rojo_azul",
+   "imagen": "imagenes/Tarifarios/imagenes/Nuevo_Tarifas rojo y azul.png",
+   "pagina": "Tarifarios/TarifasIntegradas.php",
+   "sistema": "corredores",
+   "tipo": "tarifa",
+   "tarifas": [
+    {
+     "concepto": "Rojo (201, 204, 206, 209) → Azul (301, 303, 305, 336), conexión en Manuel Bañón, Soledad, Javier Prado, D. Casanova u Olavide",
+     "soles": 3.6
+    },
+    {
+     "concepto": "Azul (301, 303, 305, 336) → Rojo (201, 204, 206, 209), conexión en Arenales o Petit Thouars",
+     "soles": 3.6
+    }
+   ],
+   "reglas": [
+    "Tiempo máximo de conexión: 2 horas.",
+    "La tarifa de estudiantes es el 50 % de la tarifa integrada."
+   ]
+  },
+  {
+   "id": "tarifa_integrada_morado_rojo",
+   "imagen": "imagenes/Tarifarios/imagenes/Tarifario-Integrado2.png",
+   "pagina": "Tarifarios/TarifasIntegradas2.php",
+   "sistema": "corredores",
+   "tipo": "tarifa",
+   "tarifas": [
+    {
+     "concepto": "Morado 404 → Rojo 204 (Brasil con Javier Prado) desde SJL, destino San Miguel",
+     "soles": 3.5
+    },
+    {
+     "concepto": "Morado 404 → Rojo 204 desde av. Abancay, destino San Miguel",
+     "soles": 2.5
+    },
+    {
+     "concepto": "Morado 404 → Rojo 204 desde Óvalo Bolognesi, destino San Miguel",
+     "soles": 2.0
+    },
+    {
+     "concepto": "Rojo 204 → Morado 404 (Brasil con Javier Prado) desde av. La Marina, destino San Juan de Lurigancho",
+     "soles": 3.5
+    }
+   ],
+   "reglas": [
+    "Tiempo máximo de conexión: 2 horas.",
+    "La tarifa de estudiantes es el 50 % de la tarifa integrada."
+   ]
+  },
+  {
+   "id": "alimentadores_plataforma_semana",
+   "imagen": "imagenes/imagenes/IMAGENESNUMERO1.png | IMAGENESNUMERO2.png | IMAGENESNUMERO3.png",
+   "pagina": "Buses/index.php",
+   "sistema": "metropolitano_alimentador",
+   "tipo": "programacion_semanal",
+   "vigencia_texto": "Programación del 7 al 13 de diciembre (la imagen no indica el año; se leyó el 9-dic-2026)",
+   "alcance": "SOLO los buses alimentadores con plataforma (accesibles para silla de ruedas). No es la frecuencia de todo el servicio alimentador.",
+   "formato_horas": "24 h; valores > 24:00 pasan la medianoche. Cada franja es [primera salida, última salida].",
+   "rutas": [
+    {
+     "ruta_alimentador": "Los Alisos",
+     "zona": "norte",
+     "paradero": "Avenida C",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 30,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:44",
+         "08:46"
+        ],
+        [
+         "11:29",
+         "21:28"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:30",
+         "08:30"
+        ],
+        [
+         "11:46",
+         "21:42"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:42",
+         "23:36"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:28",
+         "23:51"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:54",
+         "23:00"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:41",
+         "23:16"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Bertello",
+     "zona": "norte",
+     "paradero": "Los Pinos",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 70,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:57",
+         "14:56"
+        ],
+        [
+         "17:12",
+         "23:25"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:29",
+         "13:46"
+        ],
+        [
+         "16:40",
+         "23:51"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:39",
+         "20:41"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:07",
+         "21:03"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:11",
+         "22:55"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:36",
+         "23:22"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Izaguirre",
+     "zona": "norte",
+     "paradero": "Santa Rosa",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 40,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:42",
+         "14:47"
+        ],
+        [
+         "17:28",
+         "20:27"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:59",
+         "14:26"
+        ],
+        [
+         "17:51",
+         "20:48"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:24",
+         "23:35"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:43",
+         "23:55"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:45",
+         "22:43"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:59",
+         "23:00"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Los Olivos",
+     "zona": "norte",
+     "paradero": "Canta Callao",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 40,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:45",
+         "14:29"
+        ],
+        [
+         "17:54",
+         "23:32"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:43",
+         "14:09"
+        ],
+        [
+         "16:51",
+         "23:51"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:27",
+         "22:18"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:45",
+         "22:37"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:30",
+         "22:31"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:46",
+         "22:50"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Antúnez de Mayolo",
+     "zona": "norte",
+     "paradero": "Nísperos",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 60,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:54",
+         "08:46"
+        ],
+        [
+         "17:44",
+         "23:34"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:21",
+         "08:16"
+        ],
+        [
+         "17:12",
+         "24:00"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:25",
+         "23:14"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:49",
+         "23:45"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:15",
+         "22:19"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:38",
+         "22:42"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Payet",
+     "zona": "norte",
+     "paradero": "4 de noviembre",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 30,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:50",
+         "08:50"
+        ],
+        [
+         "17:50",
+         "23:46"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:37",
+         "08:37"
+        ],
+        [
+         "17:36",
+         "24:00"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:58",
+         "23:59"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:45",
+         "24:13"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:40",
+         "23:03"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:54",
+         "23:17"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Tahuantinsuyo",
+     "zona": "norte",
+     "paradero": "Mascaypacha",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 30,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:56",
+         "14:52"
+        ],
+        [
+         "17:50",
+         "23:47"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:43",
+         "14:38"
+        ],
+        [
+         "17:45",
+         "24:04"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:50",
+         "23:55"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:39",
+         "24:09"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:50",
+         "23:05"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:39",
+         "23:18"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Puno",
+     "zona": "norte",
+     "paradero": "Vallejo",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 50,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:15",
+         "12:35"
+        ],
+        [
+         "16:07",
+         "23:33"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:41",
+         "12:09"
+        ],
+        [
+         "16:34",
+         "23:54"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:48",
+         "11:39"
+        ],
+        [
+         "14:21",
+         "23:44"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:25",
+         "11:13"
+        ],
+        [
+         "14:49",
+         "24:07"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:52",
+         "11:44"
+        ],
+        [
+         "15:29",
+         "22:59"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:34",
+         "11:23"
+        ],
+        [
+         "15:53",
+         "23:23"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Belaunde",
+     "zona": "norte",
+     "paradero": "3 de Octubre",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 60,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:48",
+         "12:27"
+        ],
+        [
+         "17:34",
+         "24:38"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:13",
+         "12:02"
+        ],
+        [
+         "17:01",
+         "24:13"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:53",
+         "13:41"
+        ],
+        [
+         "16:44",
+         "24:21"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:26",
+         "13:10"
+        ],
+        [
+         "16:13",
+         "23:55"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:25",
+         "11:21"
+        ],
+        [
+         "15:47",
+         "23:29"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:50",
+         "11:49"
+        ],
+        [
+         "15:21",
+         "23:06"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Milagros de Jesús",
+     "zona": "norte",
+     "paradero": "San Pedro",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 80,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:10",
+         "23:11"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:54",
+         "23:46"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:00",
+         "23:00"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:44",
+         "23:44"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:00",
+         "22:19"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:31",
+         "22:48"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Carabayllo",
+     "zona": "norte",
+     "paradero": "Tokio",
+     "terminal": "Belaunde",
+     "salida_cada_min_aprox": 100,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:14",
+         "23:39"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:42",
+         "24:05"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:13",
+         "23:43"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:39",
+         "24:10"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:51",
+         "22:44"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:25",
+         "23:08"
+        ]
+       ]
+      }
+     },
+     "nota": "El terminal es la estación Belaunde, no Naranjal."
+    },
+    {
+     "ruta_alimentador": "Collique",
+     "zona": "norte",
+     "paradero": "Rio Seco",
+     "terminal": "Universitaria",
+     "salida_cada_min_aprox": 40,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:12",
+         "23:52"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:37",
+         "12:16"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:13",
+         "23:33"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:42",
+         "24:04"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:48",
+         "22:46"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:26",
+         "23:14"
+        ]
+       ]
+      }
+     },
+     "nota": "La imagen dice 'Última salida 12:16 p. m.' desde Universitaria de lunes a viernes; puede ser un error de la imagen (¿12:16 a. m.?). Se transcribe literal."
+    },
+    {
+     "ruta_alimentador": "Puente Piedra",
+     "zona": "norte",
+     "paradero": "Tottus",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 90,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "06:03",
+         "22:14"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:45",
+         "22:48"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:41",
+         "22:19"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:23",
+         "22:53"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:48",
+         "21:55"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:25",
+         "22:35"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "La Ensenada",
+     "zona": "norte",
+     "paradero": "Calle 5",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 80,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:35",
+         "08:25"
+        ],
+        [
+         "19:00",
+         "20:33"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:17",
+         "07:42"
+        ],
+        [
+         "18:13",
+         "19:46"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:30",
+         "21:12"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:08",
+         "21:12"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:14",
+         "22:17"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:44",
+         "22:47"
+        ]
+       ]
+      }
+     },
+     "nota": "En hora valle el paradero final es Comisaría (L-V 9:53 a. m. a 5:36 p. m.; sábado 9:21 a. m. a 5:08 p. m.)."
+    },
+    {
+     "ruta_alimentador": "Naranjal",
+     "zona": "norte",
+     "paradero": "Paramonga",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 40,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:40",
+         "08:32"
+        ],
+        [
+         "15:23",
+         "23:39"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:21",
+         "08:11"
+        ],
+        [
+         "15:46",
+         "23:59"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:54",
+         "23:22"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:52",
+         "23:42"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:36",
+         "22:45"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:54",
+         "23:03"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Universitaria",
+     "zona": "norte",
+     "paradero": "Periurbana",
+     "terminal": "Chimpu Ocllo",
+     "salida_cada_min_aprox": 40,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "06:59",
+         "24:08"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:40",
+         "24:23"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:38",
+         "23:48"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:57",
+         "24:05"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:56",
+         "22:54"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:34",
+         "23:13"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "San Juan de Dios",
+     "zona": "norte",
+     "paradero": "Polos",
+     "terminal": "Chimpu Ocllo",
+     "salida_cada_min_aprox": 90,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:00",
+         "23:15"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:32",
+         "23:45"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:12",
+         "23:42"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:43",
+         "24:13"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:24",
+         "22:32"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:54",
+         "23:03"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Trapiche",
+     "zona": "norte",
+     "paradero": "Peycar",
+     "terminal": "Naranjal",
+     "salida_cada_min_aprox": 60,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:29",
+         "07:57"
+        ],
+        [
+         "17:57",
+         "23:48"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:07",
+         "07:21"
+        ],
+        [
+         "17:13",
+         "24:18"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:54",
+         "23:55"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:34",
+         "24:17"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:45",
+         "22:48"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:30",
+         "23:08"
+        ]
+       ]
+      }
+     },
+     "nota": "En hora valle el paradero final es El Álamo (9:48 a. m. a 4:48 p. m.)."
+    },
+    {
+     "ruta_alimentador": "Villa El Salvador",
+     "zona": "sur",
+     "paradero": "Parque Zonal Huáscar",
+     "terminal": "Matellini",
+     "salida_cada_min_aprox": 45,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:31",
+         "13:35"
+        ],
+        [
+         "17:54",
+         "23:36"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:21",
+         "12:48"
+        ],
+        [
+         "17:01",
+         "24:12"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Cedros de Villa",
+     "zona": "sur",
+     "paradero": "Isla Española",
+     "terminal": "Matellini",
+     "salida_cada_min_aprox": 45,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:39",
+         "12:23"
+        ],
+        [
+         "15:49",
+         "23:49"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:22",
+         "12:04"
+        ],
+        [
+         "15:30",
+         "24:08"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:35",
+         "12:36"
+        ],
+        [
+         "15:28",
+         "23:40"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:54",
+         "13:01"
+        ],
+        [
+         "15:55",
+         "23:59"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "05:56",
+         "12:40"
+        ],
+        [
+         "15:46",
+         "22:41"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:40",
+         "12:22"
+        ],
+        [
+         "15:28",
+         "23:00"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "ruta_alimentador": "Las Américas",
+     "zona": "sur",
+     "paradero": "E",
+     "terminal": "Matellini",
+     "salida_cada_min_aprox": 60,
+     "franjas": {
+      "LV": {
+       "desde_paradero": [
+        [
+         "05:24",
+         "23:55"
+        ],
+        [
+         "14:34",
+         "23:23"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:45",
+         "11:30"
+        ],
+        [
+         "14:59",
+         "23:49"
+        ]
+       ]
+      },
+      "SAB": {
+       "desde_paradero": [
+        [
+         "05:24",
+         "13:38"
+        ],
+        [
+         "15:40",
+         "23:50"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "05:49",
+         "13:14"
+        ],
+        [
+         "15:16",
+         "24:15"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "06:22",
+         "13:16"
+        ],
+        [
+         "16:45",
+         "22:53"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:44",
+         "12:55"
+        ],
+        [
+         "15:40",
+         "23:18"
+        ]
+       ]
+      }
+     },
+     "nota": "La primera franja L-V desde el paradero dice 'Última salida 11:55 p. m.'; parece error de la imagen (¿11:55 a. m.?). Se transcribe literal."
+    },
+    {
+     "ruta_alimentador": "Los Próceres",
+     "zona": "sur",
+     "paradero": "D. Tristán y Moscoso",
+     "terminal": "Matellini",
+     "salida_cada_min_aprox": 60,
+     "franjas": {
+      "SAB": {
+       "desde_paradero": [
+        [
+         "06:20",
+         "13:50"
+        ],
+        [
+         "15:20",
+         "23:26"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:46",
+         "14:50"
+        ],
+        [
+         "15:50",
+         "23:50"
+        ]
+       ]
+      },
+      "DOM": {
+       "desde_paradero": [
+        [
+         "06:17",
+         "12:37"
+        ],
+        [
+         "15:44",
+         "22:55"
+        ]
+       ],
+       "desde_terminal": [
+        [
+         "06:41",
+         "12:13"
+        ],
+        [
+         "15:20",
+         "23:18"
+        ]
+       ]
+      }
+     },
+     "nota": "Solo sábado y domingo."
+    }
+   ],
+   "notas": [
+    "Cada ruta indica 'Salida de buses: cada N minutos, aproximadamente'.",
+    "Es la única fuente del portal con una frecuencia explícita, y es semanal: hay que volver a leerla cada semana."
+   ]
+  },
+  {
+   "id": "ali_los_proceres",
+   "imagen": "imagenes/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS PROCERESvf.png",
+   "pagina": "Alimentadores/AlimentadoresSur/LosProceres/",
+   "ruta": "Los Próceres",
+   "tipo": "secuencia_y_horario",
+   "ida": {
+    "sentido": "Matellini → Los Próceres",
+    "paradas": [
+     "Calango",
+     "Guardia Peruana",
+     "El Sol",
+     "Alipio Ponce",
+     "Los Incas",
+     "Vista Alegre",
+     "Villa Alegre",
+     "Alcides Vigo",
+     "Las Crucetas",
+     "D. Tristan y Moscoso"
+    ]
+   },
+   "vuelta": {
+    "sentido": "Los Próceres → Matellini",
+    "paradas": [
+     "Las Crucetas",
+     "Alcides Vigo",
+     "Parque Villa Alegre",
+     "Los Incas",
+     "Centro Instrucción PNP",
+     "Los Meteoros",
+     "Guardia Peruana",
+     "Calango",
+     "Óvalo la Curva"
+    ]
+   },
+   "horario": [
+    {
+     "tramo": "Terminal Matellini a Paradero final",
+     "dias": "Lunes a sábado",
+     "inicio": "05:30",
+     "fin": "24:00"
+    },
+    {
+     "tramo": "Terminal Matellini a Paradero final",
+     "dias": "Domingo",
+     "inicio": "05:30",
+     "fin": "23:00"
+    },
+    {
+     "tramo": "Paradero final a Terminal Matellini",
+     "dias": "Lunes a sábado",
+     "inicio": "05:00",
+     "fin": "23:30"
+    },
+    {
+     "tramo": "Paradero final a Terminal Matellini",
+     "dias": "Domingo",
+     "inicio": "05:00",
+     "fin": "22:30"
+    }
+   ],
+   "notas": [
+    "La numeración sigue de 1 a 19 entre ida y vuelta. El terminal Matellini no tiene número propio."
+   ],
+   "sistema": "metropolitano_alimentador"
+  },
+  {
+   "id": "ali_villa_el_salvador",
+   "imagen": "imagenes/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA EL SALVADOR.png",
+   "pagina": "Alimentadores/AlimentadoresSur/VillaElSalvador/",
+   "ruta": "Villa El Salvador",
+   "tipo": "secuencia_y_horario",
+   "ida": {
+    "sentido": "Matellini → Villa El Salvador",
+    "paradas": [
+     "INR",
+     "Confraternidad",
+     "Pantanos de Villa",
+     "Santa Rosa",
+     "Panamericana Sur",
+     "Almacenes",
+     "Villa Panamericana",
+     "Pastor Sevilla",
+     "Micaela Bastidas",
+     "Álamos",
+     "Velasco Alvarado",
+     "César Vallejo",
+     "José Carlos Mariátegui",
+     "200 Millas",
+     "Parque Zonal Huáscar"
+    ]
+   },
+   "vuelta": {
+    "sentido": "Villa El Salvador → Matellini",
+    "paradas": [
+     "José Carlos Mariátegui",
+     "César Vallejo",
+     "Velasco Alvarado",
+     "Álamos",
+     "Micaela Bastidas",
+     "Pastor Sevilla",
+     "Villa Panamericana",
+     "Almacenes",
+     "Panamericana Sur",
+     "Santa Rosa",
+     "Pantanos de Villa",
+     "Lavalle"
+    ]
+   },
+   "horario": [
+    {
+     "tramo": "Terminal Matellini a Parque Zonal Huáscar",
+     "dias": "Lunes a sábado",
+     "inicio": "05:30",
+     "fin": "24:00"
+    },
+    {
+     "tramo": "Terminal Matellini a Parque Zonal Huáscar",
+     "dias": "Domingo",
+     "inicio": "05:30",
+     "fin": "23:00"
+    },
+    {
+     "tramo": "Parque Zonal Huáscar a Terminal Matellini",
+     "dias": "Lunes a sábado",
+     "inicio": "05:00",
+     "fin": "23:30"
+    },
+    {
+     "tramo": "Parque Zonal Huáscar a Terminal Matellini",
+     "dias": "Domingo",
+     "inicio": "05:00",
+     "fin": "22:30"
+    }
+   ],
+   "horarios_paradero": [
+    {
+     "paradero": "INR",
+     "dias": "Lunes a sábado",
+     "inicio": "07:00",
+     "fin": "19:00"
+    },
+    {
+     "paradero": "Pantanos de Villa",
+     "dias": "Lunes a domingo",
+     "inicio": "05:30",
+     "fin": "19:00"
+    }
+   ],
+   "sistema": "metropolitano_alimentador"
+  },
+  {
+   "id": "ali_trapiche_punta",
+   "imagen": "imagenes/Alimentadores/AlimentadoresUniversidad/Trapiche/Trapiche-hora-punta.png",
+   "pagina": "Alimentadores/AlimentadoresUniversidad/Trapiche/T-HP.php",
+   "ruta": "Trapiche (hora punta)",
+   "tipo": "secuencia_y_horario",
+   "ida": {
+    "sentido": "Estación Universidad → Peycar",
+    "paradas": [
+     "Universidad",
+     "Villasol",
+     "Yanbal",
+     "Plaza Vea",
+     "El Álamo",
+     "Botica",
+     "El Pinar",
+     "Kiosko",
+     "Los Incas",
+     "Alameda El Pinar",
+     "Oficina",
+     "San Felipe",
+     "Remanso",
+     "Peycar"
+    ]
+   },
+   "vuelta": {
+    "sentido": "Peycar → Estación Universidad",
+    "paradas": [
+     "Peycar",
+     "Remanso",
+     "San Felipe",
+     "Oficina",
+     "Alameda El Pinar",
+     "Los Incas",
+     "Kiosko",
+     "El Pinar",
+     "Botica",
+     "El Álamo",
+     "Segunda de Pro",
+     "La Amistad",
+     "Plaza Vea",
+     "Yanbal",
+     "Villasol",
+     "Universidad"
+    ]
+   },
+   "horario": [
+    {
+     "tramo": "Estación Universidad a Peycar",
+     "dias": "Lunes a viernes",
+     "inicio": "06:00",
+     "fin": "08:30"
+    },
+    {
+     "tramo": "Estación Universidad a Peycar",
+     "dias": "Lunes a viernes",
+     "inicio": "17:00",
+     "fin": "24:00"
+    },
+    {
+     "tramo": "Peycar a Estación Universidad",
+     "dias": "Lunes a viernes",
+     "inicio": "05:00",
+     "fin": "09:00"
+    },
+    {
+     "tramo": "Peycar a Estación Universidad",
+     "dias": "Lunes a viernes",
+     "inicio": "17:45",
+     "fin": "23:30",
+     "literal": "5:45 p. m. - 11:30 a. m.",
+     "interpretado": true
+    }
+   ],
+   "notas": [
+    "La imagen dice '5:45 p. m. - 11:30 a. m.' en la segunda franja de Peycar; se interpreta 11:30 p. m. (error evidente de la imagen).",
+    "El portal de alimentadores con plataforma termina Trapiche en Naranjal; esta imagen la termina en la estación Universidad."
+   ],
+   "sistema": "metropolitano_alimentador"
+  },
+  {
+   "id": "ali_trapiche_valle",
+   "imagen": "imagenes/Alimentadores/AlimentadoresUniversidad/Trapiche/Trapiche-hora-valle.png",
+   "pagina": "Alimentadores/AlimentadoresUniversidad/Trapiche/T-HV.php",
+   "ruta": "Trapiche (hora valle y fin de semana)",
+   "tipo": "secuencia_y_horario",
+   "ida": {
+    "sentido": "Estación Universidad → El Álamo",
+    "paradas": [
+     "Universidad",
+     "Villasol",
+     "Yanbal",
+     "Plaza Vea",
+     "El Álamo"
+    ]
+   },
+   "vuelta": {
+    "sentido": "El Álamo → Estación Universidad",
+    "paradas": [
+     "El Álamo",
+     "Segunda de Pro",
+     "La Amistad",
+     "Plaza Vea",
+     "Yanbal",
+     "Villasol",
+     "Universidad"
+    ]
+   },
+   "horario": [
+    {
+     "tramo": "Estación Universidad a El Álamo",
+     "dias": "Lunes a sábado",
+     "inicio": "06:00",
+     "fin": "24:00"
+    },
+    {
+     "tramo": "Estación Universidad a El Álamo",
+     "dias": "Domingo",
+     "inicio": "05:45",
+     "fin": "23:00"
+    },
+    {
+     "tramo": "El Álamo a Estación Universidad",
+     "dias": "Lunes a sábado",
+     "inicio": "05:00",
+     "fin": "23:30",
+     "literal": "5:00 a. m. - 11:30 a. m.",
+     "interpretado": true
+    },
+    {
+     "tramo": "El Álamo a Estación Universidad",
+     "dias": "Domingo",
+     "inicio": "05:00",
+     "fin": "22:30"
+    }
+   ],
+   "notas": [
+    "'Lunes a sábado 5:00 a. m. - 11:30 a. m.' desde El Álamo se interpreta como 11:30 p. m. (fin=23:30): el sentido contrario opera hasta las 12:00 a. m. y el domingo hasta las 10:30 p. m. Queda marcado 'interpretado'."
+   ],
+   "sistema": "metropolitano_alimentador"
+  }
+ ]
+}

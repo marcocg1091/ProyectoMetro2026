@@ -1,0 +1,54 @@
+LA ENSENADA (AN-13)
+REGULAR
+EXPRESO
+[IMG Mapa-alimentador-LaEnsenada_Regular.png]
+[IMG LaEnsenada1.jpg]
+[IMG LaEnsenada2.jpg]
+1. Hospital Los Olivos
+2. Tres Postes
+3. Universitaria
+4. Santa Elvira
+5. Huandoy
+6. San Martín
+7. Los Rosales
+8. 2 de Octubre
+9. Los Portales
+10. Coordialidad
+11. Honradez
+12. Calle 27
+13. Parque Los Portales
+14. Alborada
+15. Rosedal
+16. Comisaría
+17. Palmeras
+18. Conquistadores
+19. Ca 5 (Final)
+19. Ca 5 (Inicial)
+20. 23 de Agosto
+21. Botica
+22. El Rosedal
+23. Las Granadas
+24. Alborada
+25. Parque Los Portales
+26. Calle 2
+27. Honradez
+28. Los Próceres
+29. Los Portales
+30. 2 de Octubre
+31. Los Rosales
+32. San Martín
+33. Central
+34. Santa Elvira
+35. Universitaria
+36. Tres Postes
+37. Marañón
+38. Hospital Los Olivos
+Horario La Ensenada Regular
+Terminal Naranjal a Calle 5
+Lunes a sábado:
+05:45 a. m. - 08:15 a. m.
+05:00 p. m. - 09:00 p. m.
+Calle 5 a Terminal Naranjal
+Lunes a sábado:
+05:00 a. m. - 09:00 a. m.
+06:00 p. m. - 09:30 p. m.

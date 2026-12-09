@@ -1,0 +1,82 @@
+404
+405
+406
+412
+SE-09
+[IMG imagenes/412_nuevo1.png]
+[IMG imagenes/SJL_A_LIMA.png]
+[IMG imagenes/LIMA_A_SJL.png]
+1. La Capilla
+2. Montenegro
+3. Motupe
+4. 8 de Mariscal
+5. Mariátegui
+6. La Cinco
+7. La Cuatro
+8. Bayóvar
+9. La Quince
+10. Santa Rosa
+11. San Martín
+12. La Ocho
+13. Canto Rey
+14. San Carlos
+15. Basadre
+16. Los Postes
+17. La Doce
+18. La Hacienda DC
+19. Celima
+20. Pirámide del Sol
+21. Encinas
+22. Túpac Amaru
+23. Lima Aux. (Las Flores)
+24. Comisaría
+25. La Losa
+26. Túnel
+27. Alcázar
+28. Pizarro
+29. Ica
+30. Nicolas de Pierola
+1. Moquegua
+2. Ica
+3. Pizarro
+4. Alcázar
+5. La 15 de Caja de Agua
+6. Talara
+7. Proceres
+8. Tupac Amaru
+9. Encinas
+10. Pirámide del Sol
+11. Celima
+12. La Hacienda
+13. La Doce
+14. Los Postes
+15. Basadre
+16. San Carlos
+17. Canto Rey
+18. La Ocho
+19. San Martín
+20. Santa Rosa
+21. La Quince
+22. Bayóvar
+23. La Cuatro
+24. La Cinco
+25. Mariátegui
+26. 8 de Mariscal
+27. Motupe
+28. Montenegro
+29. La Capilla
+Horario Corredor 412
+La Capilla a Nicolás de Piérola
+Lunes a viernes:
+4:50 a. m. a 10:06 p. m.
+Sábado:
+4:50 a. m. a 10:04 p. m.
+Domingo:
+05:00 a. m. a 9:45 p. m.
+Moquegua a La Capilla
+Lunes a viernes:
+05:38 a. m. a 11:12 p. m.
+Sábado:
+05:37 a. m. a 11:05 p. m.
+Domingo:
+05:47 a. m. a 10:33 p. m.

@@ -1,0 +1,49 @@
+UNIVERSITARIA (AN-11)
+[IMG Alimentador-Universitaria-QR.jpg]
+[IMG Alimentador-Universitaria-(Los-Incas-a-Periurbana)-QR.jpg]
+[IMG Alimentador-Universitaria-(Periurbana-a-Los-Incas)-QR.jpg]
+1. Universitaria (inicial)
+2. Alborada
+3. El Paraiso
+4. San Carlos
+5. San Felipe
+6. Chimpu Ocllo
+7. Paucartambo
+8. Valle Chillón
+9. Club Deportivo
+10. Camino Real
+11. Las Lomas
+12. Manuel Prado
+13. Billinghurts
+14. Pacayal
+15. Calle 2
+16. Calle 1
+17. Periurbana (final)
+17. Periurbana (inicial)
+18. Calle 5
+19. Pacayal
+20. Calle 2
+21. Manuel Prado
+22. Santa Cruz
+23. Camino Real
+24. Manco Cápac
+25. Terminal
+26. Paucartambo
+27. Antisuyo
+28. Chimpu Ocllo
+29. San Felipe
+30. San Carlos
+31. El Paraiso
+32. La Alborada
+33. Universitaria (final)
+Horario Universitaria
+Terminal Chimpu Ocllo a paradero Periurbana
+Lunes a sábado:
+05:30 a. m. - 12:00 a. m.
+Domingo:
+05:30 a. m. - 11:00 p. m.
+Paradero Periurbana a Terminal Chimpu Ocllo
+Lunes a sábado:
+05:00 a. m. - 11:30 p. m.
+Domingo:
+05:00 a. m. - 10:30 p. m.

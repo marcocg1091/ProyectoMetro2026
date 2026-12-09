@@ -1,0 +1,6 @@
+ESTACIÓN 28 DE JULIO
+C
+EX1-NS
+EX2-NS
+SX-M
+[IMG ../imagenes/EXPRESO-1AN_NS.jpg]

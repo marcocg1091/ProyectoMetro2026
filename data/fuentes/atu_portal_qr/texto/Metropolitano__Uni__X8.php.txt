@@ -1,0 +1,15 @@
+ESTACIÓN UNI
+A
+B
+D
+EX5
+EX8
+EX9-NS
+EX9-SN
+EX13-NS
+Lechucero
+[IMG ../imagenes/nuevo-EX8-QR.jpg]
+HORARIO EXPRESO 10
+Terminal Naranjal a Estación Central:
+Lunes a viernes:
+06:00 a. m. - 09:00 a. m.

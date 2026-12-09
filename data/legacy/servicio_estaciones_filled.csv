@@ -1,0 +1,307 @@
+service_id,service_nombre,direction,station_id,station_nombre,order_index
+SX-N-S,Súper Expreso (mañana),N→S,,Naranjal,1
+SX-N-S,Súper Expreso (mañana),N→S,,UNI,2
+SX-N-S,Súper Expreso (mañana),N→S,,Estación Central,3
+SX-N-S,Súper Expreso (mañana),N→S,,Javier Prado,4
+SX-N-S,Súper Expreso (mañana),N→S,,Canaval y Moreyra,5
+SX-N-S,Súper Expreso (mañana),N→S,,28 de Julio,6
+SX-S-N,Súper Expreso (tarde),S→N,,Aramburú,1
+SX-S-N,Súper Expreso (tarde),S→N,,Canaval y Moreyra,2
+SX-S-N,Súper Expreso (tarde),S→N,,Naranjal,3
+SXN-N-S,Súper Expreso Norte,N→S,,Naranjal,1
+SXN-N-S,Súper Expreso Norte,N→S,,2 de Mayo,2
+SXN-N-S,Súper Expreso Norte,N→S,,Quilca,3
+SXN-N-S,Súper Expreso Norte,N→S,,España,4
+SXN-N-S,Súper Expreso Norte,N→S,,Estación Central,5
+SXN-S-N,Súper Expreso Norte,S→N,,Estación Central,1
+SXN-S-N,Súper Expreso Norte,S→N,,España,2
+SXN-S-N,Súper Expreso Norte,S→N,,Quilca,3
+SXN-S-N,Súper Expreso Norte,S→N,,2 de Mayo,4
+SXN-S-N,Súper Expreso Norte,S→N,,Naranjal,5
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,22 de Agosto,1
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,Las Vegas,2
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,Universidad,3
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,Naranjal,4
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,2 de Mayo,5
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,Quilca,6
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,España,7
+SXN-22A-N-S,Súper Expreso Norte (22 de Agosto),N→S,,Estación Central,8
+EX7-N-S,Expreso 7,N→S,,Tomás Valle,1
+EX7-N-S,Expreso 7,N→S,,Estación Central,2
+EX7-N-S,Expreso 7,N→S,,Javier Prado,3
+EX7-N-S,Expreso 7,N→S,,Canaval y Moreyra,4
+EX7-N-S,Expreso 7,N→S,,Angamos,5
+EX8-N-S,Expreso 8,N→S,,Izaguirre,1
+EX8-N-S,Expreso 8,N→S,,Independencia,2
+EX8-N-S,Expreso 8,N→S,,Tomas Valle,3
+EX8-N-S,Expreso 8,N→S,,UNI,4
+EX8-N-S,Expreso 8,N→S,,Estación Central,5
+EX8-N-S,Expreso 8,N→S,,Javier Prado,6
+EX8-N-S,Expreso 8,N→S,,Canaval y Moreyra,7
+EX8-N-S,Expreso 8,N→S,,Angamos,8
+EX8-N-S,Expreso 8,N→S,,Benavides,9
+EX8-N-S,Expreso 8,N→S,,Plaza de Flores,10
+EX8-S-N,Expreso 8,S→N,,Plaza de Flores,1
+EX8-S-N,Expreso 8,S→N,,Benavides,2
+EX8-S-N,Expreso 8,S→N,,Angamos,3
+EX8-S-N,Expreso 8,S→N,,Canaval y Moreyra,4
+EX8-S-N,Expreso 8,S→N,,Javier Prado,5
+EX8-S-N,Expreso 8,S→N,,Estación Central,6
+EX8-S-N,Expreso 8,S→N,,UNI,7
+EX8-S-N,Expreso 8,S→N,,Tomas Valle,8
+EX8-S-N,Expreso 8,S→N,,Independencia,9
+EX8-S-N,Expreso 8,S→N,,Izaguirre,10
+EX9-S-N,Expreso 9,S→N,,Plaza de Flores,1
+EX9-S-N,Expreso 9,S→N,,Benavides,2
+EX9-S-N,Expreso 9,S→N,,Angamos,3
+EX9-S-N,Expreso 9,S→N,,Canaval y Moreyra,4
+EX9-S-N,Expreso 9,S→N,,Javier Prado,5
+EX9-S-N,Expreso 9,S→N,,Estación Central,6
+EX9-S-N,Expreso 9,S→N,,España,7
+EX9-S-N,Expreso 9,S→N,,Caquetá,8
+EX9-S-N,Expreso 9,S→N,,UNI,9
+EX9-N-S,Expreso 9,N→S,,UNI,1
+EX9-N-S,Expreso 9,N→S,,Caquetá,2
+EX9-N-S,Expreso 9,N→S,,España,3
+EX9-N-S,Expreso 9,N→S,,Estación Central,4
+EX9-N-S,Expreso 9,N→S,,Javier Prado,5
+EX9-N-S,Expreso 9,N→S,,Canaval y Moreyra,6
+EX9-N-S,Expreso 9,N→S,,Angamos,7
+EX9-N-S,Expreso 9,N→S,,Benavides,8
+EX9-N-S,Expreso 9,N→S,,Plaza de Flores,9
+EX13-N-S,Expreso 13,N→S,,Chimpu Ocllo,1
+EX13-N-S,Expreso 13,N→S,,Belaunde,2
+EX13-N-S,Expreso 13,N→S,,UNI,3
+EX13-N-S,Expreso 13,N→S,,Estación Central,4
+EX13-S-N,Expreso 13,S→N,,Estación Central,1
+EX13-S-N,Expreso 13,S→N,,Los Incas,2
+EX13-S-N,Expreso 13,S→N,,Chimpu Ocllo,3
+EX10-N-S,Expreso 10,N→S,,Naranjal,1
+EX10-N-S,Expreso 10,N→S,,Estación Central,2
+EX11-N-S,Expreso 11,N→S,,Los Incas,1
+EX11-N-S,Expreso 11,N→S,,Estación Central,2
+EX11-S-N,Expreso 11,S→N,,Estación Central,1
+EX11-S-N,Expreso 11,S→N,,Los Incas,2
+A-N-S,Regular A,N→S,,Los Incas,1
+A-N-S,Regular A,N→S,,Naranjal,2
+A-N-S,Regular A,N→S,,Estación Central,3
+A-N-S,Regular A,N→S,,Javier Prado,4
+A-N-S,Regular A,N→S,,Ricardo Palma,5
+A-N-S,Regular A,N→S,,Benavides,6
+A-N-S,Regular A,N→S,,28 de Julio,7
+A-N-S,Regular A,N→S,,Plaza de Flores,8
+A-S-N,Regular A,S→N,,Plaza de Flores,1
+A-S-N,Regular A,S→N,,28 de Julio,2
+A-S-N,Regular A,S→N,,Benavides,3
+A-S-N,Regular A,S→N,,Ricardo Palma,4
+A-S-N,Regular A,S→N,,Javier Prado,5
+A-S-N,Regular A,S→N,,Estación Central,6
+A-S-N,Regular A,S→N,,Naranjal,7
+A-S-N,Regular A,S→N,,Los Incas,8
+B-N-S,Regular B,N→S,,Chimpu Ocllo,1
+B-N-S,Regular B,N→S,,Los Incas,2
+B-N-S,Regular B,N→S,,Belaunde,3
+B-N-S,Regular B,N→S,,22 de Agosto,4
+B-N-S,Regular B,N→S,,Las Vegas,5
+B-N-S,Regular B,N→S,,Universidad,6
+B-N-S,Regular B,N→S,,Naranjal,7
+B-N-S,Regular B,N→S,,Izaguirre,8
+B-N-S,Regular B,N→S,,Pacífico,9
+B-N-S,Regular B,N→S,,Independencia,10
+B-N-S,Regular B,N→S,,Los Jazmines,11
+B-N-S,Regular B,N→S,,Tomas Valle,12
+B-N-S,Regular B,N→S,,El Milagro,13
+B-N-S,Regular B,N→S,,Honorio Delgado,14
+B-N-S,Regular B,N→S,,UNI,15
+B-N-S,Regular B,N→S,,Parque del Trabajo,16
+B-N-S,Regular B,N→S,,Caquetá,17
+B-N-S,Regular B,N→S,,2 de Mayo,18
+B-N-S,Regular B,N→S,,Quilca,19
+B-N-S,Regular B,N→S,,España,20
+B-N-S,Regular B,N→S,,Estación Central,21
+B-S-N,Regular B,S→N,,Estación Central,1
+B-S-N,Regular B,S→N,,España,2
+B-S-N,Regular B,S→N,,Quilca,3
+B-S-N,Regular B,S→N,,2 de Mayo,4
+B-S-N,Regular B,S→N,,Caquetá,5
+B-S-N,Regular B,S→N,,Parque del Trabajo,6
+B-S-N,Regular B,S→N,,UNI,7
+B-S-N,Regular B,S→N,,Honorio Delgado,8
+B-S-N,Regular B,S→N,,El Milagro,9
+B-S-N,Regular B,S→N,,Tomas Valle,10
+B-S-N,Regular B,S→N,,Los Jazmines,11
+B-S-N,Regular B,S→N,,Independencia,12
+B-S-N,Regular B,S→N,,Pacífico,13
+B-S-N,Regular B,S→N,,Izaguirre,14
+B-S-N,Regular B,S→N,,Naranjal,15
+B-S-N,Regular B,S→N,,Universidad,16
+B-S-N,Regular B,S→N,,Las Vegas,17
+B-S-N,Regular B,S→N,,22 de Agosto,18
+B-S-N,Regular B,S→N,,Belaunde,19
+B-S-N,Regular B,S→N,,Los Incas,20
+B-S-N,Regular B,S→N,,Chimpu Ocllo,21
+C-N-S,Regular C,N→S,,Ramón Castilla,1
+C-N-S,Regular C,N→S,,Tacna,2
+C-N-S,Regular C,N→S,,Jirón de la Unión,3
+C-N-S,Regular C,N→S,,Colmena,4
+C-N-S,Regular C,N→S,,Estación Central,5
+C-N-S,Regular C,N→S,,Estadio Nacional,6
+C-N-S,Regular C,N→S,,México,7
+C-N-S,Regular C,N→S,,Canadá,8
+C-N-S,Regular C,N→S,,Javier Prado,9
+C-N-S,Regular C,N→S,,Canaval y Moreyra,10
+C-N-S,Regular C,N→S,,Aramburú,11
+C-N-S,Regular C,N→S,,Domingo Orué,12
+C-N-S,Regular C,N→S,,Angamos,13
+C-N-S,Regular C,N→S,,Ricardo Palma,14
+C-N-S,Regular C,N→S,,Benavides,15
+C-N-S,Regular C,N→S,,28 de Julio,16
+C-N-S,Regular C,N→S,,Plaza de Flores,17
+C-N-S,Regular C,N→S,,Balta,18
+C-N-S,Regular C,N→S,,Bulevar,19
+C-N-S,Regular C,N→S,,Unión,20
+C-N-S,Regular C,N→S,,Escuela Miliar,21
+C-N-S,Regular C,N→S,,Terán,22
+C-N-S,Regular C,N→S,,Rosario de Villa,23
+C-N-S,Regular C,N→S,,Matellini,24
+C-S-N,Regular C,S→N,,Matellini,1
+C-S-N,Regular C,S→N,,Rosario de Villa,2
+C-S-N,Regular C,S→N,,Terán,3
+C-S-N,Regular C,S→N,,Escuela Miliar,4
+C-S-N,Regular C,S→N,,Unión,5
+C-S-N,Regular C,S→N,,Bulevar,6
+C-S-N,Regular C,S→N,,Balta,7
+C-S-N,Regular C,S→N,,Plaza de Flores,8
+C-S-N,Regular C,S→N,,28 de Julio,9
+C-S-N,Regular C,S→N,,Benavides,10
+C-S-N,Regular C,S→N,,Ricardo Palma,11
+C-S-N,Regular C,S→N,,Angamos,12
+C-S-N,Regular C,S→N,,Domingo Orué,13
+C-S-N,Regular C,S→N,,Aramburú,14
+C-S-N,Regular C,S→N,,Canaval y Moreyra,15
+C-S-N,Regular C,S→N,,Javier Prado,16
+C-S-N,Regular C,S→N,,Canadá,17
+C-S-N,Regular C,S→N,,México,18
+C-S-N,Regular C,S→N,,Estadio Nacional,19
+C-S-N,Regular C,S→N,,Estación Central,20
+C-S-N,Regular C,S→N,,Colmena,21
+C-S-N,Regular C,S→N,,Jirón de la Unión,22
+C-S-N,Regular C,S→N,,Tacna,23
+C-S-N,Regular C,S→N,,Ramón Castilla,24
+CR201-I,Corredor Rojo 201 (ida),ida,,Calle 66,1
+CR201-I,Corredor Rojo 201 (ida),ida,,Venezuela,2
+CR201-I,Corredor Rojo 201 (ida),ida,,Óvalo la Perla,3
+CR201-I,Corredor Rojo 201 (ida),ida,,Bomberos,4
+CR201-I,Corredor Rojo 201 (ida),ida,,Haya de la Torre,5
+CR201-I,Corredor Rojo 201 (ida),ida,,Base Naval,6
+CR201-I,Corredor Rojo 201 (ida),ida,,Los Insurgentes,7
+CR201-I,Corredor Rojo 201 (ida),ida,,Canamelares,8
+CR201-I,Corredor Rojo 201 (ida),ida,,Honda,9
+CR201-I,Corredor Rojo 201 (ida),ida,,Rafael Escardo,10
+CR201-I,Corredor Rojo 201 (ida),ida,,P. de las Leyendas,11
+CR201-I,Corredor Rojo 201 (ida),ida,,Universitaria,12
+CR201-I,Corredor Rojo 201 (ida),ida,,Bartolomé Herrera,13
+CR201-I,Corredor Rojo 201 (ida),ida,,Sucre,14
+CR201-I,Corredor Rojo 201 (ida),ida,,Hospital Militar,15
+CR201-I,Corredor Rojo 201 (ida),ida,,Gregorio Escobedo,16
+CR201-I,Corredor Rojo 201 (ida),ida,,Salaverry,17
+CR201-I,Corredor Rojo 201 (ida),ida,,Javier Prado,18
+CR201-I,Corredor Rojo 201 (ida),ida,,Las Flores,19
+CR201-I,Corredor Rojo 201 (ida),ida,,Los Cedros,20
+CR201-I,Corredor Rojo 201 (ida),ida,,Las Palmeras,21
+CR201-I,Corredor Rojo 201 (ida),ida,,Basadre,22
+CR201-I,Corredor Rojo 201 (ida),ida,,Parodi,23
+CR201-I,Corredor Rojo 201 (ida),ida,,Orquídeas,24
+CR201-I,Corredor Rojo 201 (ida),ida,,Masías,25
+CR201-I,Corredor Rojo 201 (ida),ida,,Nicolás Arriola,26
+CR201-I,Corredor Rojo 201 (ida),ida,,Guardia Civil,27
+CR201-I,Corredor Rojo 201 (ida),ida,,Aviación,28
+CR201-I,Corredor Rojo 201 (ida),ida,,San Luis,29
+CR201-I,Corredor Rojo 201 (ida),ida,,Rosa Toro,30
+CR201-I,Corredor Rojo 201 (ida),ida,,Circunvalación,31
+CR201-I,Corredor Rojo 201 (ida),ida,,Jockey,32
+CR201-I,Corredor Rojo 201 (ida),ida,,U. de Lima,33
+CR201-I,Corredor Rojo 201 (ida),ida,,Camacho,34
+CR201-I,Corredor Rojo 201 (ida),ida,,Los Frutales,35
+CR201-I,Corredor Rojo 201 (ida),ida,,La Molina,36
+CR201-I,Corredor Rojo 201 (ida),ida,,Ingenieros,37
+CR201-I,Corredor Rojo 201 (ida),ida,,Flora Tristán,38
+CR201-I,Corredor Rojo 201 (ida),ida,,Óvalo Huarochirí,39
+CR201-I,Corredor Rojo 201 (ida),ida,,Monumental,40
+CR201-I,Corredor Rojo 201 (ida),ida,,París,41
+CR201-I,Corredor Rojo 201 (ida),ida,,Vista Alegre,42
+CR201-I,Corredor Rojo 201 (ida),ida,,Holanda,43
+CR201-I,Corredor Rojo 201 (ida),ida,,Berlín,44
+CR201-I,Corredor Rojo 201 (ida),ida,,Ceres,45
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Ceres,1
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Berlín,2
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Holanda,3
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Vista Alegre,4
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,París,5
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Monumental,6
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Ovalo Huarochirí,7
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Flora Tristán,8
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Ingenieros,9
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,La Molina,10
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Camacho,11
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Clínica,12
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,La Floresta,13
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Evitamiento,14
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Circunvalación,15
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,J. Borja,16
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Rosa Toro,17
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,San Luis,18
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Aviación,19
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Guardia Civil,20
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Quiñones,21
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Masías,22
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Orquídeas,23
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Petit Thouars,24
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Arenales,25
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Las Palmeras,26
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Los Nogales,27
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Pershing,28
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Salaverry,29
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Gregorio Escobedo,30
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Hospital Militar,31
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Sucre,32
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Bartolomé Herrera,33
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Universitaria,34
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,P. de las Leyendas,35
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Rafael Escardo,36
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Faucett,37
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,José Marti,38
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Los Insurgentes,39
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Haya de la Torre,40
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Lopez Albujar,41
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Bomberos,42
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Óvalo la Perla,43
+CR201-V,Corredor Rojo 201 (vuelta),vuelta,,Venezuela,44
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Galeano,1
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Las Palmeras,2
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Amarantos,3
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Telefónica,4
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Plaza Vea,5
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Mercado Covida,6
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Telefónica,7
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Universitaria,8
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,San Francisco,9
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,12 de Octubre,10
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Puente Camote,11
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Alcides Vigo,12
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Coopip,13
+AL-Antunez-I,Alimentador Antúnez de Mayolo (ida),ida,,Nísperos,14
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Nísperos,1
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Coopip,2
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Santa Rosa,3
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Puente Camote,4
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,12 de Octubre,5
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,San Francisco,6
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Río Santa,7
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Telefónica,8
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Mercado Covida,9
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Plaza Vea,10
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Acacias,11
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Amarantos,12
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Las Palmeras,13
+AL-Antunez-V,Alimentador Antúnez de Mayolo (vuelta),vuelta,,Galeano,14

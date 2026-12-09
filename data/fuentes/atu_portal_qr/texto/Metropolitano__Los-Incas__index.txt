@@ -1,0 +1,6 @@
+ESTACIÓN LOS INCAS
+B
+EX11-NS
+EX11-SN
+EX13-SN
+[IMG ../imagenes/nuevo-Regular-B-QR.jpg]

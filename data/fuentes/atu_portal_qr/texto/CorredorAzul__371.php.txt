@@ -1,0 +1,32 @@
+301
+303
+305
+336
+370
+371
+SE-08
+[IMG imagenes/Mapa-Corredor-Azul-371-web2.png]
+[IMG imagenes/371_abajo.png]
+[IMG imagenes/371_arriba.png]
+1. Las Lomas
+2. Morro de Arica
+3. Amancaes
+1. Amancaes
+2. Morro de Arica
+3. Condominios
+4. Las Lomas
+Horario Corredor 371
+Las Lomas a Amancaes
+Lunes a viernes:
+05:00 a. m. a 10:51 p. m.
+Sábado
+05:00 a. m. a 10:51 p. m.
+Domingo
+05:00 a. m. a 10:51 p. m.
+Amancaes a Las Lomas
+Lunes a viernes:
+05:05 a. m. a 10:58 p. m.
+Sábado
+05:07a. m. a 11:00 p. m.
+Domingo
+05:07 a. m. a 11:00 p. m.

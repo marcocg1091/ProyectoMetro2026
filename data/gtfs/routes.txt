@@ -1,0 +1,71 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+L1,ATU,L1,Línea 1 Villa El Salvador – Bayóvar,Metro de Lima y Callao. 26 estaciones.,1,2E7D32,FFFFFF
+L2,ATU,L2,Línea 2 Evitamiento – Mercado Santa Anita (tramo en operación),Metro de Lima y Callao. Solo el tramo en operación (5 estaciones).,1,F9A825,000000
+A,ATU,A,Regular A,Naranjal – Estación Central. Paradas según el portal QR de la ATU.,3,E91E63,FFFFFF
+B,ATU,B,Regular B,Chimpu Ocllo – Estación Central. Paradas según el portal QR de la ATU.,3,2196F3,FFFFFF
+C,ATU,C,Regular C,Ramón Castilla – Matellini. Paradas según el portal QR de la ATU.,3,4CAF50,FFFFFF
+D,ATU,D,Regular D,Naranjal – Estación Central. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+EX1,ATU,EX1,Expreso 1,Estación Central – Matellini. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+EX2,ATU,EX2,Expreso 2,Naranjal – 28 de Julio. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+EX3,ATU,EX3,Expreso 3,Naranjal – 28 de Julio. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+EX5,ATU,EX5,Expreso 5,Naranjal – Plaza de Flores. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+EX6,ATU,EX6,Expreso 6,Izaguirre – Benavides. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+EX7,ATU,EX7,Expreso 7,Tomás Valle – Angamos. Paradas según el portal QR de la ATU.,3,673AB7,FFFFFF
+EX8,ATU,EX8,Expreso 8,Izaguirre – Plaza de Flores. Paradas según el portal QR de la ATU.,3,3F51B5,FFFFFF
+EX9,ATU,EX9,Expreso 9,UNI – Benavides. Paradas según el portal QR de la ATU.,3,00BCD4,FFFFFF
+EX10,ATU,EX10,Expreso 10,Naranjal – Estación Central. Paradas según el portal QR de la ATU.,3,009688,FFFFFF
+EX11,ATU,EX11,Expreso 11,Los Incas – Estación Central. Paradas según el portal QR de la ATU.,3,4CAF50,FFFFFF
+EX12,ATU,EX12,Expreso 12,Estación Central – Benavides. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+EX13,ATU,EX13,Expreso 13,Chimpu Ocllo – Estación Central. Paradas según el portal QR de la ATU.,3,CDDC39,000000
+SX,ATU,SX,Súper Expreso,Naranjal – 28 de Julio. Paradas según el portal QR de la ATU.,3,D32F2F,FFFFFF
+SXN,ATU,SXN,Súper Expreso Norte,Naranjal – Estación Central. Paradas según el portal QR de la ATU.,3,B71C1C,FFFFFF
+SXN-22A,ATU,SXN 22A,Súper Expreso Norte (22 de Agosto),22 de Agosto – Estación Central. Paradas según el portal QR de la ATU.,3,C62828,FFFFFF
+LECHUCERO,ATU,Lechucero,Lechucero (nocturno),Naranjal – Matellini. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+AL-COLLIQUE-EXPRESOM,ATU,AN-04,Alimentador Collique (ExpresoM),Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-COLLIQUE-EXPRESON,ATU,AN-04,Alimentador Collique (ExpresoN),Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-COLLIQUE,ATU,AN-04,Alimentador Collique,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-LA-ENSENADA-EXPRESO,ATU,AN-13,Alimentador La Ensenada (Expreso),Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-LA-ENSENADA,ATU,AN-13,Alimentador La Ensenada,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+CY107,ATU,107,Corredor Amarillo 107,Corredor Amarillo. Paradas según el portal QR de la ATU.,3,F9A825,000000
+CA301,ATU,301,Corredor Azul 301,Corredor Azul. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+CA303,ATU,303,Corredor Azul 303,Corredor Azul. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+CA305,ATU,305,Corredor Azul 305,Corredor Azul. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+CA336,ATU,336,Corredor Azul 336,Corredor Azul. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+CA370,ATU,370,Corredor Azul 370,Corredor Azul. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+CA371,ATU,371,Corredor Azul 371,Corredor Azul. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+CA-SE-08,ATU,SE-08,Corredor Azul SE-08,Corredor Azul. Paradas según el portal QR de la ATU.,3,1565C0,FFFFFF
+CM404,ATU,404,Corredor Morado 404,Corredor Morado. Paradas según el portal QR de la ATU.,3,6A1B9A,FFFFFF
+CM405,ATU,405,Corredor Morado 405,Corredor Morado. Paradas según el portal QR de la ATU.,3,6A1B9A,FFFFFF
+CM406,ATU,406,Corredor Morado 406,Corredor Morado. Paradas según el portal QR de la ATU.,3,6A1B9A,FFFFFF
+CM412,ATU,412,Corredor Morado 412,Corredor Morado. Paradas según el portal QR de la ATU.,3,6A1B9A,FFFFFF
+CM-SE-09,ATU,SE-09,Corredor Morado SE-09,Corredor Morado. Paradas según el portal QR de la ATU.,3,6A1B9A,FFFFFF
+CR201,ATU,201,Corredor Rojo 201,Corredor Rojo. Paradas según el portal QR de la ATU.,3,E31C25,FFFFFF
+CR204,ATU,204,Corredor Rojo 204,Corredor Rojo. Paradas según el portal QR de la ATU.,3,C62828,FFFFFF
+CR206,ATU,206,Corredor Rojo 206,Corredor Rojo. Paradas según el portal QR de la ATU.,3,C62828,FFFFFF
+CR209,ATU,209,Corredor Rojo 209,Corredor Rojo. Paradas según el portal QR de la ATU.,3,C62828,FFFFFF
+AL-SAN-JUAN-DE-DIOS-CHIMPU-OCLLO,ATU,San Juan De Dios,Alimentador San Juan De Dios,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-UNIVERSITARIA-CHIMPU-OCLLO,ATU,AN-11,Alimentador Universitaria,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-CARABAYLLO-LOS-INCAS,ATU,AN-09,Alimentador Carabayllo,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-COLLIQUE-LOS-INCAS,ATU,AN-04,Alimentador Collique,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-TORRE-BLANCA-LOS-INCAS,ATU,Torre Blanca,Alimentador Torre Blanca,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-UNIVERSITARIA-LOS-INCAS,ATU,AN-11,Alimentador Universitaria,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-ANTUNEZ,ATU,AN-17,Alimentador Antúnez De Mayolo,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-BELAUNDE,ATU,AN-07,Alimentador Belaunde,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-BERTELLO,ATU,AN-14,Alimentador Bertello,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-IZAGUIRRE,ATU,AN-18,Alimentador Izaguirre,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-LOS-ALISOS,ATU,AN-15,Alimentador Los Alisos,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-LOS-OLIVOS,ATU,AN-16,Alimentador Los Olivos,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-MILAGROS-DE-JESUS,ATU,AN-08,Alimentador Milagros De Jesús,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-NARANJAL,ATU,Naranjal,Alimentador Naranjal,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-PAYET,ATU,AN-05,Alimentador Payet,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-PUENTE-PIEDRA,ATU,AN-12,Alimentador Puente Piedra,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-PUNO,ATU,AN-06,Alimentador Puno,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-SANTO-DOMINGO,ATU,AN-10,Alimentador Santo Domingo,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-TAHUANTINSUYO,ATU,AN-01,Alimentador Tahuantinsuyo,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-AMERICA,ATU,AS-07,Alimentador América,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+AL-CEDROS-DE-VILLA,ATU,AS-02,Alimentador Cedros De Villa,Alimentador del Metropolitano. Paradas según el portal QR de la ATU.,3,FFA500,000000
+CY101,ATU,101,Corredor Amarillo 101,Corredor Amarillo. Paradas según el portal QR de la ATU.,3,F9A825,000000
+AL-LOS-PROCERES,ATU,Los Próceres,Alimentador Los Próceres,Alimentador del Metropolitano. Paradas transcritas de la imagen del portal.,3,FFA500,000000
+AL-VILLA-EL-SALVADOR,ATU,Villa El Salvador,Alimentador Villa El Salvador,Alimentador del Metropolitano. Paradas transcritas de la imagen del portal.,3,FFA500,000000
+AL-TRAPICHE-PUNTA,ATU,Trapiche (hora punta),Alimentador Trapiche (hora punta),Alimentador del Metropolitano. Paradas transcritas de la imagen del portal.,3,FFA500,000000
+AL-TRAPICHE-VALLE,ATU,Trapiche (hora valle y fin de semana),Alimentador Trapiche (hora valle y fin de semana),Alimentador del Metropolitano. Paradas transcritas de la imagen del portal.,3,FFA500,000000

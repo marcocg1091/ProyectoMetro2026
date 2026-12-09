@@ -1,0 +1,89 @@
+404
+405
+406
+412
+SE-09
+[IMG imagenes/404_nuevo1.png]
+[IMG imagenes/IDA SE 09-02.png]
+[IMG imagenes/VUELTA SE 09-03.png]
+1. La Capilla
+2. Motupe
+3. Mariátegui
+4. La Cinco
+5. Lubricantes
+6. Farmacia Leo
+7. Bayóvar
+8.Santa Rosa
+9. La Ocho
+10. San Carlos
+11. Basadre
+12. Los Postes
+13. La Hacienda
+14. Celima
+15. Piràmide del Sol
+16. Lima
+17. Concejo
+18. Mercado las Flores
+19. Acho
+20. Àncash
+21. CUcayali
+22. Cusco
+23. Nicolàs de Pierola
+24. Grau
+25. 28 de Julio
+26. Unanue
+27. Catòlica
+28. Mèxico
+29. Pardo de Zela
+30. Tomàs Guido
+31. Javier Prado
+32. Canaval y Moreyra
+1. Canaval y Moreyra
+2. Javier Prado
+3. Torre Ugarte
+4. Risso
+5. Candamo
+6. Segura
+7. Estación México
+8. Soyuz
+9. Católica
+10. Unánue
+11. Bausate y Meza
+12. Grau
+13. Nicolás de Piérola
+14. Cusco
+15. Santa Rosa
+16. Huallaga
+17. Acho
+18. Mercado de Flores
+19. Concejo
+20. Pirámides del Sol
+21. Celima
+22. La Hacienda
+23. Los Postes
+24. Basadre
+25. San Carlos
+26. La Ocho
+27. Santa Rosa
+28. Bayóvar
+29. Farmacia Leo
+30. Lubricantes
+31. La Cinco
+32. Mariátegui
+33. Motupe
+34. La Capilla
+Horario Corredor SE-09
+La Capilla a Carnaval y Moreyra
+Lunes a viernes:
+4:40 a. m. a 10:03 p. m.
+Sábado:
+4:40 a. m. a 9:51 p. m.
+Domingo:
+05:00 a. m. a 9:14 p. m.
+Carnaval y Moreyra a La Capilla
+Lunes a viernes:
+05:40 a. m. a 11:14 p. m.
+Sábado:
+05:40 a. m. a 10:56 p. m.
+Domingo:
+06:02 a. m. a 10:21 p. m.

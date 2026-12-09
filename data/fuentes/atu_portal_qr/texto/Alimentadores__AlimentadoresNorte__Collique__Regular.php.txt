@@ -1,0 +1,64 @@
+COLLIQUE (AN-04)
+REGULAR
+EXPRESO MAÑANA
+EXPRESO NOCHE
+[IMG Mapa-alimentador-Collique_Regular.png]
+[IMG Collique1.jpg]
+[IMG Collique2.jpg]
+1. La Merced
+2. Correo
+3. España
+4. Colegio Israel
+5. Santa Rosa
+6. Banco de la Nación
+7. Belaunde
+8. Mercado Chacra Cerro
+9. La Pascana
+10. Cáceres (Jamaica)
+11. Miguel Grau (Velasco)
+12. Francisco Bolognesi
+13. Fe y Alegría
+14. Sánchez Cerro
+15. Julio C. Tello
+16. Cerro de Pasco
+17. Ramón Castilla
+18. Andahuaylas
+19. Piura
+20. Francisco de Zela (Final)
+21. Francisco de Zela (Inicial)
+22. Piura
+23. Alcides Carrión
+24. Ramón Castilla
+25. Arica
+26. Julio C. Tello
+27. Sánchez Cerro
+28. Fe y Alegría
+29. Grifo Año Nuevo
+30. Miguel Grau (Velasco)
+31. Jamaica
+32. La Pascana
+33. Mercado Chacra Cerro
+34. Belaunde
+35. Banco de La Nación
+36. Reniec
+37. Puno
+38. España
+39. Correo
+40. La Merced
+Horario Collique Regular
+Terminal Naranjal a Francisco de Zela
+Lunes a viernes:
+09:00 a. m. - 05:00 p. m.
+09:00 p. m. - 12:00 a. m.
+Sábado:
+06:00 a. m. - 12:00 a. m.
+Domingo:
+06:00 a. m. - 11:00 p. m.
+Francisco de Zela a Terminal Naranjal
+Lunes a viernes:
+09:00 a. m. - 05:00 p. m.
+09:00 p. m. - 11:30 p. m.
+Sábado:
+05:00 a. m. - 11:30 p. m.
+Domingo:
+05:00 a. m. - 10:30 p. m.

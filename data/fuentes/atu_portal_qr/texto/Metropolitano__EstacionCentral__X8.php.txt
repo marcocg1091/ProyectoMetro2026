@@ -1,0 +1,29 @@
+ESTACIÓN CENTRAL
+A
+B
+C
+D
+EX1-NS
+EX1-SN
+EX5
+EX6
+EX7
+EX8
+EX9-SN
+EX10
+EX11-NS
+EX11-SN
+EX12
+EX13-NS
+EX13-SN
+SXN
+SXN-NS
+SXN-SN
+[IMG ../imagenes/nuevo-EX8-QR.jpg]
+HORARIO EXPRESO 8
+Estación Izaguirre a Estación Plaza de Flores:
+Lunes a viernes:
+05:00 p. m. - 08:20 p. m.
+Estación Plaza de Flores a Estación Izaguirre:
+Lunes a viernes:
+05:00 p. m. - 09:00 p. m.

@@ -1,0 +1,17 @@
+[IMG imagenes/mapa-Cole-Bus-Totoritas.png]
+[IMG imagenes/mapa-Cole-Bus-Totoritas-2.png]
+1. Reicardo Bentín
+2. Arancibia
+3. Amancaes
+4. Calle 3
+5. El Sol
+6. Calle 10
+7. 24 de Junio
+8. Claveles
+9. Cerezos
+10. Pasaje 17
+11. Mónaco
+12. México
+I.E. RICARDO BENTÍN
+Horario de salida(inicial y primaria): 12:00 p. m.
+Horario de salida (secundaria): 03:30 p. m.

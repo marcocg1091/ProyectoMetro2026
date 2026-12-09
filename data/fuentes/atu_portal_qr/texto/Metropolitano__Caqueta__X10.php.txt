@@ -1,0 +1,13 @@
+ESTACIÓN CAQUETÁ
+A
+B
+D
+EX5
+EX9-NS
+EX9-SN
+EX10
+[IMG ../imagenes/EXPRESO-10.png]
+HORARIO EXPRESO 10
+Terminal Naranjal a Estación Central:
+Lunes a viernes:
+06:00 a. m. - 09:00 a. m.

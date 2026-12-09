@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_version
+"MetroNow (proyecto académico, no oficial)",https://portal.atu.gob.pe/QR/,es,atu-qr-2026-12-09

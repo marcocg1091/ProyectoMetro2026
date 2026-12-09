@@ -1,0 +1,104 @@
+404
+405
+406
+412
+SE-09
+[IMG imagenes/405_nuevo.png?v=34]
+[IMG imagenes/SJL_A_SI.png]
+[IMG imagenes/SI_A_SJL.png]
+1. La Capilla
+2. Montenegro
+3. Motupe
+4. 8 de Mariscal
+5. Mariátegui
+6. La Cinco
+7. La Cuatro
+8. Seoane
+9. Bayóvar DC
+10. La Quince
+11. Santa Rosa
+12. San Martín
+13. La Ocho
+14. Sedapal
+15. San Carlos
+16. Basadre
+17. Los Postes
+18. La Hacienda
+19. Celima
+20. Pirámides del Sol
+21. Encinas
+22. Túpac Amaru
+23. Lima (Las Flores)
+24. Concejo
+25. Mercado de Flores
+26. Acho
+27. Áncash
+28. Ucayali
+29. Cuzco
+30. Nicolás de Piérola
+31. Grau
+32. 28 de Julio
+33. Unanue
+34. Católica
+35. México
+36. Pardo de Zela
+37. Tomás Guido
+38. Javier Prado
+39. Canaval y Moreyra
+1. Canaval y Moreyra
+2. Javier Prado
+3. Torre Ugarte
+4. Risso
+5. Candamo
+6. Segura
+7. Estación México
+8. México
+9. Católica
+10. Unanue
+11. Bauzate y Meza
+12. Grau
+13. N. Piérola
+14. Cuzco
+15. Santa Rosa
+16. Huallaga
+17. Acho
+18. Mdo. de Flores
+19. Consejo
+20. Túpac Amaru
+21. Encinas
+22. Pirámides del Sol
+23. Ascarruz
+24. Celima
+25. La Hacienda
+26. Los Postes
+27. Basadre
+28. San Carlos
+29. Sedapal
+30. La Ocho
+31. San Martín
+32. Santa Rosa
+33. La Quince
+34. Bayóvar
+35. Seoane
+36. La Cuatro
+37. La Cinco
+38. Mariátegui
+39. 8 de Mariscal
+40. Motupe
+41. Montenegro
+42. La Capilla
+Horario Corredor 405
+La Capilla a Carnaval y Moreyra
+Lunes a viernes:
+5:25 a. m. a 09:37 p. m.
+Sábado:
+5:03 a. m. a 10:00 p. m.
+Domingo:
+05:17 a. m. a 9:31 p. m.
+Carnaval y Moreyra a La Capilla
+Lunes a viernes:
+06:38 a. m. a 10:51 p. m.
+Sábado:
+06:07 a. m. a 11:04 p. m.
+Domingo:
+06:19 a. m. a 10:38 p. m.

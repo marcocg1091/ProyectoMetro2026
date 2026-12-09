@@ -1,0 +1,137 @@
+101
+107
+.
+.
+[IMG imagenes/101_Nuevo_2.png]
+[IMG imagenes/101-abajo.png]
+[IMG imagenes/101-arriba.png]
+1. Av. A
+2. Marañon
+3. Canta Callao
+4. Huandoy
+5. Naranjal
+6. Los Alisos
+7. Izaguirre
+8. Estibina
+9. Conococha
+10. A. de Mayolo
+11. Santos Chocano
+12. Panamericana
+13. Ovalo Izaguirre
+14. Mega Plaza
+15. Senati
+16. Plaza Norte
+17. Palao
+18. Cayetano
+19. Habich
+20. Control
+21. Puente Nuevo
+22. Atarjea
+23. Perales
+24. Puente Azul
+25. Puente Santa Anita
+26. Puente Santa Rosa
+27. Javier prado
+28. Hipódromo
+29. Pentagonito
+30. Primavera
+31. Vivanco
+32. Pedagogico
+33. Prosegur
+34. Benavides
+35. Ricardo Palma
+36. Las Flores
+37. Tinoco
+38. Atocongo
+39. Próceres
+40. SEDAPAL
+41. Amauta
+42. Alipio Ponce
+43. Humamarca
+44. Electro Peru
+45. América
+46. Modelo
+47. 1ro de mayo
+48. El Sol
+49. Arriba Perú
+50. Velazco Alvarado
+51. Jorge Chavez
+52. César Vallejo
+53. 3 de Octubre
+54. José Carlos Mariátegui
+55. José Olaya
+56. 200 Millas
+57. Parque Zonal
+1. Parque Zonal
+2. 200 Millas
+3. José Olaya
+4. José Carlos Mariátegui
+5. 3 de Octubre
+6. César Vallejo
+7. Jorge Chávez
+8. Velazco Alvarado
+9. Arriba Perú
+10. El Sol
+11. 1ro de Mayo
+12. Modelo
+13. América
+14. EletroPerú
+15. Humamarca
+16. Alipio Ponce
+17. Amauta
+18. SEDAPAL
+19. Próceres
+20. Atocongo
+21. Tinoco
+22. Las Flores
+23. Ricardo Palma
+24. Benavides
+25. PROSEGUR
+26. Pedagógico
+27. Vivanco
+28. Primavera
+29. Pentagonito
+30. Hipódromo
+31. Javier Prado
+32. Puente Santa Rosa
+33. Puente Santa Anita
+34. Puente Azul
+35. Perales
+36. Atarjea
+37. Puente Nuevo
+38. Control
+39. Habich
+40. Cayetano
+41. Palao
+42. Plaza norte
+43. Senati
+44. Mega Plaza
+45. Ovalo Izaguirre
+46. Metro
+47. Daniel Fernandez
+48. Santos Chocano
+49. Palmeras
+50. El Amargón
+51. Universitaria
+52. Santa Rosa
+53. Los Alisos
+54. Universitaria
+55. Huandoy
+56. Canta Callao
+57. Marañón
+58. Av. A
+HORARIOS
+San Martín de Porres a Villa el Salvador
+Lunes a Viernes:
+04:30 a. m. - 20:59 p. m.
+Sábado:
+04:30 a. m. - 21:19 p. m.
+Domingo:
+05:00 a. m. - 20:36 p. m.
+Villa el Salvador a San Martín de Porres
+Lunes a Viernes:
+05:00 a. m. - 22:45 p. m.
+Sábado:
+05:00 a. m. - 22:45 p. m.
+Domingo:
+06:32 a. m. - 22:21 p. m.

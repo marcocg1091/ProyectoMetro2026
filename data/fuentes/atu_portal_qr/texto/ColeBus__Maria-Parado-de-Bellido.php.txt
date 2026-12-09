@@ -1,0 +1,17 @@
+[IMG imagenes/mapa-Cole-Bus-Anton-Sanchez.png]
+[IMG imagenes/mapa-Cole-Bus-Anton-Sanchez-2.png]
+1. Virreyes
+2. Aguilar
+3. El Sol
+4. Calle 10
+5. 24 de Junio
+6. Claveles
+7. Cerezos
+8. Pasaje 17
+9. Mónaco
+10. México
+I.E. MARÍA PARADO DE BELLIDO
+Horario de salida (primaria):
+01:00 p. m.
+Horario de salida (secundaria):
+01:30 p. m.

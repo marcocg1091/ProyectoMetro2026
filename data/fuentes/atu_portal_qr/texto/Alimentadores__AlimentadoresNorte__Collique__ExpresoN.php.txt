@@ -1,0 +1,40 @@
+COLLIQUE (AN-04)
+REGULAR
+EXPRESO MAÑANA
+EXPRESO NOCHE
+[IMG Mapa-alimentador-Collique_ExpresoN.png]
+[IMG Collique1.jpg]
+[IMG Collique2.jpg]
+1. La Merced
+2. Correo
+3. Colegio Israel
+4. Santa Rosa
+5. Belaunde
+6. La Pascana
+7. Miguel Grau (Velasco)
+8. Fe y Alegría
+9. Sánchez Cerro
+10. Julio C. Tello
+11. Cerro de Pasco
+12. Ramón Castilla
+13. Andahuaylas
+14. Piura
+15. Francisco de Zela (Final)
+16. Francisco de Zela (Inicial)
+17. Piura
+18. Alcides Carrión
+19. Ramón Castilla
+20. Arica
+21. Julio C. Tello
+22. Fe y Alegría
+23. La Pascana
+24. Belaunde
+25. Puno
+26. Correo
+Horario Collique Expreso Noche
+Terminal Naranjal a Francisco de Zela
+Lunes a viernes:
+05:00 p. m. - 09:00 p. m.
+Francisco de Zela a Terminal Naranjal
+Lunes a viernes:
+05:00 p. m. - 09:00 p. m.

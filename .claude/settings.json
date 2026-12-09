@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./docs/**)",
+      "Read(../1-curso-30x/**)",
+      "Read(../2-fuentes-metronow/**)",
+      "WebSearch"
+    ],
+    "ask": [
+      "Bash(git push:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./data/crudo/**)",
+      "Edit(../1-curso-30x/**)",
+      "Edit(../2-fuentes-metronow/**)",
+      "Bash(rm -rf:*)"
+    ]
+  }
+}

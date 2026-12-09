@@ -1,0 +1,12 @@
+ESTACIÓN HONORIO DELGADO
+A
+B
+D
+[IMG ../imagenes/D-REGULAR.png]
+HORARIO REGULAR D
+Terminal Naranjal a Estación Central:
+Lunes a viernes:
+05:00 a. m. - 10:30 a. m.
+Estación Central a Terminal Naranjal:
+Lunes a viernes:
+05:35 a. m. - 11:00 a. m.

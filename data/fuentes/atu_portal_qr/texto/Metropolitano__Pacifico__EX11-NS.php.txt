@@ -1,0 +1,10 @@
+ESTACIÓN PACÍFICO
+A
+B
+D
+EX11-NS
+[IMG ../imagenes/EX11-NS.jpg]
+HORARIO EXPRESO 11
+Estación Los Incas a Estación Central:
+Lunes a viernes:
+05:00 a. m. - 10:00 a. m.

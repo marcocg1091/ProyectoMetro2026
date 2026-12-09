@@ -1,0 +1,15 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+SX,ATU,SX,Súper Expreso,El más rápido. Solo 6 paradas,3,D32F2F,FFFFFF
+SXN,ATU,SXN,Súper Expreso Norte,Directo Norte-Centro. 5 paradas,3,B71C1C,FFFFFF
+SXN-22A,ATU,SXN 22A,Súper Expreso Norte (22 de Agosto),Ruta ampliada. 8 paradas nuevas,3,C62828,FFFFFF
+EX7,ATU,EX7,Expreso 7,Solo mañanas L-V. 5 paradas Norte→Sur,3,673AB7,FFFFFF
+EX8,ATU,EX8,Expreso 8,Bidireccional tarde. 10 paradas,3,3F51B5,FFFFFF
+EX9,ATU,EX9,Expreso 9,Bidireccional mañanas. 9 paradas,3,00BCD4,FFFFFF
+EX13,ATU,EX13,Expreso 13,Bidireccional mañanas. 5 paradas,3,CDDC39,000000
+EX10,ATU,EX10,Expreso 10,Solo mañanas L-V. 5 paradas Norte→Sur,3,009688,FFFFFF
+EX11,ATU,EX11,Expreso 11,Bidireccional mañanas. 5 paradas,3,4CAF50,FFFFFF
+A,ATU,A,Regular A,"Servicio regular que conecta la zona norte con Plaza de Flores. 16 paradas. Opera L-S 5:00-23:00, D 5:00-22:00",3,E91E63,FFFFFF
+B,ATU,B,Regular B,"Ruta ampliada 2025. 20 paraderos desde Chimpu Ocllo. Opera L-S 5:00-23:00, D 5:00-22:00",3,2196F3,FFFFFF
+C,ATU,C,Regular C,"Ruta completa Norte-Sur. 26 paraderos conectando 3 tramos. Opera L-S 5:00-23:00, D 5:00-22:00",3,4CAF50,FFFFFF
+CR201,ATU,201,Corredor Rojo 201,,3,E31C25,FFFFFF
+AL-ANTUNEZ,ATU,AL,Alimentador Antúnez de Mayolo,,3,FFA500,000000

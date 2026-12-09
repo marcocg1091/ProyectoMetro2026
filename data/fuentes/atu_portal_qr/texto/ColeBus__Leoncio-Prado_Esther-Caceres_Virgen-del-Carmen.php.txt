@@ -1,0 +1,20 @@
+[IMG imagenes/mapa-Cole-Bus-Cecilia-Risco.png]
+[IMG imagenes/mapa-Cole-Bus-Cecilia-Risco-2.png]
+1. Colegios
+2. Virreyes
+3. Aguilar
+4. El Sol
+5. Calle 10
+6. 24 de Junio
+7. Claveles
+8. Cerezos
+9. Pasaje 17
+10. Mónaco
+11. México
+I.E. LEONCIO PRADO
+Horario de salida: 12:55 p. m.
+I.E. ESTHER CÁCERES
+Horario de salida: 02:20 p. m.
+I.E. VIRGEN DEL CARMEN
+Horario de salida (Inicial): 12:30 p.m.
+Horario de salida (primaria): 12:50 p. m.

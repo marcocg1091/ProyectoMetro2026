@@ -1,0 +1,18 @@
+ESTACIÓN PLAZA DE FLORES
+C
+EX5
+EX8
+EX9-NS
+EX9-SN
+[IMG ../imagenes/Nuevo-mapa-EX5_2024.jpg]
+HORARIO EXPRESO 5
+Terminal Naranjal a Estación Plaza de Flores:
+Lunes a viernes:
+09:00 a. m. - 05:00 p. m.
+Sabado:
+05:15 a. m. - 08:20 p. m.
+Estación Plaza de Flores a Terminal Naranjal:
+Lunes a viernes:
+09:00 a. m. - 05:00 p. m.
+Sabado:
+05:15 a. m. - 08:20 p. m.

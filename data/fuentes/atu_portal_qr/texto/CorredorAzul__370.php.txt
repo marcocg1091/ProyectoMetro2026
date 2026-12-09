@@ -1,0 +1,58 @@
+301
+303
+305
+336
+370
+371
+SE-08
+[IMG imagenes/Mapa-Corredor-Azul-370-web2.png]
+[IMG imagenes/370_abajo.png]
+[IMG imagenes/370_arriba.png]
+1. Mónaco
+2. Pasaje 17
+3. Cerezos
+4. Claveles
+5. 24 de Junio
+6. Complejo Deportivo
+7. Eduardo Dibós
+8. Carlos Valderrama
+9. Calle 1
+10. Amancaes
+11. Madrid
+12. Antón Sánchez
+13. Prolongación Tacna
+14. 22 de Agosto
+15. Sechura
+16. Cajamarca
+17. Trujillo
+18. Acho
+1. Acho
+2. Chiclayo
+3. Alameda de los Descalzos
+4. Prolongación Alcázar
+5. Antón Sánchez
+6. Las Calezas
+7. Amancaes
+8. Calle 3
+9. El Sol
+10. Calle 10
+11. 24 de Junio
+12. Claveles
+13. Cerezos
+14. Pasaje 17
+15. Mónaco
+Horario Corredor 370
+Mónaco a Acho
+Lunes a viernes:
+05:00 a. m. a 10:34 p. m.
+Sábado:
+05:00 a. m. a 10:42 p. m.
+Domingo:
+05:00 a. m. a 10:01 p. m.
+Acho a Mónaco
+Lunes a viernes:
+05:21 a. m. a 11:00 p. m.
+Sábado:
+05:21 a. m. a 11:10 p. m.
+Domingo:
+05:27 a. m. a 10:30 p. m.

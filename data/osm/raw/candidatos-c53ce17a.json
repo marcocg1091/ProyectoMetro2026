@@ -1,0 +1,709 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-18T20:11:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1405221035,
+  "lat": -12.0845846,
+  "lon": -76.9803434,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2026-08-08",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "name": "Evitamiento",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3729610995,
+  "lat": -12.0686030,
+  "lon": -77.1137925,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Corralito (Bomberos)"
+  }
+},
+{
+  "type": "node",
+  "id": 3729612344,
+  "lat": -12.0682739,
+  "lon": -77.1140130,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Bomberos"
+  }
+},
+{
+  "type": "node",
+  "id": 4214566982,
+  "lat": -12.0932041,
+  "lon": -77.0388878,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Las Palmeras",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4384632874,
+  "lat": -12.1328161,
+  "lon": -77.0233072,
+  "tags": {
+    "alt_name": "Reducto",
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Las Acacias",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "source": "Reconocimiento cartográfico 2017 por Kaart."
+  }
+},
+{
+  "type": "node",
+  "id": 4424404485,
+  "lat": -11.9910287,
+  "lon": -77.0713256,
+  "tags": {
+    "bus": "yes",
+    "name": "Las Palmeras",
+    "public_transport": "stop_position",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4689433838,
+  "lat": -11.9892833,
+  "lon": -77.0718686,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Telefónica (Los Olivos)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4716929997,
+  "lat": -12.0756429,
+  "lon": -77.0967151,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Clínica",
+    "name:es": "Clínica",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6173720885,
+  "lat": -12.0738975,
+  "lon": -76.9740501,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6984031801,
+  "lat": -11.9786886,
+  "lon": -77.0727393,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "network": "Metropolitano",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9106919917,
+  "lat": -11.9891043,
+  "lon": -77.0104960,
+  "tags": {
+    "alt_name": "Paradero 20",
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Basadre",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9106919918,
+  "lat": -11.9902131,
+  "lon": -77.0107060,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Basadre",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9231599016,
+  "lat": -11.9901866,
+  "lon": -77.0107471,
+  "tags": {
+    "bus": "yes",
+    "name": "Basadre",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9238681381,
+  "lat": -11.9891129,
+  "lon": -77.0104780,
+  "tags": {
+    "alt_name": "Paradero 20",
+    "bus": "yes",
+    "name": "Basadre",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9356722987,
+  "lat": -12.1327995,
+  "lon": -77.0233544,
+  "tags": {
+    "alt_name": "Reducto",
+    "bus": "yes",
+    "name": "Las Acacias",
+    "network": "SIT",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9408963298,
+  "lat": -12.0895760,
+  "lon": -77.0156908,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2026-08-08",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "name": "Quiñones",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9408963299,
+  "lat": -12.0895998,
+  "lon": -77.0156775,
+  "tags": {
+    "bus": "yes",
+    "name": "Quiñones",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9408979959,
+  "lat": -12.0846242,
+  "lon": -76.9803409,
+  "tags": {
+    "bus": "yes",
+    "name": "Evitamiento",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9408979962,
+  "lat": -12.0836584,
+  "lon": -76.9726314,
+  "tags": {
+    "alt_name": "U. de Lima",
+    "bus": "yes",
+    "name": "La Floresta",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9408979963,
+  "lat": -12.0836283,
+  "lon": -76.9726387,
+  "tags": {
+    "alt_name": "U. de Lima",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Floresta",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9408979965,
+  "lat": -12.0824962,
+  "lon": -76.9689630,
+  "tags": {
+    "bus": "yes",
+    "name": "Clínica San Felipe",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9408979966,
+  "lat": -12.0824746,
+  "lon": -76.9689804,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Clínica San Felipe",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566751,
+  "lat": -12.0913663,
+  "lon": -77.0279644,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Orquídeas",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566752,
+  "lat": -12.0917054,
+  "lon": -77.0283992,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Orquídeas",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566753,
+  "lat": -12.0914307,
+  "lon": -77.0279430,
+  "tags": {
+    "bus": "yes",
+    "name": "Orquídeas",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566755,
+  "lat": -12.0916479,
+  "lon": -77.0283878,
+  "tags": {
+    "bus": "yes",
+    "name": "Orquídeas",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566766,
+  "lat": -12.0931192,
+  "lon": -77.0388911,
+  "tags": {
+    "bus": "yes",
+    "name": "Las Palmeras",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566767,
+  "lat": -12.0928940,
+  "lon": -77.0383508,
+  "tags": {
+    "bus": "yes",
+    "name": "Las Palmeras",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566768,
+  "lat": -12.0928404,
+  "lon": -77.0383795,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Las Palmeras",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566769,
+  "lat": -12.0938061,
+  "lon": -77.0448264,
+  "tags": {
+    "bus": "yes",
+    "name": "Los Nogales",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566770,
+  "lat": -12.0937571,
+  "lon": -77.0448384,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Los Nogales",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566777,
+  "lat": -12.0944303,
+  "lon": -77.0493492,
+  "tags": {
+    "bus": "yes",
+    "name": "Pershing",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 9411566778,
+  "lat": -12.0943918,
+  "lon": -77.0493590,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Pershing",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9463679821,
+  "lat": -11.9909746,
+  "lon": -77.0713445,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "network": "SIT",
+    "network:wikidata": "Q64707076",
+    "network:wikipedia": "es:Sistema Integrado de Transporte de Lima y Callao",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10115461784,
+  "lat": -12.0738664,
+  "lon": -76.9744397,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11506805102,
+  "lat": -12.0586129,
+  "lon": -76.9738331,
+  "tags": {
+    "name": "Evitamiento",
+    "network": "Metro de Lima y Callao",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11506805124,
+  "lat": -12.0585748,
+  "lon": -76.9738489,
+  "tags": {
+    "name": "Evitamiento",
+    "network": "Metro de Lima y Callao",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13370909873,
+  "lat": -11.9783608,
+  "lon": -77.0721218,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13382447453,
+  "lat": -11.9837468,
+  "lon": -77.0716407,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13382447454,
+  "lat": -11.9840334,
+  "lon": -77.0711157,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13383863090,
+  "lat": -11.9891894,
+  "lon": -77.0720984,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Telefónica (Los Olivos)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13383863095,
+  "lat": -11.9957657,
+  "lon": -77.0810269,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Telefonica (Covida)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13383863096,
+  "lat": -11.9954634,
+  "lon": -77.0806198,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Telefonica (Covida)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13384513763,
+  "lat": -11.9909466,
+  "lon": -77.0711661,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13399091661,
+  "lat": -12.0482802,
+  "lon": -77.0979318,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Elmer Faucett",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13477956790,
+  "lat": -12.0949851,
+  "lon": -77.0382162,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Palmeras",
+    "network": "Expreso San Isidro",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 14375985460,
+  "lat": -12.0364683,
+  "lon": -77.0438551,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Evitamiento",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14378457931,
+  "lat": -12.0546003,
+  "lon": -77.0418727,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Venezuela",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14378457938,
+  "lat": -12.0542587,
+  "lon": -77.0422737,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Venezuela",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14379550581,
+  "lat": -12.0927890,
+  "lon": -77.0532879,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pershing",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14379550584,
+  "lat": -12.0933701,
+  "lon": -77.0532504,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pershing",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+}
+
+  ]
+}
