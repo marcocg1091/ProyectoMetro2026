@@ -9,3 +9,5 @@ data/estado/sal.txt
 data/conteos/
 __pycache__/
 *.pyc
+video-demo-day/out/
+video-demo-day/engine/
